@@ -1,0 +1,9 @@
+# Second free Zhipu model. Paid FlashX and providers without an API key are excluded.
+extends: main.yaml
+name: models_free
+models: [glm-4-flash]
+methods: [llm_rules_rag, cgllm]
+repeats: 1
+method_repeats: {}
+subsample_stride: 4
+workers: 2

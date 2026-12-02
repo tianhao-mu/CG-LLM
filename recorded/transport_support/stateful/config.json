@@ -1,0 +1,49 @@
+{
+  "design_version": "transport-v1",
+  "synthetic": true,
+  "seed_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "demands": [
+    60,
+    120,
+    240
+  ],
+  "layouts": [
+    "uniform",
+    "hotspot"
+  ],
+  "flexibilities": [
+    "tight",
+    "flexible"
+  ],
+  "modes": [
+    "no_adjust",
+    "time_only",
+    "altitude_only",
+    "joint",
+    "legacy_unbounded"
+  ],
+  "geofences": "No static real zones; one synthetic midday temporary zone.",
+  "policy": "Original 16-check rule engine; HIGH/CRITICAL remain REJECT.",
+  "input": "Complete reference fields; not an LLM end-to-end result.",
+  "task_bounds": "tight +/-15 min and +/-10 m; flexible +/-90 min and altitude within 10-120 m; 20 m minimum band.",
+  "study_area": "Synthetic 1.2 km square centered near Nantou; 120 m square operation footprints.",
+  "operating_day": "2026-12-15T00:00:00",
+  "timing": "Scheduler only; no LLM/network/human-time measurements.",
+  "ci": "2000 bootstrap resamples of independent seeds within each demand/layout/flexibility stratum; paired comparison by seed.",
+  "source_hashes": {
+    "src/policy/engine.py": "14b31b163ac49fe88c5cf50b949b2ac1eec5d014897bf7c37570a6e85486a2de",
+    "src/policy/modification.py": "b7ed85073ff3b80f1239788b194f44a168532762fa4007fafa88cfcf6a85a01f",
+    "data/constraints/constraints.yaml": "0923af29fb2bdca017ab28d17b6837548bec575e0af4177e748981c4c6a61309"
+  }
+}

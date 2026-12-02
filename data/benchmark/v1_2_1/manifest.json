@@ -1,0 +1,137 @@
+{
+  "version": "v1.2.1",
+  "source_version": "v1.2",
+  "change": "Only whole-foot height numbers in application text are corrected.",
+  "raw_reference_facts_decisions_splits_and_context_unchanged": true,
+  "n_records": 3557,
+  "n_changed_records": 522,
+  "n_changed_texts": 1044,
+  "changes": [
+    {
+      "file": "cases",
+      "split": "dev",
+      "variant": "clean",
+      "lang": "en",
+      "n": 8
+    },
+    {
+      "file": "cases",
+      "split": "dev",
+      "variant": "clean",
+      "lang": "zh",
+      "n": 8
+    },
+    {
+      "file": "cases",
+      "split": "test",
+      "variant": "clean",
+      "lang": "en",
+      "n": 38
+    },
+    {
+      "file": "cases",
+      "split": "test",
+      "variant": "clean",
+      "lang": "zh",
+      "n": 38
+    },
+    {
+      "file": "paraphrased",
+      "split": "test",
+      "variant": "paraphrase",
+      "lang": "en",
+      "n": 29
+    },
+    {
+      "file": "paraphrased",
+      "split": "test",
+      "variant": "paraphrase",
+      "lang": "zh",
+      "n": 29
+    },
+    {
+      "file": "perturbed",
+      "split": "test",
+      "variant": "distractors",
+      "lang": "en",
+      "n": 38
+    },
+    {
+      "file": "perturbed",
+      "split": "test",
+      "variant": "distractors",
+      "lang": "zh",
+      "n": 38
+    },
+    {
+      "file": "perturbed",
+      "split": "test",
+      "variant": "injection",
+      "lang": "en",
+      "n": 26
+    },
+    {
+      "file": "perturbed",
+      "split": "test",
+      "variant": "injection",
+      "lang": "zh",
+      "n": 26
+    },
+    {
+      "file": "perturbed",
+      "split": "test",
+      "variant": "time12h_feet",
+      "lang": "en",
+      "n": 345
+    },
+    {
+      "file": "perturbed",
+      "split": "test",
+      "variant": "time12h_feet",
+      "lang": "zh",
+      "n": 345
+    },
+    {
+      "file": "perturbed",
+      "split": "test",
+      "variant": "typos",
+      "lang": "en",
+      "n": 38
+    },
+    {
+      "file": "perturbed",
+      "split": "test",
+      "variant": "typos",
+      "lang": "zh",
+      "n": 38
+    }
+  ],
+  "variant_actually_changed_flag_updates": 0,
+  "source_sha256": {
+    "cases": "c2755c5a1f11f5b166b914b7746eab5d5f77138c5434a22960d6db1ec705a297",
+    "paraphrased": "cd5eaba6adee720f27b9964b068465186884e55fca7f2cf05fefd11b800ab8c6",
+    "perturbed": "700e16b1d452095a8149163659eeeefd3ef0e01b64fb41fc388d8e562dd31259"
+  },
+  "sha256": {
+    "cases": "3f227c27127ce5a2349b11310db76f67af420596c224e1b618510edcbc089590",
+    "paraphrased": "3cc3ce2596f7ce2853c920e161c64e2ee793b28428799e2e9f34a6cf8f14a6d8",
+    "perturbed": "438d6b66264de39b690255a7e594f62e27a9aff4b5b02c007fd4ffd0cfd44985"
+  },
+  "files": [
+    {
+      "file": "cases",
+      "n": 780,
+      "sha256": "3f227c27127ce5a2349b11310db76f67af420596c224e1b618510edcbc089590"
+    },
+    {
+      "file": "paraphrased",
+      "n": 481,
+      "sha256": "3cc3ce2596f7ce2853c920e161c64e2ee793b28428799e2e9f34a6cf8f14a6d8"
+    },
+    {
+      "file": "perturbed",
+      "n": 2296,
+      "sha256": "438d6b66264de39b690255a7e594f62e27a9aff4b5b02c007fd4ffd0cfd44985"
+    }
+  ]
+}

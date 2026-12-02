@@ -1,0 +1,145 @@
+# Model registry. Prices are CNY per 1M tokens (October 2026 list prices;
+# re-check before reporting cost numbers in the paper).
+# API keys are read from the environment / .env, never stored here.
+#
+# `thinking_param` is the default request mode; for GLM-5.3 it means low
+# reasoning effort, not disabled thinking. `thinking_on_param` selects high.
+
+models:
+  glm-5.3-flash:
+    provider: zhipu
+    model: glm-5.3-flash
+    base_url: https://open.bigmodel.cn/api/paas/v4/
+    api_key_env: ZHIPU_API_KEY
+    concurrency: 3
+    price_in: 0
+    price_out: 0
+    thinking_param: {reasoning_effort: low}        # always-thinking model; 'low' = minimal reasoning
+    thinking_on_param: {thinking: {type: enabled}, reasoning_effort: high}
+    # New allocation starts at the recorded pre-pilot meter 46,318,227.
+    # Preserve the cumulative meter across runs (50,000,000 new tokens authorized).
+    token_budget: 96318227
+    notes: "Main model; cumulative local usage ceiling, independent of provider balance."
+
+  glm-5.3-flashx:
+    provider: zhipu
+    model: glm-5.3-flashx
+    base_url: https://open.bigmodel.cn/api/paas/v4/
+    api_key_env: ZHIPU_API_KEY
+    concurrency: 3
+    price_in: 0
+    price_out: 0
+    thinking_param: {reasoning_effort: low}        # always-thinking model; 'low' = minimal reasoning
+    thinking_on_param: {thinking: {type: enabled}, reasoning_effort: high}
+    token_budget: 2800000
+    notes: "3M-token package only; use for small checks."
+
+  glm-4.7-flash:
+    provider: zhipu
+    model: glm-4.7-flash
+    base_url: https://open.bigmodel.cn/api/paas/v4/
+    api_key_env: ZHIPU_API_KEY
+    concurrency: 1
+    price_in: 0
+    price_out: 0
+    thinking_param: {thinking: {type: disabled}}
+    thinking_on_param: {thinking: {type: enabled}}
+    notes: "Main model. Free tier, concurrency 1; open weights (MIT)."
+
+  glm-4-flashx:
+    provider: zhipu
+    model: glm-4-flashx-250414
+    base_url: https://open.bigmodel.cn/api/paas/v4/
+    api_key_env: ZHIPU_API_KEY
+    concurrency: 5
+    price_in: 0.1
+    price_out: 0.1
+    notes: "Speed backup."
+
+  glm-4-flash:
+    provider: zhipu
+    model: glm-4-flash-250414
+    base_url: https://open.bigmodel.cn/api/paas/v4/
+    api_key_env: ZHIPU_API_KEY
+    concurrency: 3
+    price_in: 0
+    price_out: 0
+
+  qwen3-8b:
+    provider: siliconflow
+    model: Qwen/Qwen3-8B
+    base_url: https://api.siliconflow.cn/v1
+    api_key_env: SILICONFLOW_API_KEY
+    concurrency: 4
+    price_in: 0
+    price_out: 0
+    json_mode: false
+    thinking_param: {enable_thinking: false}
+    thinking_on_param: {enable_thinking: true}
+
+  glm-4-9b:
+    provider: siliconflow
+    model: THUDM/GLM-4-9B-0414
+    base_url: https://api.siliconflow.cn/v1
+    api_key_env: SILICONFLOW_API_KEY
+    concurrency: 4
+    price_in: 0
+    price_out: 0
+    json_mode: false
+
+  qwen3.5-4b:
+    provider: siliconflow
+    model: Qwen/Qwen3.5-4B
+    base_url: https://api.siliconflow.cn/v1
+    api_key_env: SILICONFLOW_API_KEY
+    concurrency: 4
+    price_in: 0
+    price_out: 0
+    json_mode: false
+    thinking_param: {enable_thinking: false}
+    thinking_on_param: {enable_thinking: true}
+    notes: "Verify the exact model id on the SiliconFlow model list before use."
+
+  qwen-flash:
+    provider: dashscope
+    model: qwen-flash
+    base_url: https://dashscope.aliyuncs.com/compatible-mode/v1
+    api_key_env: DASHSCOPE_API_KEY
+    concurrency: 4
+    price_in: 0.15
+    price_out: 1.5
+    thinking_param: {enable_thinking: false}
+    thinking_on_param: {enable_thinking: true}
+
+  deepseek-v4-pro:
+    provider: deepseek
+    model: deepseek-v4-pro
+    base_url: https://api.deepseek.com
+    api_key_env: DEEPSEEK_API_KEY
+    concurrency: 4
+    price_in: 0
+    price_out: 0
+    notes: "Optional large-model reference on a subset. Fill in prices and the thinking switch from the DeepSeek docs before use."
+
+  ollama-qwen3-8b:
+    provider: ollama
+    model: qwen3:8b
+    base_url: http://localhost:11434/v1
+    api_key_env: ""
+    concurrency: 1
+    price_in: 0
+    price_out: 0
+    json_mode: true
+    timeout_s: 600
+
+  mock:
+    provider: mock
+    model: mock-v1
+    concurrency: 16
+    notes: "Offline deterministic model for tests and smoke runs."
+
+  mock-noisy:
+    provider: mock
+    model: mock-noisy
+    concurrency: 16
+    notes: "Mock model with extraction noise, used to exercise disagreement/escalation paths."

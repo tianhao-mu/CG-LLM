@@ -1,0 +1,639 @@
+**Guidelines for the Construction of the Unmanned Aircraft Systems Standard System (2021 Edition)**
+
+As a high-tech product of the information age, Unmanned Aircraft Systems (UAS) are widely applied across the globe, and their industrial development is currently in a period of rapid growth and explosive expansion. Presently, China's UAS industry holds a significant share of the global market, with its technological and manufacturing capabilities ranking among the world's most advanced, establishing it as a hallmark of "Made in China."
+
+To enhance the regulatory level of UAS, standardize industry development, market order, and industry conduct, fully leverage the advantageous roles of the government, society, and the market, improve industry competitiveness and product quality, lead technological innovation and integration, build an efficient industrial chain, utilize standards to guide and regulate the development of emerging industries, achieve the coordinated development of national standards, industry standards, association standards, and enterprise standards, construct a scientific, effective, and coordinated UAS standard system, and promote the healthy, orderly, and sustainable development of UAS technology and industry, the Standardization Administration of China and other relevant departments formulated the "Guidelines for the Construction of the Unmanned Aircraft Systems Standard System (2017-2018 Edition)" in 2017. This document clarified the framework of the UAS standard system and guided the development of a batch of key standards urgently needed by the market and supporting regulation.
+
+In the past two years, with the deepening application of the UAS industry, the market has raised new demands regarding the quality, safety, and performance of UAS. Concurrently, various departments have also introduced new requirements for the classified management of UAS. In accordance with the dynamic update mechanism of the standard system, and to solidly construct an advanced and applicable UAS standard system that meets the needs of industrial development, the Standardization Administration of China, the Ministry of Industry and Information Technology, the Ministry of Natural Resources, the Ministry of Agriculture and Rural Affairs, the National Energy Administration, and the Civil Aviation Administration of China jointly formulated the "Guidelines for the Construction of the Unmanned Aircraft Systems Standard System (2021 Edition)."
+
+**I. Overall Requirements**
+
+**(1) Guiding Ideology**
+
+Guided by Xi Jinping Thought on Socialism with Chinese Characteristics for a New Era, fully implement the guiding principles of the 19th National Congress of the Communist Party of China and the Second, Third, Fourth, and Fifth Plenary Sessions of the 19th Central Committee, base ourselves on the new development stage, implement the new development philosophy, build a new development pattern, take accelerating the achievement of high-quality industrial development as the fundamental goal, adhere to market orientation, strengthen industrial synergy, promote openness and cooperation, fully leverage the guiding, regulating, leading, and safeguarding role of standards in promoting the healthy and orderly development of the UAS industry, focus on ensuring national security, public safety, personal safety, and quality control, base ourselves on domestic needs while considering the international system, and gradually improve the UAS standard system covering four categories of standards: foundational, management, technical, and industry application, thereby supporting the high-quality development of the UAS industry.
+
+**(2) Basic Principles**
+
+**Overall Planning, Leading Development.** Given the characteristics of the UAS sector, such as multiple regulatory authorities, long industrial chain, wide application fields, and complex classification and grading, strengthen top-level design, adhere to differentiated policies, scientifically plan the layout, construct a standard system covering the entire UAS industrial chain, unblock bottlenecks in the industrial chain, and deepen the synergy and cooperation of standards across the upstream, midstream, and downstream of the chain. Relevant departments of the State Council shall promote, guide, and supervise the formulation of relevant standards according to their respective responsibilities, continuously fostering high-quality and orderly industry development.
+
+**Multi-Party Participation, Coordinated Development.** Fully leverage the advantageous roles of the government, society, and the market to achieve the coordinated development of national standards, industry standards, association standards, and enterprise standards, forming a standardization pattern guided by the government, involving society, driven by the market, and advanced through collaboration. Encourage leading enterprises to drive upstream and downstream supporting small and medium-sized enterprises to jointly develop standards, promoting the formation of a unified and coordinated standard system.
+
+**Consolidating Foundations, Facing Frontiers.** Adhere to a problem-oriented and forward-looking approach, continuously consolidate the foundation based on industry development needs, make reasonable arrangements for the development of frontier technologies such as new-generation information technology, and comprehensively advance the construction of the UAS standard system.
+
+**Integration and Sharing, Openness and Cooperation.** Coordinate the needs of national economic development and military equipment, strengthen civil-military integration development, and enhance the level of interoperability between military and civilian standards. Actively participate in international standardization work, deepen exchanges and cooperation, and elevate the international standardization level of China's UAS.
+
+**(3) Construction Objectives**
+
+Based on the current development status of the UAS industry, accelerate the formulation of UAS standards, establish and improve the UAS standard system, cumulatively formulate or revise over 300 UAS standards, achieve full coverage of foundational standards, management standards, and technical standards, expand the supply of standards, and meet industry application needs. Simultaneously, actively promote the contribution of Chinese technology to international standards, enhancing the internationalization level of China's UAS standards.
+
+**II. Construction Approach**
+
+The UAS standard system is constructed following the "three-step" principle, as detailed below:
+
+**Step One:** Given the complex classification and grading of UAS, significant differences in size, weight, and technical configurations, and numerous application fields, extract common abstract characteristics from both management and technical perspectives to construct the UAS management architecture and technical architecture respectively. The management architecture consists of lifecycle, classification and grading, and application objects. The technical architecture consists of system level, classification and grading, and platform configuration. This defines the connotation and extension of UAS standardization, proposing standardization needs covering the entire lifecycle including research and development (R&D), manufacturing, certification/airworthiness, circulation, and operation.
+
+**Step Two:** Based on an in-depth analysis of standardization needs, synthesize the logical relationships across the dimensions of the UAS management architecture and technical architecture. Map the plane formed by the classification and grading dimension and the application object dimension of the management architecture sequentially onto the five levels of the lifecycle dimension, forming five categories of management standards: R&D, manufacturing, certification/airworthiness, circulation, and operation. Map the plane formed by the system level dimension and the platform configuration dimension of the technical architecture sequentially onto the two major categories of the classification and grading dimension, forming two categories of technical standards: large and medium-sized UAS, and micro, light, and small UAS. Considering the special requirements of foundational standards and industry application standards, incorporate foundational standards and industry application standards together with management standards and technical standards to constitute the UAS standard system structure.
+
+**Step Three:** Decompose and refine the UAS standard system structure, thereby establishing the UAS standard system framework to guide the construction of the UAS standard system and the initiation of related standard projects.
+
+**(1) Unmanned Aircraft Systems Architecture**
+
+**1. UAS Management Architecture**
+The UAS management architecture is constructed through three dimensions: lifecycle, classification and grading, and application objects, as shown in Figure 1.
+
+[Figure 1: UAS Management Architecture]
+
+**(1) Lifecycle**
+The lifecycle is a chain-like collection of interconnected value-creating activities including R&D, manufacturing, certification/airworthiness, circulation, and operation. The activities within the lifecycle are interrelated and mutually influential.
+
+**(2) Classification and Grading**
+From the perspective of classification and grading, UAS are divided into micro, light, small, medium, and large categories. Among them:
+
+**Micro Unmanned Aircraft** refers to an unmanned aircraft with an empty weight of less than 0.25 kg, a maximum true flight altitude not exceeding 50 meters, a maximum level flight speed not exceeding 40 km/h, radio emission equipment meeting the technical requirements for micro-power short-range devices, and capable of manual intervention at any time throughout the entire operation.
+
+**Light Unmanned Aircraft** refers to an unmanned aircraft that simultaneously meets the conditions of an empty weight not exceeding 4 kg and a maximum takeoff weight not exceeding 7 kg, a maximum level flight speed not exceeding 100 km/h, possessing airspace holding capability and reliable monitored capability meeting airspace management requirements, and capable of manual intervention at any time throughout the entire operation, excluding micro unmanned aircraft.
+
+**Small Unmanned Aircraft** refers to an unmanned aircraft with an empty weight not exceeding 15 kg and a maximum takeoff weight not exceeding 25 kg, possessing airspace holding capability and reliable monitored capability meeting airspace management requirements, and capable of manual intervention at any time throughout the entire operation, excluding micro and light unmanned aircraft.
+
+**Medium Unmanned Aircraft** refers to an unmanned aircraft with a maximum takeoff weight not exceeding 150 kg, excluding micro, light, and small unmanned aircraft.
+
+**Large Unmanned Aircraft** refers to an unmanned aircraft with a maximum takeoff weight exceeding 150 kg.
+
+**(3) Application Objects**
+From the perspective of application objects, UAS are divided into agricultural applications, electric power applications, police applications, surveying and mapping applications, emergency rescue, logistics applications, and others.
+
+**2. UAS Technical Architecture**
+The UAS technical architecture is constructed through three dimensions: system level, classification and grading, and platform configuration, as shown in Figure 2.
+
+[Figure 2: UAS Technical Architecture]
+
+**(1) System Level**
+The system level comprises three layers: system level, subsystem level, and component level.
+
+**(2) Classification and Grading**
+From the perspective of classification and grading, UAS are divided into micro, light, small, medium, and large categories.
+
+**(3) Platform Configuration**
+Platform configuration is divided into four types: helicopter, multi-rotor, fixed-wing, and others. The 'others' category includes parawing, ornithopter, hybrid configurations, etc.
+
+**(2) Unmanned Aircraft Systems Standard System Structure**
+
+The UAS standard system structure includes four parts: "A Foundational Standards," "B Management Standards," "C Technical Standards," and "D Industry Application Standards," primarily reflecting the compositional relationships among the parts of the standard system. The structural diagram of the UAS standard system is shown in Figure 3.
+
+[Figure 3: Structural Diagram of the UAS Standard System]
+
+**(3) Unmanned Aircraft Systems Standard System Framework**
+
+The UAS standard system framework is formed by mapping downwards from the UAS standard system structure and constitutes the basic constituent units of the UAS standard system. The UAS standard system framework includes four parts: "A Foundational Standards," "B Management Standards," "C Technical Standards," and "D Industry Application Standards." The framework diagram of the UAS standard system is shown in Figure 4.
+
+[Figure 4: Framework Diagram of the UAS Standard System]
+
+**III. Construction Content**
+
+**(1) Foundational Standards**
+
+Foundational standards mainly include six parts: terminology and definitions, classification and grading, coding standards, marking standards, identification standards, and safety standards, as shown in Figure 5.
+
+[Figure 5: Foundational Standards Subsystem]
+
+**Terminology and Definition Standards** are used to specify common terms and definitions for UAS.
+
+**Classification and Grading Standards** are used to specify the classification and grading requirements for UAS.
+
+**Coding Standards** are used to specify the principles and methods for compiling identification codes for UAS.
+
+**Marking Standards** are used to standardize markings for UAS classification, grading, and risk warnings.
+
+**Identification Standards** are used to specify the identification requirements for UAS.
+
+**Safety Standards** are used to specify standards for UAS safety requirements, safety design analysis criteria, safety evaluation methods, etc.
+
+**Key Construction Points for Foundational Standards**
+
+**Marking Standards.** Focus on the formulation and revision of standards for UAS product classification and grading icons, marking styles, marking locations, marking information requirements, etc.; standards for product quality information, risk warnings, etc.
+
+**Identification Standards.** Focus on the formulation and revision of standards for UAS identification modules, UAS identification information transmission, etc.
+
+**Safety Standards.** Focus on the formulation and revision of standards for UAS system safety, component safety, information security, etc.
+
+**(2) Management Standards**
+
+Management standards mainly include five parts: R&D management, manufacturing management, certification/airworthiness management, circulation management, and operation management, as shown in Figure 6.
+
+**Figure 6: Management Standards Subsystem**
+
+Research and Development Management primarily stipulates the requirements management standards, planning management standards, and other management content during the research and development process of unmanned aircraft systems.
+
+Manufacturing Management primarily refers to the management standards formulated to regulate the manufacturing and production process of unmanned aircraft systems, including project management standards, technical management standards, product management standards, and other standards.
+
+Certification/Airworthiness Management primarily provides classified provisions for airworthiness certification and product certification based on the classification and grading standards, along with other management provisions.
+
+Circulation Management primarily stipulates the sales recordation, import and export, and other management content for unmanned aircraft systems.
+
+Operations Management primarily stipulates the operational standards or specifications to be followed during the operation and use of unmanned aircraft systems, including spectrum management, personnel management, maintenance support, traffic management, countermeasure management, and other standards.
+
+**(III) Technical Standards**
+
+Technical standards are primarily divided, according to the classification and grading method, into standards for large and medium-sized unmanned aircraft systems and standards for micro, light, and small unmanned aircraft systems, as shown in Figure 7.
+
+**Figure 7: Technical Standards Subsystem**
+
+Standards for large and medium-sized unmanned aircraft systems are mainly divided into three parts: system-level standards, subsystem-level standards, and component-level standards. System-level standards primarily include system integration standards, test and flight test standards, specialty engineering standards, and other standards. Among these, system integration standards include general requirements, data interfaces, and other standards; specialty engineering standards include reliability, maintainability, testability, supportability, environmental adaptability, electromagnetic compatibility, human factors engineering, and other standards. Subsystem-level standards primarily include unmanned aircraft platform standards, data link standards, ground control station standards, mission system standards, support and maintenance system standards, and other standards. Among these, unmanned aircraft platform standards include airframe standards, power plant standards, flight control and management system standards, mechanical and electrical/electronic system standards, and other standards; mission system standards include actuation-type mission system standards, information-type mission system standards, and other standards; support and maintenance system standards include maintenance support information system standards, support resource standards, and other standards.
+
+**Key Construction Areas for Technical Standards of Large and Medium-Sized Unmanned Aircraft Systems**
+
+*   **System Integration Standards:** Focus on the development and revision of standards for fixed-wing unmanned aircraft, unmanned helicopters, near-space unmanned aircraft, solar-powered unmanned aircraft, and manned aircraft converted to unmanned aircraft.
+*   **Test and Flight Test Standards:** Focus on the development and revision of standards for flight performance flight tests, power plant flight tests, flight control and management system flight tests, data link flight tests, and ground control station flight tests.
+*   **Unmanned Aircraft Platform Standards:** Focus on the development and revision of standards for aerodynamics, strength, structures, flight control and management systems, and airborne and electronic/electrical systems.
+*   **Data Link Standards:** Focus on the development and revision of standards for remote control, telemetry, information transmission, and relay.
+*   **Ground Control Station Standards:** Focus on the development and revision of standards for mission planning, operational control, and display and recording.
+*   **Mission System Standards:** Focus on the development and revision of standards for visible light mission payloads, infrared mission payloads, radar mission payloads, and laser mission payloads.
+
+Standards for micro, light, and small unmanned aircraft systems are mainly divided into four parts: product standards, testing and evaluation standards, technology integration standards, and other standards. Product standards include unmanned aircraft platform standards, power plant standards, data link standards, ground control unit standards, network communication unit standards, mission payload standards, and other standards. Testing and evaluation standards include functional standards, performance standards, environmental adaptability standards, electromagnetic compatibility standards, and other standards. Technology integration standards include unmanned aircraft swarm standards, networked unmanned aircraft standards, intelligent unmanned aircraft standards, and other standards.
+
+**Key Construction Areas for Technical Standards of Micro, Light, and Small Unmanned Aircraft Systems**
+
+*   **Unmanned Aircraft Platform Standards:** Focus on the development and revision of standards for multi-rotor unmanned aircraft, fixed-wing unmanned aircraft, unmanned helicopters, vertical take-off and landing unmanned aircraft, and tethered unmanned aircraft.
+*   **Power Plant Standards:** Focus on the development and revision of standards for electric, fuel-powered, new energy power, and hybrid power.
+*   **Data Link Standards:** Focus on the development and revision of standards for data terminals, antennas, relays, and communication application scenarios and requirements.
+*   **Ground Control Unit Standards:** Focus on the development and revision of standards for handheld control units, portable control units, and shelter-type control units.
+*   **Mission Payload Standards:** Focus on the development and revision of standards for visible light mission payloads, infrared mission payloads, radar mission payloads, and laser mission payloads.
+*   **Testing and Evaluation Standards:** Focus on the development and revision of testing standards related to the quality, reliability, and safety of unmanned aircraft.
+*   **Technology Integration Standards:** Focus on the development and revision of standards for unmanned aircraft swarms, networked unmanned aircraft, and intelligent unmanned aircraft.
+
+**(IV) Industry Application Standards**
+
+Industry application standards primarily include agricultural, electric power, police, surveying and mapping, emergency rescue, logistics, and other application standards, as shown in Figure 8.
+
+**Figure 8: Industry Application Standards Subsystem**
+
+**Key Construction Areas for Industry Application Standards**
+
+*   **Agricultural Standards:** Focus on the development and revision of standards for smart agriculture using unmanned aircraft, plant protection unmanned aircraft, and unmanned aircraft + 5G.
+*   **Electric Power Standards:** Focus on the development and revision of standards for technical specifications for unmanned aircraft power equipment inspection, test methods, work procedures, management systems, evaluation techniques, and application management systems.
+*   **Surveying and Mapping Standards:** Focus on standards for unmanned aircraft optical image acquisition, LiDAR acquisition, hyperspectral acquisition, unmanned aircraft data processing, and calibration and testing of surveying and mapping unmanned aircraft and sensors.
+*   **Emergency Rescue Standards:** Focus on the development and revision of standards for unmanned aircraft forest firefighting, material delivery, urban fire prevention, and intelligent unmanned aircraft emergency communication rescue systems.
+*   **Logistics Standards:** Focus on the development and revision of standards for unmanned aircraft urban express delivery, trunk and branch line express delivery, and intelligent unmanned aircraft logistics distribution systems.
+
+**IV. Organization and Implementation**
+
+**Strengthen Overall Coordination.** Strengthen the overall planning and coordinated guidance of domestic and international standardization work in the field of unmanned aircraft systems, coordinate and address major issues in the development, revision, and implementation of standards, supervise and inspect the implementation of standardization work for unmanned aircraft systems, and promote the systematic construction in an orderly manner.
+
+**Implement Dynamic Updates.** Based on the continuous development of the unmanned aircraft systems industry, dynamically update the unmanned aircraft systems standard system, and carry out rolling development and revision of unmanned aircraft systems standards.
+
+**Emphasize Collaborative Promotion.** Fully leverage the advantageous roles of both the government and market entities. Based on filling gaps, addressing weaknesses, and improving levels, foundational and safety standards shall primarily be national standards, while technical, product, and industry application standards shall primarily be industry standards, achieving coordinated development among national standards, industry standards, association standards, and enterprise standards.
+
+**Strengthen International Exchange.** Promote international standardization exchange and cooperation in the field of unmanned aircraft systems, continue deep participation in the development and revision of international standards, and continuously enhance China's capability to participate in international standardization work for unmanned aircraft.
+
+**Appendix: Unmanned Aircraft Systems Standard System Table**
+
+**Appendix: Unmanned Aircraft Systems Standard System Table**
+
+| No. | Standard System Structure | Standard System Structure Branch | Standard Name | Standard No./Plan No. | Remarks |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 1 | A Basic Standards | AA Terminology | Unmanned Aircraft Systems - Terminology | GB/T 38152-2019 | |
+| 2 | A Basic Standards | AB Classification and Grading | Civil Unmanned Aircraft Systems - Classification and Grading | GB/T 35018-2018 | |
+| 3 | A Basic Standards | AB Classification and Grading | Civil Unmanned Aircraft - Operational Terminology and Classification/Grading | | |
+| 4 | A Basic Standards | AC Coding | Civil Unmanned Aircraft Systems - Model Designation | GB/T 38905-2020 | |
+| 5 | A Basic Standards | AC Coding | Civil Unmanned Aircraft Systems - Product Structure Coding | HB 8580-2020 | |
+| | A Basic Standards | AC Coding | ... | | |
+| 6 | A Basic Standards | AD Marking | Civil Unmanned Aircraft Systems - Product Marking Requirements | | |
+| | A Basic Standards | AD Marking | ... | | |
+| 7 | A Basic Standards | AE Identification | Civil Unmanned Aircraft - Identification - General Requirements | 20201527-T-339 | |
+| 8 | A Basic Standards | AE Identification | Civil Unmanned Aircraft Systems - Identification - Part 10: Three-Dimensional Spatial Position Identification Coding | 20204842-T-339 | |
+| 9 | A Basic Standards | AE Identification | Civil Unmanned Aircraft - Identification - General Requirements for Modules | | |
+| 10 | A Basic Standards | AE Identification | Civil Unmanned Aircraft - Identification - Transmission Specification Based on BeiDou Short Message | | |
+| 11 | A Basic Standards | AE Identification | Civil Unmanned Aircraft - Identification - Transmission Specification Based on Mobile Communication Network | | |
+| 12 | A Basic Standards | AE Identification | Civil Unmanned Aircraft - Identification - Transmission Specification Based on Ground Control Unit | | |
+| 13 | A Basic Standards | AE Identification | Civil Unmanned Aircraft - Digital Identity Coding Requirements | 20192143-T-469 | |
+| 14 | A Basic Standards | AE Identification | Civil Unmanned Aircraft - Unique Product Identification Code | 20192143-T-469 | |
+| 15 | A Basic Standards | AE Identification | Civil Unmanned Aircraft - Object Identification Assignment, Registration, and System Resolution Technical Requirements | | |
+| 16 | A Basic Standards | AE Identification | Civil Unmanned Aircraft - Basic Resource Registration Requirements | | |
+| 17 | A Basic Standards | AE Identification | Civil Unmanned Aircraft - Object Identification Coding and Storage Specification | | |
+| | A Basic Standards | AE Identification | ... | | |
+| 18 | A Basic Standards | AF Safety | Civil Unmanned Aircraft Products - Safety Requirements | 20205250-Q-339 | |
+| 19 | A Basic Standards | AF Safety | Civil Light and Small Unmanned Aircraft Systems - General Safety Requirements | GB/T 38931-2020 | |
+| 20 | A Basic Standards | AF Safety | Civil Light and Small Unmanned Aircraft Systems - Safety Design Requirements | HB 8594-2021 | |
+| 21 | A Basic Standards | AF Safety | Unmanned Aircraft Management (Service) Platform - Security Protection Requirements | 2020-0155T-YD | |
+| 22 | A Basic Standards | AF Safety | Civil Unmanned Aircraft - Security Authentication Architecture Based on OID | | |
+| 23 | A Basic Standards | AF Safety | Low-Voltage Lithium-Ion Batteries and Battery Packs for Civil Unmanned Aircraft - Safety Requirements | | |
+| 24 | A Basic Standards | AF Safety | High-Voltage Lithium-Ion Batteries and Battery Packs for Civil Unmanned Aircraft - Safety Requirements | | |
+| 25 | A Basic Standards | AF Safety | Light and Small Unmanned Aircraft - Risk Assessment Operating Procedures | | |
+| 26 | A Basic Standards | AF Safety | Civil Large and Medium Unmanned Aircraft Systems - Safety Evaluation Methods | | |
+| 27 | A Basic Standards | AF Safety | Civil Large and Medium Unmanned Aircraft Systems - Safety Design Criteria | | |
+| 28 | A Basic Standards | AF Safety | Civil Unmanned Aircraft Data Link - General Safety Detection Requirements | | |
+| 29 | A Basic Standards | AF Safety | Civil Unmanned Aircraft - Flight Privacy Requirements | | |
+| 30 | A Basic Standards | AF Safety | Civil Unmanned Aircraft - Operational Accident Investigation and Incident Standards | | |
+| 31 | A Basic Standards | AF Safety | Civil Unmanned Aircraft - Operational Safety Objective Requirements | | |
+| | A Basic Standards | AF Safety | ... | | |
+| 32 | B Management Standards | BAA Requirements Management | Unmanned Aircraft Systems Development Units - Basic Conditions and Evaluation Methods | HB 8539-2018 | |
+| | B Management Standards | BAA Requirements Management | ... | | |
+| 33 | B Management Standards | BAB Planning Management | Civil Light and Small Unmanned Aircraft Systems - Development Procedures | HB 8596-2021 | |
+| | B Management Standards | BAB Planning Management | ... | | |
+| 34 | B Management Standards | BBA Project Management | Unmanned Aircraft Systems - Project Process Management | | |
+| 35 | B Management Standards | BBA Project Management | Unmanned Aircraft Systems - Configuration Management Requirements | | |
+| 36 | B Management Standards | BBA Project Management | Unmanned Aircraft Systems - Work Breakdown Structure and Codes | | |
+| 37 | B Management Standards | BBA Project Management | Unmanned Aircraft Systems - Risk Management Throughout the Life Cycle Process | | |
+| 38 | B Management Standards | BBA Project Management | Unmanned Aircraft Systems Development - Earned Value Management System Requirements | | |
+| 39 | B Management Standards | BBA Project Management | Unmanned Aircraft Systems - Life Cycle Cost - Technology and Application | | |
+| 40 | B Management Standards | BBA Project Management | Unmanned Aircraft Systems - Data Format and Implementation Procedures for Life Cycle Cost Information | | |
+| 41 | B Management Standards | BBA Project Management | Unmanned Aircraft Systems - Life Cycle Cost Guide | | |
+| 42 | B Management Standards | BBA Project Management | Unmanned Aircraft Systems - Critical Safety Item Control | | |
+| 43 | B Management Standards | BBA Project Management | Unmanned Aircraft Systems - Supplier Self-Verification Process | | |
+| | B Management Standards | BBA Project Management | ... | | |
+| 44 | B Management Standards | BBB Technology Management | Unmanned Aircraft Systems - Manufacturing Readiness Level Evaluation Guide | | |
+| | B Management Standards | BBB Technology Management | ... | | |
+| 45 | B Management Standards | BBC Product Management | Unmanned Aircraft Systems - Equipment Development Process Definition | | |
+| 46 | B Management Standards | BBC Product Management | Unmanned Aircraft Real-Name Registration System - Data Exchange Interface Specification | | |
+| | B Management Standards | BBC Product Management | ... | | |
+| | B Management Standards | BCA Product Certification | ... | | |
+| | B Management Standards | BCB Airworthiness Management | ... | | |
+| | B Management Standards | BDA Sales Recordation | ... | | |
+| | B Management Standards | BDB Import and Export | ... | | |
+| 47 | B Management Standards | BEA Spectrum Management | Civil Unmanned Aircraft Systems - Frequency Usage Guide | | |
+| 48 | B Management Standards | BEA Spectrum Management | Civil Unmanned Aircraft - Regional Radio Interference Aerial Monitoring Method | | |
+| | B Management Standards | BEA Spectrum Management | ... | | |
+| 49 | B Management Standards | BEB Personnel Management | Large and Medium Fixed-Wing Unmanned Aircraft Systems - Pilot Management Requirements | | |
+| 50 | B Management Standards | BEB Personnel Management | Large and Medium Fixed-Wing Unmanned Aircraft Systems - Pilot Training Requirements | | |
+| 51 | B Management Standards | BEB Personnel Management | Large and Medium Unmanned Helicopter Systems - Training Management Requirements | | |
+| 52 | B Management Standards | BEB Personnel Management | Large and Medium Unmanned Helicopter Systems - Flight Crew Qualifications and Training/Examination Requirements | | |
+| 53 | B Management Standards | BEB Personnel Management | Large and Medium Unmanned Helicopter Systems - Maintenance Personnel Qualifications and Training/Examination Requirements | | |
+| 54 | B Management Standards | BEB Personnel Management | Large and Medium Unmanned Helicopter Systems - Flight Crew Simulation Training Requirements | | |
+| 55 | B Management Standards | BEB Personnel Management | Light and Small Unmanned Aircraft Systems - Pilot Training Guide | | |
+| 56 | B Management Standards | BEB Personnel Management | Distributed/Cluster Unmanned Aircraft Systems - Control Qualification Assessment Specification | | |
+| 57 | B Management Standards | BEB Personnel Management | Distributed/Cluster Unmanned Aircraft Systems - Control Level Simulation Test Data Specification | | |
+| 58 | B Management Standards | BEB Personnel Management | Civil Medium and Large Unmanned Aircraft - Flight Human Factors Reliability Evaluation Criteria | | |
+| | B Management Standards | BEB Personnel Management | ... | | |
+| | B Management Standards | BEC Maintenance Support | ... | | |
+| 59 | B Management Standards | BED Traffic Management | Civil Unmanned Aircraft Systems - Airspace Data Management Specification | | |
+| 60 | B Management Standards | BED Traffic Management | Unmanned Aircraft Fencing | MH/T 2008-2017 | |
+| 61 | B Management Standards | BED Traffic Management | Civil Unmanned Aircraft - Digital Control Technical Specification | | |
+| 62 | B Management Standards | BED Traffic Management | Civil Unmanned Aircraft - Air Traffic Management Information Service System Interface Specification | | |
+| 63 | B Management Standards | BED Traffic Management | Civil Airport - Unmanned Aircraft Taxi Guidance and Control Requirements | | |
+| 64 | B Management Standards | BED Traffic Management | Civil Unmanned Aircraft - Air Traffic Service Requirements | | |
+| 65 | B Management Standards | BED Traffic Management | Civil Unmanned Aircraft - Flight Procedure Design Provisions | | |
+| 66 | B Management Standards | BED Traffic Management | Civil Unmanned Aircraft - Flight Reference Altitude Specification | | |
+| 67 | B Management Standards | BED Traffic Management | Civil Unmanned Aircraft - Flight Safety Separation Standards | | |
+| 68 | B Management Standards | BED Traffic Management | Civil Unmanned Aircraft - Flight Rules | | |
+| 69 | B Management Standards | BED Traffic Management | Urban Low-Altitude Unmanned Aircraft Logistics Air Route Delineation Specification | | |
+| 70 | B Management Standards | BED Traffic Management | Civil Airport - Light Unmanned Aircraft Control Zone Delineation Specification | | |
+| 71 | B Management Standards | BED Traffic Management | Civil Unmanned Aircraft - Low-Altitude Public Air Route Network Planning Technical Specification | | |
+| 72 | B Management Standards | BED Traffic Management | Civil Unmanned Aircraft - Operational Risk Assessment Technical Specification | | |
+| 73 | B Management Standards | BED Traffic Management | Urban Low-Altitude Unmanned Aircraft - Takeoff and Landing Site Technical Specification | | |
+| 74 | B Management Standards | BED Traffic Management | Civil Unmanned Aircraft - Environmental Protection Requirements for Operations | | |
+| 75 | B Management Standards | BED Traffic Management | Civil Unmanned Aircraft - Airspace Information Digitization Specification | | |
+| 76 | B Management Standards | BED Traffic Management | Civil Unmanned Aircraft and Manned Aircraft - Air Traffic Management System Data Interoperability Specification | | |
+| 77 | B Management Standards | BED Traffic Management | Civil Unmanned Aircraft - Aeronautical Chart Compilation Specification | | |
+| 78 | B Management Standards | BED Traffic Management | Civil Unmanned Aircraft - Traffic Management System Technical Requirements | | |
+| 79 | B Management Standards | BED Traffic Management | Civil Unmanned Aircraft - Traffic Management System Technical Requirements | | |
+| 80 | B Management Standards | BED Traffic Management | Civil Unmanned Aircraft - Geofencing Data Technical Specification | 20210896-T-469 | |
+| 81 | B Management Standards | BED Traffic Management | Unmanned Aircraft Cloud System - Data Specification | MH/T 2011-2019 | |
+| 82 | B Management Standards | BED Traffic Management | Unmanned Aircraft Cloud System - Interface Data Specification | MH/T 2009-2017 | |
+| | B Management Standards | BED Traffic Management | ... | | |
+| 83 | B Management Standards | BEE Countermeasure Management | Counter-Unmanned Aircraft Systems - General Requirements | | |
+| 84 | B Management Standards | BEE Countermeasure Management | Counter-Unmanned Aircraft Systems - Test Methods | | |
+| | B Management Standards | BEE Countermeasure Management | ... | | |
+| 85 | C Technical Standards | CAAAA General Requirements | Civil Large and Medium Fixed-Wing Unmanned Aircraft Systems - General Requirements | | |
+| 86 | C Technical Standards | CAAAA General Requirements | Civil Large and Medium Unmanned Helicopter Systems - General Requirements | 20203637-T-469 | |
+| 87 | C Technical Standards | CAAAA General Requirements | Civil Tethered Unmanned Aircraft Systems - General Requirements | 20203641-T-469 | |
+| 88 | C Technical Standards | CAAAA General Requirements | Parawing Unmanned Aircraft - General Specification | HB 8592-2020 | |
+| 89 | C Technical Standards | CAAAA General Requirements | Civil Large and Medium Unmanned Helicopter Systems - Delivery and Acceptance Requirements | | |
+| 90 | C Technical Standards | CAAAA General Requirements | Manned Aircraft (Fixed-Wing) Unmanned Conversion - General Requirements | 2020-0939T-HB | |
+| 91 | C Technical Standards | CAAAA General Requirements | Civil Manned Helicopter Unmanned Conversion - General Requirements | 2020-0938T-HB | |
+| 92 | C Technical Standards | CAAAA General Requirements | Small and Medium Fixed-Wing Unmanned Aircraft - Level Measurement Methods | 2020-0931T-HB | |
+| | C Technical Standards | CAAAA General Requirements | ... | | |
+
+93	C Technical Standard	CAAAB Data Interface	Remote Control and Telemetry Data Protocol for Civil Large and Medium Fixed-Wing Unmanned Aircraft Systems	C Technical Standard	CAAAB Data Interface	…  
+94	C Technical Standard	CAAB Test and Flight Test	Flight Performance Flight Test Requirements for Civil Large and Medium Fixed-Wing Unmanned Aircraft	20210894-T-469  
+95	C Technical Standard	CAAB Test and Flight Test	Flight Operation Specifications for Civil Large and Medium Fixed-Wing Unmanned Aircraft Systems  
+96	C Technical Standard	CAAB Test and Flight Test	Route Planning Operation Specifications for Civil Large and Medium Fixed-Wing Unmanned Aircraft Systems  
+97	C Technical Standard	CAAB Test and Flight Test	General Requirements for Flight Tests of Civil Large and Medium Fixed-Wing Unmanned Aircraft Systems  
+98	C Technical Standard	CAAB Test and Flight Test	General Requirements for Ground Tests of Civil Large and Medium Fixed-Wing Unmanned Aircraft Systems  
+99	C Technical Standard	CAAB Test and Flight Test	General Requirements for Strength Tests of Composite Structures of Civil Large and Medium Fixed-Wing Unmanned Aircraft  
+100	C Technical Standard	CAAB Test and Flight Test	Flight Test Requirements for Handling and Stability Characteristics of Civil Large and Medium Fixed-Wing Unmanned Aircraft Systems  
+101	C Technical Standard	CAAB Test and Flight Test	Flight Test Requirements for Flight Control and Management Systems of Civil Large and Medium Fixed-Wing Unmanned Aircraft Systems  
+102	C Technical Standard	CAAB Test and Flight Test	Flight Test Requirements for Autonomous Capabilities of Civil Large and Medium Fixed-Wing Unmanned Aircraft Systems  
+103	C Technical Standard	CAAB Test and Flight Test	Flight Test Requirements for Ground Control Stations of Civil Large and Medium Fixed-Wing Unmanned Aircraft Systems  
+104	C Technical Standard	CAAB Test and Flight Test	Flight Test Requirements for Mission Planning of Civil Large and Medium Fixed-Wing Unmanned Aircraft Systems  
+105	C Technical Standard	CAAB Test and Flight Test	Flight Test Requirements for Implementation of Risk Subject Flight Tests of Civil Large and Medium Fixed-Wing Unmanned Aircraft Systems  
+106	C Technical Standard	CAAB Test and Flight Test	Flight Performance Flight Test Requirements for Civil Large and Medium Unmanned Helicopter Systems	20202869-T-469  
+107	C Technical Standard	CAAB Test and Flight Test	General Requirements for Flight Tests of Civil Large and Medium Unmanned Helicopter Systems  
+108	C Technical Standard	CAAB Test and Flight Test	Tethered Flight Test Requirements for Civil Large and Medium Unmanned Helicopter Systems  
+109	C Technical Standard	CAAB Test and Flight Test	Ground Inspection Requirements for Civil Large and Medium Unmanned Helicopter Systems  
+110	C Technical Standard	CAAB Test and Flight Test	Mission Equipment Test Requirements for Civil Large and Medium Unmanned Helicopter Systems  
+111	C Technical Standard	CAAB Test and Flight Test	Airframe Fatigue Test Requirements for Civil Large and Medium Unmanned Helicopters  
+112	C Technical Standard	CAAB Test and Flight Test	Fatigue Test Method for Main Rotor Hub Central Components of Civil Large and Medium Unmanned Helicopters  
+113	C Technical Standard	CAAB Test and Flight Test	Fatigue Test Method for Tail Rotor Hub Journal and Bushing Assemblies of Civil Large and Medium Unmanned Helicopters  
+114	C Technical Standard	CAAB Test and Flight Test	Wind Resistance Test Method for Civil Unmanned Aircraft  
+115	C Technical Standard	CAAB Test and Flight Test	General Requirements for Data Processing of Unmanned Aircraft Flight Tests  
+116	C Technical Standard	CAAB Test and Flight Test	Reliability Flight Test Requirements and Methods for Civil Unmanned Aircraft  
+117	C Technical Standard	CAAB Test and Flight Test	Maintainability Flight Test Requirements and Methods for Civil Unmanned Aircraft  
+118	C Technical Standard	CAAB Test and Flight Test	Testability Flight Test Requirements and Methods for Civil Unmanned Aircraft  
+119	C Technical Standard	CAAB Test and Flight Test	Supportability Flight Test Requirements and Methods for Civil Unmanned Aircraft  
+120	C Technical Standard	CAAB Test and Flight Test	Safety Flight Test Requirements and Methods for Civil Unmanned Aircraft  
+121	C Technical Standard	CAAB Test and Flight Test	Environmental Adaptability Flight Test Requirements and Methods for Civil Unmanned Aircraft  
+122	C Technical Standard	CAAB Test and Flight Test	Flight Test Requirements for Mapping Radar on Civil Unmanned Aircraft  
+123	C Technical Standard	CAAB Test and Flight Test	Flight Test Requirements for Weather Radar on Civil Unmanned Aircraft  
+124	C Technical Standard	CAAB Test and Flight Test	Flight Test Requirements for Navigation Systems of Civil Unmanned Aircraft  
+125	C Technical Standard	CAAB Test and Flight Test	Flight Test Requirements for Visible Light Vertical/Oblique Reconnaissance Cameras on Civil Unmanned Aircraft  
+126	C Technical Standard	CAAB Test and Flight Test	Flight Test Requirements for Multi-Band Spectral Reconnaissance Cameras on Civil Unmanned Aircraft  
+127	C Technical Standard	CAAB Test and Flight Test	Flight Test Requirements for Environmental Control Systems of Civil Unmanned Aircraft  
+128	C Technical Standard	CAAB Test and Flight Test	Flight Test Requirements for Electrical Systems of Civil Unmanned Aircraft  
+129	C Technical Standard	CAAB Test and Flight Test	Test Specifications for Inertial/Satellite Integrated Navigation Systems of Civil Unmanned Aircraft  
+130	C Technical Standard	CAAB Test and Flight Test	Test Specifications for Satellite Navigation Systems of Civil Unmanned Aircraft  
+131	C Technical Standard	CAAB Test and Flight Test	General Requirements for Airborne Measurement Systems of Civil Unmanned Aircraft  
+132	C Technical Standard	CAAB Test and Flight Test	General Requirements for Data Link Performance Testing of Civil Large and Medium Unmanned Aircraft  
+133	C Technical Standard	CAAB Test and Flight Test	Technical Requirements for Dedicated Ground-Air Data Links for Flight Calibration Based on Unmanned Aircraft  
+134	C Technical Standard	CAAB Test and Flight Test	Minimum Equipment Dispatch Requirements for Flight Calibration Unmanned Aircraft Operations  
+135	C Technical Standard	CAAB Test and Flight Test	Equipment Flight Calibration Method Based on Civil Unmanned Aircraft	C Technical Standard	CAAB Test and Flight Test	…  
+136	C Technical Standard	CAACA Reliability	Structural Durability Analysis Methods for Large and Medium Fixed-Wing Unmanned Aircraft Systems  
+137	C Technical Standard	CAACA Reliability	Reliability Test and Evaluation Requirements for Civil Large and Medium Unmanned Aircraft Systems	C Technical Standard	CAACA Reliability	…  
+138	C Technical Standard	CAACB Maintainability	Maintainability Verification Methods for Civil Large and Medium Unmanned Aircraft Systems	C Technical Standard	CAACB Maintainability	…  
+139	C Technical Standard	CAACC Testability	Testability Verification Methods for Civil Large and Medium Unmanned Aircraft Systems	C Technical Standard	CAACC Testability	…  
+140	C Technical Standard	CAACD Supportability	Spare Parts Supply Planning Requirements for Civil Large and Medium Fixed-Wing Unmanned Aircraft Systems  
+141	C Technical Standard	CAACD Supportability	Supportability Analysis Methods for Civil Large and Medium Unmanned Aircraft Systems	C Technical Standard	CAACD Supportability	…  
+142	C Technical Standard	CAACE Environmental Adaptability	Corrosion Protection Requirements for Civil Large and Medium Unmanned Helicopters  
+143	C Technical Standard	CAACE Environmental Adaptability	Environmental Test Requirements for Civil Large and Medium Unmanned Aircraft Systems  
+144	C Technical Standard	CAACE Environmental Adaptability	Full-Aircraft Climatic Test Requirements for Civil Unmanned Aircraft Systems  
+145	C Technical Standard	CAACE Environmental Adaptability	Full-Aircraft Climatic Test Methods for Civil Unmanned Aircraft Systems  
+146	C Technical Standard	CAACE Environmental Adaptability	Full-Aircraft Climatic Test Testing and Evaluation Requirements and Methods for Civil Unmanned Aircraft Systems	C Technical Standard	CAACE Environmental Adaptability	…  
+147	C Technical Standard	CAACF Electromagnetic Compatibility	Electromagnetic Compatibility Requirements and Test Methods for Civil Large and Medium Unmanned Aircraft Systems  
+148	C Technical Standard	CAACF Electromagnetic Compatibility	Electromagnetic Environment Effects Requirements for Civil Large and Medium Unmanned Helicopter Systems	C Technical Standard	CAACF Electromagnetic Compatibility	…  
+149	C Technical Standard	CAACG Human Factors Engineering	Long-Duration Burn-In Test Method for Long-Endurance Unmanned Aircraft Systems	C Technical Standard	CAACG Human Factors Engineering	…  
+150	C Technical Standard	CABAA Airframe	General Requirements for Flight Quality of Civil Fixed-Wing Unmanned Aircraft Systems  
+151	C Technical Standard	CABAA Airframe	Cargo Compartment Design Requirements for Civil Large and Medium Fixed-Wing Unmanned Aircraft	C Technical Standard	CABAA Airframe	…  
+152	C Technical Standard	CABAB Power Plant	General Requirements for Power Plants of Civil Large and Medium Unmanned Aircraft Systems	C Technical Standard	CABAB Power Plant	…  
+153	C Technical Standard	CABAC Flight Control and Management System	General Requirements for Flight Control Systems of Civil Large and Medium Unmanned Helicopters	20202871-T-469  
+154	C Technical Standard	CABAC Flight Control and Management System	General Requirements for Flight Control and Management Systems of Civil Large and Medium Fixed-Wing Unmanned Aircraft  
+155	C Technical Standard	CABAC Flight Control and Management System	General Requirements for Flight Parameter Testing and Evaluation of Large and Medium Fixed-Wing Unmanned Aircraft Systems  
+156	C Technical Standard	CABAC Flight Control and Management System	General Requirements for Data Recording Formats of Civil Large and Medium Unmanned Aircraft Systems  
+157	C Technical Standard	CABAC Flight Control and Management System	General Specification for Inertial Navigation Devices of Civil Unmanned Aircraft Systems  
+158	C Technical Standard	CABAC Flight Control and Management System	General Specification for Inertial/Satellite Integrated Navigation of Civil Unmanned Aircraft Systems  
+159	C Technical Standard	CABAC Flight Control and Management System	General Specification for Satellite Navigation of Civil Unmanned Aircraft Systems  
+160	C Technical Standard	CABAC Flight Control and Management System	Software Design Specification for Navigation Systems of Civil Unmanned Aircraft  
+161	C Technical Standard	CABAC Flight Control and Management System	General Specification for Navigation Systems of Civil Unmanned Aircraft Systems  
+162	C Technical Standard	CABAC Flight Control and Management System	Technical Requirements for Navigation and Positioning of Civil Unmanned Aircraft Systems  
+163	C Technical Standard	CABAC Flight Control and Management System	Design Requirements for Test Equipment of Civil Unmanned Aircraft Systems	C Technical Standard	CABAC Flight Control and Management System	…  
+164	C Technical Standard	CABAD Mechanical and Electrical/Electronic Systems	Electrical Interface Design Requirements for Civil Unmanned Aircraft Systems  
+165	C Technical Standard	CABAD Mechanical and Electrical/Electronic Systems	Design Specification for Power Supply Systems of Civil Unmanned Aircraft	C Technical Standard	CABAD Mechanical and Electrical/Electronic Systems	…  
+166	C Technical Standard	CAAD Other	Autonomous Control Level Requirements for Civil Unmanned Aircraft Systems	2020-0937T-HB  
+167	C Technical Standard	CAAD Other	Specification for Compilation of Unmanned Aircraft System Flight Manuals	2020-0928T-HB  
+168	C Technical Standard	CAAD Other	Specification for Compilation of Unmanned Aircraft System Maintenance Manuals	2020-0929T-HB	C Technical Standard	CAAD Other	…  
+169	C Technical Standard	CABB Data Link	General Requirements for Data Links of Civil Unmanned Aircraft Systems	2020-0933T-HB  
+170	C Technical Standard	CABB Data Link	General Requirements for Installation of Data Link Airborne Equipment on Civil Large and Medium Unmanned Helicopter Systems  
+171	C Technical Standard	CABB Data Link	Data Interface Requirements for Unmanned Aircraft Ground-Air Communications	C Technical Standard	CABB Data Link	…  
+172	C Technical Standard	CABDA Actuation-Type Mission Systems	General Requirements for Servo and Actuation Systems of Civil Large and Medium Fixed-Wing Unmanned Aircraft	C Technical Standard	CABDA Actuation-Type Mission Systems	…  
+173	C Technical Standard	CABDB Information-Type Mission Systems	Interface Requirements for Electro-Optical Mission Payload Equipment on Civil Large and Medium Unmanned Aircraft	20210895-T-469  
+174	C Technical Standard	CABDB Information-Type Mission Systems	Design Requirements for Synthetic Aperture Radar Systems on Civil Unmanned Aircraft  
+175	C Technical Standard	CABDB Information-Type Mission Systems	Design Specification for Synthetic Aperture Radar Servo Systems on Civil Unmanned Aircraft  
+176	C Technical Standard	CABDB Information-Type Mission Systems	General Requirements for Mission Payload Data Transmission Interfaces of Large and Medium Unmanned Aircraft Systems  
+177	C Technical Standard	CABDB Information-Type Mission Systems	General Requirements for Digital On-Site Interconnection Buses of Large and Medium Unmanned Aircraft Mission Systems  
+178	C Technical Standard	CABDB Information-Type Mission Systems	General Requirements for Payload Image Compression of Large and Medium Unmanned Aircraft Systems	C Technical Standard	CABDB Information-Type Mission Systems	…
+
+179	C Technical Standard	CABEA Maintenance Support Information System	General Requirements for UAV System Information Analysis and Management Equipment	C Technical Standard	CABEA Maintenance Support Information System	…  
+180	C Technical Standard	CABEB Support Resources	Electrical Interface Design Requirements for UAV Avionics Test Equipment	C Technical Standard	CABEB Support Resources	…  
+181	C Technical Standard	CAC Component Level	General Requirements for Photovoltaic Modules of Solar-Powered UAVs	C Technical Standard	CAC Component Level	…  
+182	C Technical Standard	CBAA UAV Platform	General Requirements for Multi-Rotor UAV Systems	HB 8566-2019  
+183	C Technical Standard	CBAA UAV Platform	General Requirements for Light and Small Unmanned Helicopter Systems	HB 8567-2019  
+184	C Technical Standard	CBAA UAV Platform	General Requirements for Civil Light and Small Fixed-Wing UAV Systems	HB 8591-2020  
+185	C Technical Standard	CBAA UAV Platform	Flight Performance of Civil Light and Small Multi-Rotor UAV Systems	HB 8593-2021  
+186	C Technical Standard	CBAA UAV Platform	General Requirements for Flight Control and Navigation Systems of Light and Small Multi-Rotor UAVs	GB/T 38997-2020  
+187	C Technical Standard	CBAA UAV Platform	General Requirements for Flight Control Systems of Civil Light and Small Fixed-Wing UAVs	GB/T 38996-2020  
+188	C Technical Standard	CBAA UAV Platform	General Requirements for Flight Control Systems of Civil Light and Small Unmanned Helicopters	GB/T 38911-2020  
+189	C Technical Standard	CBAA UAV Platform	General Requirements for Civil Vertical Take-Off and Landing Fixed-Wing UAV Systems	2020-0936T-HB  
+190	C Technical Standard	CBAA UAV Platform	General Requirements for Visual-Inertial Odometry of Civil Light and Small Multi-Rotor UAV Systems	2020-0940T-HB  
+191	C Technical Standard	CBAA UAV Platform	Technical Requirements for Automatic Obstacle Avoidance Systems of Civil Light and Small Multi-Rotor UAVs  
+192	C Technical Standard	CBAA UAV Platform	Controllability and Stability of Civil Light and Small Fixed-Wing UAVs  
+193	C Technical Standard	CBAA UAV Platform	General Requirements for Onboard Computer Interfaces of Civil Light and Small UAVs  
+194	C Technical Standard	CBAA UAV Platform	Technical Specifications for Conflict Detection and Avoidance of Civil UAVs	C Technical Standard	CBAA UAV Platform	…  
+195	C Technical Standard	CBAB Power Plant	Specification for Lithium-Ion Batteries and Battery Packs for Unmanned Aircraft	20184712-T-339  
+196	C Technical Standard	CBAB Power Plant	Hydrogen Fuel Cell Power Generation Systems for UAVs	GB/T 38954-2020  
+197	C Technical Standard	CBAB Power Plant	General Specification for Brushless Servo Motor Systems for Multi-Rotor UAVs	GB/T 39567-2020  
+198	C Technical Standard	CBAB Power Plant	Technical Requirements for Power Motors of Civil Light and Small Multi-Rotor UAVs  
+199	C Technical Standard	CBAB Power Plant	Technical Requirements for Electronic Speed Controllers of Civil Light and Small Multi-Rotor UAVs  
+200	C Technical Standard	CBAB Power Plant	Technical Requirements for Propellers of Civil Light and Small Multi-Rotor UAVs  
+201	C Technical Standard	CBAB Power Plant	Design Requirements for Small and Micro Gas Turbine Power Plants of Light and Small UAVs  
+202	C Technical Standard	CBAB Power Plant	Design Requirements for Small Turboshaft Power Plants of Light and Small UAVs  
+203	C Technical Standard	CBAB Power Plant	Design Requirements for Small Turboprop Power Plants of Light and Small UAVs  
+204	C Technical Standard	CBAB Power Plant	Design Requirements for Small Oil-Electric Hybrid Power Plants of Light and Small UAVs  
+205	C Technical Standard	CBAB Power Plant	Design Requirements for Small Piston Power Plants of Light and Small UAVs	C Technical Standard	CBAB Power Plant	…  
+206	C Technical Standard	CBAC Data Link	Performance Requirements and Test Methods for Antennas of Unmanned Aircraft	2020-1186T-YD  
+207	C Technical Standard	CBAC Data Link	Communication Application Scenarios and Requirements for Civil Unmanned Aircraft	YD/T 3585-2019  
+208	C Technical Standard	CBAC Data Link	Data Requirements for Remote Control and Telemetry of Civil Light and Small UAV Systems  
+209	C Technical Standard	CBAC Data Link	Safety Operation Specifications for C2 Link of Civil Unmanned Aircraft	C Technical Standard	CBAC Data Link	…  
+210	C Technical Standard	CBAD Ground Control Unit	Technical Requirements and Evaluation for Ergonomics of Portable Remote Control Units for Civil Light and Small UAV Systems  
+211	C Technical Standard	CBAD Ground Control Unit	General Requirements for Portable Ground Control Units of Civil Light and Small UAV Systems	HB 8595-2021  
+212	C Technical Standard	CBAD Ground Control Unit	General Requirements for Shelter-Type Ground Control Stations of Civil Light and Small Fixed-Wing UAV Systems	2020-0932T-HB  
+213	C Technical Standard	CBAD Ground Control Unit	Software Requirements for Ground Control Units of Civil Light and Small Multi-Rotor UAV Systems	2020-0472T-HB  
+214	C Technical Standard	CBAD Ground Control Unit	Safety Operation Specifications for Ground Stations of Civil Unmanned Aircraft	C Technical Standard	CBAD Ground Control Unit	…  
+215	C Technical Standard	CBAE Network Communication Unit	General Technical Requirements for Public Network Communication Service Management Platforms for Civil Unmanned Aircraft	2018-0154T-YD  
+216	C Technical Standard	CBAE Network Communication Unit	General Specifications for UAV Network Communication  
+217	C Technical Standard	CBAE Network Communication Unit	Channel Protocol Requirements for UAV Network Communication	C Technical Standard	CBAE Network Communication Unit	…  
+218	C Technical Standard	CBAF Mission Payload	General Requirements for Servo and Actuation Systems of Civil Light and Small UAVs  
+219	C Technical Standard	CBAF Mission Payload	General Requirements for Mission Payload Interfaces of Civil Light and Small UAV Systems	2020-0373T-HB	C Technical Standard	CBAF Mission Payload	…  
+220	C Technical Standard	CBBA Function	Test Methods for Automatic Obstacle Avoidance Systems of Civil Light and Small Multi-Rotor UAVs	C Technical Standard	CBBA Function	…  
+221	C Technical Standard	CBBB Performance	Requirements and Test Methods for Wind Resistance of Civil Light and Small UAV Systems	GB/T 38930-2020  
+222	C Technical Standard	CBBB Performance	Ground Taxi Test Methods for Civil Light and Small UAV Systems	2020-0930T-HB  
+223	C Technical Standard	CBBB Performance	Classification and Evaluation of Human Injury Levels from Sharp Rotor Blade Contact of Civil Light and Small UAVs  
+224	C Technical Standard	CBBB Performance	Classification and Criteria for Human Injury from Collision with Civil Light and Small UAVs  
+225	C Technical Standard	CBBB Performance	Test Methods for Collision Safety of Civil Light and Small UAVs: Blade Cut and Puncture Test	2020-0935T-HB  
+226	C Technical Standard	CBBB Performance	Test Methods for Collision Safety of Civil Light and Small UAVs: Horizontal Impact Test	2020-0934T-HB  
+227	C Technical Standard	CBBB Performance	Test Methods for Collision Safety of Civil Light and Small UAVs: Electric Energy System Collision Test  
+228	C Technical Standard	CBBB Performance	Test Methods for Collision Safety of Civil Light and Small UAVs: Drop Collision Human Injury Test  
+229	C Technical Standard	CBBB Performance	Flight Test Requirements for Flight Performance of Civil Light and Small Fixed-Wing UAV Systems  
+230	C Technical Standard	CBBB Performance	Flight Test Requirements for Handling and Stability Characteristics of Civil Light and Small Fixed-Wing UAV Systems  
+231	C Technical Standard	CBBB Performance	Dynamic Collision Test Methods for Airframe Structures of Civil Light and Small UAVs  
+232	C Technical Standard	CBBB Performance	Test Methods for Collision Safety of Civil Light and Small UAVs: Ground High-Value Object Collision Test  
+233	C Technical Standard	CBBB Performance	Operational Performance Specifications for Civil Unmanned Aircraft	C Technical Standard	CBBB Performance	…  
+234	C Technical Standard	CBBC Environmental Adaptability	Environmental Test Methods for Civil Light and Small UAV Systems – Part 1: General Principles	GB/T 38924.1-2020  
+235	C Technical Standard	CBBC Environmental Adaptability	Environmental Test Methods for Civil Light and Small UAV Systems – Part 2: Low Temperature Test	GB/T 38924.2-2020  
+236	C Technical Standard	CBBC Environmental Adaptability	Environmental Test Methods for Civil Light and Small UAV Systems – Part 3: High Temperature Test	GB/T 38924.3-2020  
+237	C Technical Standard	CBBC Environmental Adaptability	Environmental Test Methods for Civil Light and Small UAV Systems – Part 4: Temperature and Altitude Test	GB/T 38924.4-2020  
+238	C Technical Standard	CBBC Environmental Adaptability	Environmental Test Methods for Civil Light and Small UAV Systems – Part 5: Shock Test	GB/T 38924.5-2020  
+239	C Technical Standard	CBBC Environmental Adaptability	Environmental Test Methods for Civil Light and Small UAV Systems – Part 6: Vibration Test	GB/T 38924.6-2020  
+240	C Technical Standard	CBBC Environmental Adaptability	Environmental Test Methods for Civil Light and Small UAV Systems – Part 7: Damp Heat Test	GB/T 38924.7-2020  
+241	C Technical Standard	CBBC Environmental Adaptability	Environmental Test Methods for Civil Light and Small UAV Systems – Part 8: Salt Spray Test	GB/T 38924.8-2020  
+242	C Technical Standard	CBBC Environmental Adaptability	Environmental Test Methods for Civil Light and Small UAV Systems – Part 9: Waterproof Test	GB/T 38924.9-2020  
+243	C Technical Standard	CBBC Environmental Adaptability	Environmental Test Methods for Civil Light and Small UAV Systems – Part 10: Sand and Dust Test	GB/T 38924.10-2020  
+244	C Technical Standard	CBBC Environmental Adaptability	Environmental Test Methods for Civil Light and Small UAV Systems – Part 11: Mold Test	20202941-T-469  
+245	C Technical Standard	CBBC Environmental Adaptability	Environmental Test Methods for Civil Light and Small UAV Systems – Part X: Solar Radiation Test  
+246	C Technical Standard	CBBC Environmental Adaptability	Environmental Test Methods for Civil Light and Small UAV Systems – Part X: Fluid Sensitivity Test	C Technical Standard	CBBC Environmental Adaptability	…  
+247	C Technical Standard	CBBD Electromagnetic Compatibility	Requirements and Test Methods for Electromagnetic Compatibility of Civil Light and Small UAV Systems	GB/T 38909-2020	C Technical Standard	CBBD Electromagnetic Compatibility	…  
+248	C Technical Standard	CBBE Other	Test Methods for Civil Multi-Rotor UAV Systems	GB/T 38058-2019  
+249	C Technical Standard	CBBE Other	Test Methods for Civil Light and Small Fixed-Wing UAV Systems	HB 8579-2020  
+250	C Technical Standard	CBBE Other	Flight Test Requirements for Ground Control Units of Civil Light and Small UAV Systems  
+251	C Technical Standard	CBBE Other	General Flight Test Requirements for Civil Light and Small Fixed-Wing UAV Systems  
+252	C Technical Standard	CBBE Other	General Ground Test Requirements for Civil Light and Small Fixed-Wing UAV Systems  
+253	C Technical Standard	CBBE Other	General Requirements for Detection Equipment of Servo Mechanisms for Light and Small Fixed-Wing UAVs
+
+254	C Technical Standard	CBBE Other	General Requirements for UAV Ground Test Systems	C Technical Standard	CBBE Other	…  
+255	C Technical Standard	CBCA UAV Swarm	UAV Swarm Autonomy Level Evaluation  
+256	C Technical Standard	CBCA UAV Swarm	UAV Swarm Control System Architecture Description  
+257	C Technical Standard	CBCA UAV Swarm	UAV Swarm Control System Conformity Testing  
+258	C Technical Standard	CBCA UAV Swarm	UAV Swarm Control System Information Model  
+259	C Technical Standard	CBCA UAV Swarm	UAV Swarm Control System Interface Control	C Technical Standard	CBCA UAV Swarm	…  
+260	C Technical Standard	CBCB Networked UAV	General Requirements for Networked UAVs	C Technical Standard	CBCB Networked UAV	…  
+261	C Technical Standard	CBCC Intelligent UAV	General Requirements for Intelligent UAVs	C Technical Standard	CBCC Intelligent UAV	…  
+262	C Technical Standard	CBD Other	Process Work Requirements for Light and Small UAV Development  
+263	C Technical Standard	CBD Other	Requirements for Compilation of Process Assurance Plans for Light and Small UAVs  
+264	C Technical Standard	CBD Other	Requirements for Special Process Control of Light and Small UAVs  
+265	C Technical Standard	CBD Other	Requirements for Calibration and Repair of Process Equipment for Light and Small UAVs  
+266	C Technical Standard	CBD Other	UAV Service Operation Management System  
+267	C Technical Standard	CBD Other	UAV Geographic Information Integrated Management System  
+268	C Technical Standard	CBD Other	Technical Requirements for Civil Unmanned Aircraft Flight Data Authentication Based on Blockchain Technology	C Technical Standard	CBD Other	…  
+269	D Industry Application Standard	DA Agriculture	Technical Specification for Quality Evaluation of Plant Protection Unmanned Aircraft	NY/T 3213-2018  
+270	D Industry Application Standard	DA Agriculture	Technical Guidelines for Release of Trichogramma by UAV	LY/T 3028-2018  
+271	D Industry Application Standard	DA Agriculture	Technical Specification for Safe Pesticide Application by Plant Protection Unmanned Aircraft	LX17933  
+272	D Industry Application Standard	DA Agriculture	Operation Quality of Plant Protection Unmanned Aircraft	LX19528  
+273	D Industry Application Standard	DA Agriculture	Technical Specification for Quality Evaluation of Remote-Controlled Flight Seeders	8764  
+274	D Industry Application Standard	DA Agriculture	Operation Procedures for Cotton Defoliation and Ripening by Remote-Controlled Flight Sprayers	8802  
+275	D Industry Application Standard	DA Agriculture	Technical Specification for Operation of Remote-Controlled Flight Sprayers for Wheat Pest Control	8804  
+276	D Industry Application Standard	DA Agriculture	Plant Protection Unmanned Aircraft Terminology	T/CAMA 2-2019  
+277	D Industry Application Standard	DA Agriculture	Plant Protection Unmanned Aircraft Classification and Model Numbering Rules	T/CAMA 3-2019  
+278	D Industry Application Standard	DA Agriculture	Plant Protection Unmanned Aircraft Safety Operation Procedures	T/CAMA 4-2019  
+279	D Industry Application Standard	DA Agriculture	Plant Protection Unmanned Aircraft Pesticide Use Procedures	T/CAMA 5-2019  
+280	D Industry Application Standard	DA Agriculture	Plant Protection Unmanned Aircraft Cloud System Interface Data Specification	T/CAMA 7-2019  
+281	D Industry Application Standard	DA Agriculture	Plant Protection Unmanned Aircraft Electromagnetic Compatibility Test Method	T/CAMA 8-2019  
+282	D Industry Application Standard	DA Agriculture	Plant Protection Unmanned Aircraft Pilot Training Requirements	T/CAMA 9-2019  
+283	D Industry Application Standard	DA Agriculture	Plant Protection Unmanned Aircraft Operator Requirements	T/CAMA 10-2019  
+284	D Industry Application Standard	DA Agriculture	Operation Quality of Granule Spreading Unmanned Aircraft  
+285	D Industry Application Standard	DA Agriculture	Technical Specification for Quality Evaluation of Feed Delivery Unmanned Aircraft  
+286	D Industry Application Standard	DA Agriculture	Operation Quality of Feed Delivery Unmanned Aircraft  
+287	D Industry Application Standard	DA Agriculture	Technical Specification for Quality Evaluation of Agricultural Remote Sensing Unmanned Aircraft  
+288	D Industry Application Standard	DA Agriculture	Operation Quality of Agricultural Remote Sensing Unmanned Aircraft	D Industry Application Standard	DA Agriculture	…  
+289	D Industry Application Standard	DB Electric Power	Unmanned Helicopter Inspection System for Overhead Transmission Lines	DL/T 1578-2016  
+290	D Industry Application Standard	DB Electric Power	Technical Guidelines for UAV Inspection Operations on Overhead Transmission Lines	DL/T 1482-2015  
+291	D Industry Application Standard	DB Electric Power	Acceptance Specification for Unmanned Helicopter Inspection System for Overhead Transmission Lines  
+292	D Industry Application Standard	DB Electric Power	Fixed-Wing UAV Inspection System for Overhead Transmission Lines  
+293	D Industry Application Standard	DB Electric Power	Test and Inspection Methods for Fixed-Wing UAV Inspection System for Overhead Transmission Lines  
+294	D Industry Application Standard	DB Electric Power	Acceptance Specification for Fixed-Wing UAV Inspection System for Overhead Transmission Lines  
+295	D Industry Application Standard	DB Electric Power	General Requirements for Electric Power Inspection UAVs  
+296	D Industry Application Standard	DB Electric Power	Safety Work Procedures for UAV Inspection Operations on Overhead Transmission Lines  
+297	D Industry Application Standard	DB Electric Power	Technical Specification for Electro-Optical Pods of UAV Inspection Systems for Overhead Transmission Lines  
+298	D Industry Application Standard	DB Electric Power	Technical Specification for Data Processing of UAV Inspection for Overhead Transmission Lines  
+299	D Industry Application Standard	DB Electric Power	Technical Specification for Monitoring Systems of UAV Inspection for Overhead Transmission Lines  
+300	D Industry Application Standard	DB Electric Power	Technical Specification for Training Simulation of Operators of UAV Inspection Systems for Overhead Transmission Lines  
+301	D Industry Application Standard	DB Electric Power	Guidelines for Classification and Configuration of UAV Inspection Systems for Overhead Transmission Lines  
+302	D Industry Application Standard	DB Electric Power	Application and Management System for UAV Inspection Operations on Overhead Transmission Lines  
+303	D Industry Application Standard	DB Electric Power	Technical Guidelines for UAV-Assisted Maintenance Operations on Overhead Transmission Lines  
+304	D Industry Application Standard	DB Electric Power	Technical Guidelines for UAV Voltage Detection on AC/DC Ultra-High Voltage Transmission Lines  
+305	D Industry Application Standard	DB Electric Power	Safety Distance for UAV Inspection Operations on Overhead Transmission Lines  
+306	D Industry Application Standard	DB Electric Power	Technical Guidelines for Benefit Evaluation of UAV Inspection for Overhead Transmission Lines  
+307	D Industry Application Standard	DB Electric Power	Technical Requirements for Autonomous Inspection UAV Systems for Transmission Lines  
+308	D Industry Application Standard	DB Electric Power	Technical Specifications and Requirements for Intelligent Data Collection and Processing by UAVs for Transmission Lines  
+309	D Industry Application Standard	DB Electric Power	Requirements for Application and Management System of Refined UAV Inspection for Overhead Transmission Lines  
+310	D Industry Application Standard	DB Electric Power	Requirements for Application and Management System of UAV Channel Tree Obstacle Inspection for Overhead Transmission Lines  
+311	D Industry Application Standard	DB Electric Power	Technical Requirements for UAV Inspection Systems in Substations  
+312	D Industry Application Standard	DB Electric Power	Guidelines for UAV Inspection Operations in Substations  
+313	D Industry Application Standard	DB Electric Power	Technical Procedures for Multi-Aircraft Collaborative Inspection Operations of Power Grid Equipment  
+314	D Industry Application Standard	DB Electric Power	Technical Procedures for Multi-Aircraft Collaborative Disaster Relief Operations of Power Grid Equipment  
+315	D Industry Application Standard	DB Electric Power	Technical Guidelines for Information Security of UAV Inspection of Power Grid Equipment	D Industry Application Standard	DB Electric Power	…	D Industry Application Standard	DC Police Use	…  
+316	D Industry Application Standard	DD Surveying and Mapping	Basic Safety Requirements for UAV Aerial Photography Operations	CH/Z 3001-2010  
+317	D Industry Application Standard	DD Surveying and Mapping	Technical Requirements for UAV Aerial Photography Systems	CH/Z 3002-2010  
+318	D Industry Application Standard	DD Surveying and Mapping	UAV Remote Sensing Surveying and Mapping – Registration Specification for UAV Remote Sensing System Resources	20191888-T-466  
+319	D Industry Application Standard	DD Surveying and Mapping	UAV Remote Sensing Surveying and Mapping – Information Specification for UAV Remote Sensing Network Operation Management	20191889-T-466  
+320	D Industry Application Standard	DD Surveying and Mapping	Technical Specification for Multi-Sensor Monitoring and Consistency Calibration of UAV Low-Altitude Remote Sensing	20181636-T-466  
+321	D Industry Application Standard	DD Surveying and Mapping	Technical Guidelines for UAV Surveying and Mapping Operations  
+322	D Industry Application Standard	DD Surveying and Mapping	Operation Procedures for UAV Exploration  
+323	D Industry Application Standard	DD Surveying and Mapping	Ground Station Control System for Surveying and Mapping UAVs  
+324	D Industry Application Standard	DD Surveying and Mapping	Specification for Low-Altitude Digital Aerial Photography and Data Processing	GB/T 39612-2020  
+325	D Industry Application Standard	DD Surveying and Mapping	Coding Specification for Fusion of Video Stream and Spatiotemporal Information	20181626-T-466  
+326	D Industry Application Standard	DD Surveying and Mapping	Technical Specification for Multi-Sensor Monitoring and Consistency Calibration of UAV Low-Altitude Remote Sensing	20181636-T-466  
+327	D Industry Application Standard	DD Surveying and Mapping	UAV Remote Sensing Surveying and Mapping – Registration Specification for UAV Remote Sensing System Resources	20191888-T-466  
+328	D Industry Application Standard	DD Surveying and Mapping	UAV Remote Sensing Surveying and Mapping – Information Specification for UAV Remote Sensing Network Operation Management	20191889-T-466  
+329	D Industry Application Standard	DD Surveying and Mapping	Indoor Operation Specification for Low-Altitude Digital Aerial Photogrammetry  
+330	D Industry Application Standard	DD Surveying and Mapping	Field Operation Specification for Low-Altitude Digital Aerial Photogrammetry  
+331	D Industry Application Standard	DD Surveying and Mapping	Specification for Low-Altitude Digital Aerial Photography	D Industry Application Standard	DD Surveying and Mapping	…  
+332	D Industry Application Standard	DE Emergency Rescue	General Requirements for Emergency Rescue Unmanned Helicopter Systems	D Industry Application Standard	DE Emergency Rescue	…  
+333	D Industry Application Standard	DF Logistics	General Requirements for Cargo Hanging Control of Logistics UAVs	20203640-T-469  
+334	D Industry Application Standard	DF Logistics	General Requirements for Large Cargo UAV Systems  
+335	D Industry Application Standard	DF Logistics	General Requirements for Transport Route Test Flights of Large Cargo UAV Systems  
+336	D Industry Application Standard	DF Logistics	General Requirements for Transport Route Operations of Large Cargo UAV Systems  
+337	D Industry Application Standard	DF Logistics	General Requirements for Ground Command and Control Systems of Large Cargo UAV Systems	D Industry Application Standard	DF Logistics	…  
+338	D Industry Application Standard	DG Other	Technical Specification for Operational Flight of Unmanned Aircraft Systems	MH/T 1069-2018  
+339	D Industry Application Standard	DG Other	Technical Requirements for Intelligent Maintenance of Communication Networks – Part 6: Intelligent Inspection of Communication Networks Based on UAVs	2020-1177T-YD  
+340	D Industry Application Standard	DG Other	Technical Requirements for Emergency Communication High-Altitude Base Stations Based on Tethered UAVs	2019-1051T-YD  
+341	D Industry Application Standard	DG Other	Technical Requirements for Airborne Meteorological Detection Systems on Micro Fixed-Wing UAVs	QX/T 466-2018  
+342	D Industry Application Standard	DG Other	Specification for UAV Aerial Photogrammetry in Oil and Gas Pipeline Engineering	SY/T 7344-2016  
+343	D Industry Application Standard	DG Other	Safety Operation Specification for UAV Oilfield Inspection  
+344	D Industry Application Standard	DG Other	General Requirements for UAV Intelligent Inspection Service Systems for Oilfields	D Industry Application Standard	DG Other	…
+
+**Figure 6: Management Standards Subsystem**
+
+Research and Development Management primarily stipulates the requirements management standards, planning management standards, and other management content during the research and development process of unmanned aircraft systems.
+
+Manufacturing Management refers to the management standards formulated to regulate the manufacturing and production process of unmanned aircraft systems, including project management standards, technical management standards, product management standards, and other standards.
+
+Certification/Airworthiness Management primarily provides classified provisions for airworthiness certification and product certification based on the classification and grading standards, along with other management provisions.
+
+Circulation Management primarily stipulates the sales recordation, import and export, and other management content for unmanned aircraft systems.
+
+Operations Management primarily stipulates the operational standards or specifications to be followed during the operation and use of unmanned aircraft systems, including spectrum management, personnel management, maintenance support, traffic management, countermeasure management, and other standards.
+
+**(III) Technical Standards**
+
+Technical standards are primarily divided, according to the classification and grading method, into standards for large and medium-sized unmanned aircraft systems and standards for micro, light, and small unmanned aircraft systems, as shown in Figure 7.
+
+**Figure 7: Technical Standards Subsystem**
+
+Standards for large and medium-sized unmanned aircraft systems are mainly divided into three parts: system-level standards, subsystem-level standards, and component-level standards. System-level standards primarily include system integration standards, test and flight test standards, specialty engineering standards, and other standards. Among these, system integration standards include general requirements, data interfaces, and other standards; specialty engineering standards include reliability, maintainability, testability, supportability, environmental adaptability, electromagnetic compatibility, human factors engineering, and other standards. Subsystem-level standards primarily include unmanned aircraft platform standards, data link standards, ground control station standards, mission system standards, support and maintenance system standards, and other standards. Among these, unmanned aircraft platform standards include airframe standards, power plant standards, flight control and management system standards, mechanical and electrical/electronic system standards, and other standards; mission system standards include actuation-type mission system standards, information-type mission system standards, and other standards; support and maintenance system standards include maintenance support information system standards, support resource standards, and other standards.
+
+**Key Construction Points for Technical Standards of Large and Medium-Sized Unmanned Aircraft Systems**
+
+System Integration Standards: Focus on the development and revision of standards for fixed-wing unmanned aircraft, unmanned helicopters, near-space unmanned aircraft, solar-powered unmanned aircraft, and manned aircraft converted to unmanned aircraft.
+
+Test and Flight Test Standards: Focus on the development and revision of standards for flight performance flight tests, power plant flight tests, flight control and management system flight tests, data link flight tests, and ground control station flight tests.
+
+Unmanned Aircraft Platform Standards: Focus on the development and revision of standards for aerodynamics, strength, structures, flight control and management systems, and airborne and electrical/electronic systems.
+
+Data Link Standards: Focus on the development and revision of standards for remote control, telemetry, information transmission, and relay.
+
+Ground Control Station Standards: Focus on the development and revision of standards for mission planning, operational control, and display and recording.
+
+Mission System Standards: Focus on the development and revision of standards for visible light mission payloads, infrared mission payloads, radar mission payloads, and laser mission payloads.
+
+Standards for micro, light, and small unmanned aircraft systems are mainly divided into four parts: product standards, testing and evaluation standards, technology integration standards, and other standards. Product standards include unmanned aircraft platform standards, power plant standards, data link standards, ground control unit standards, network communication unit standards, mission payload standards, and other standards. Testing and evaluation standards include functional standards, performance standards, environmental adaptability standards, electromagnetic compatibility standards, and other standards. Technology integration standards include unmanned aircraft swarm standards, networked unmanned aircraft standards, intelligent unmanned aircraft standards, and other standards.
+
+**Key Construction Points for Technical Standards of Micro, Light, and Small Unmanned Aircraft Systems**
+
+Unmanned Aircraft Platform Standards: Focus on the development and revision of standards for multi-rotor unmanned aircraft, fixed-wing unmanned aircraft, unmanned helicopters, vertical take-off and landing unmanned aircraft, and tethered unmanned aircraft.
+
+Power Plant Standards: Focus on the development and revision of standards for electric, fuel-powered, new energy power, and hybrid power.
+
+Data Link Standards: Focus on the development and revision of standards for data terminals, antennas, relays, and communication application scenarios and requirements.
+
+Ground Control Unit Standards: Focus on the development and revision of standards for handheld control units, portable control units, and shelter-type control units.
+
+Mission Payload Standards: Focus on the development and revision of standards for visible light mission payloads, infrared mission payloads, radar mission payloads, and laser mission payloads.
+
+Testing and Evaluation Standards: Focus on the development and revision of testing standards related to the quality, reliability, and safety of unmanned aircraft.
+
+Technology Integration Standards: Focus on the development and revision of standards for unmanned aircraft swarms, networked unmanned aircraft, and intelligent unmanned aircraft.
+
+**(IV) Industry Application Standards**
+
+Industry application standards primarily include agricultural, electric power, police, surveying and mapping, emergency rescue, logistics, and other application standards, as shown in Figure 8.
+
+**Figure 8: Industry Application Standards Subsystem**
+
+**Key Construction Points for Industry Application Standards**
+
+Agricultural Standards: Focus on the development and revision of standards for smart agriculture using unmanned aircraft, plant protection unmanned aircraft, and unmanned aircraft + 5G.
+
+Electric Power Standards: Focus on the development and revision of standards for technical specifications for unmanned aircraft power equipment inspection, test methods, work procedures, management systems, evaluation technology, and application management systems.
+
+Surveying and Mapping Standards: Focus on standards for unmanned aircraft optical image acquisition, LiDAR acquisition, hyperspectral acquisition, unmanned aircraft collected data processing, and calibration and testing of surveying and mapping unmanned aircraft and sensors.
+
+Emergency Rescue Standards: Focus on the development and revision of standards for unmanned aircraft forest firefighting, material delivery, urban fire prevention, and intelligent unmanned aircraft emergency communication rescue systems.
+
+Logistics Standards: Focus on the development and revision of standards for unmanned aircraft urban express delivery, trunk and branch line express delivery, and intelligent unmanned aircraft logistics distribution systems.
+
+**IV. Organization and Implementation**
+
+**Strengthen Overall Coordination.** Strengthen the overall planning and coordinated guidance of domestic and international standardization work in the field of unmanned aircraft systems, coordinate and address major issues in the development, revision, and implementation of standards, supervise and inspect the implementation of unmanned aircraft system standardization work, and promote the systematic construction in an orderly manner.
+
+**Implement Dynamic Updates.** Based on the continuous development of the unmanned aircraft system industry, dynamically update the unmanned aircraft system standards system, and carry out rolling development and revision of unmanned aircraft system standards.
+
+**Emphasize Collaborative Promotion.** Fully leverage the advantageous roles of both the government and market entities. Based on filling gaps, addressing weaknesses, and improving levels, foundational and safety standards shall primarily be national standards, while technical, product, and industry application standards shall primarily be industry standards, achieving coordinated development among national standards, industry standards, association standards, and enterprise standards.
+
+**Strengthen International Exchanges.** Promote international standardization exchanges and cooperation in the field of unmanned aircraft systems, continue deep participation in the development and revision of international standards, and continuously enhance China's capability to participate in international standardization work for unmanned aircraft.

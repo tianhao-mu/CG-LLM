@@ -1,0 +1,7 @@
+# Chinese-language applications (same cases, zh text and zh corpus).
+extends: main.yaml
+name: language
+langs: [zh]
+methods: [regex_engine, cgllm, llm_rules_rag]
+repeats: 1
+method_repeats: {}

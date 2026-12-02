@@ -1,0 +1,1729 @@
+**Civil Unmanned Aircraft System Operation Safety Management Rules (Order No. 1 of 2024 of the Ministry of Transport of the People's Republic of China)**
+
+The *Civil Unmanned Aircraft System Operation Safety Management Rules* were adopted at the 29th Ministerial Meeting on December 15, 2023, and are hereby promulgated, effective as of the date of promulgation.
+
+Minister Li Xiaopeng
+
+January 1, 2024
+
+**Chapter A General Provisions**
+
+**Article 92.1 Purpose and Basis**
+
+These Rules are formulated in accordance with the *Civil Aviation Law of the People's Republic of China*, the *Administrative License Law of the People's Republic of China*, the *Production Safety Law of the People's Republic of China*, the *Interim Regulations on the Flight Management of Unmanned Aircraft Systems*, and other laws and administrative regulations, for the purpose of regulating the operation safety management of civil unmanned aircraft systems.
+
+**Article 92.2 Scope of Application**
+
+(a) These Rules apply to the operation safety management of civil unmanned aircraft systems by the Civil Aviation Administration of China (hereinafter referred to as CAAC) and the Regional Civil Aviation Administration (hereinafter referred to as Regional CAAC).
+
+(b) Any person engaging in the operation of civil unmanned aircraft systems and related activities within the territory of the People's Republic of China shall comply with the provisions of these Rules.
+
+(c) The requirements of Chapter E and Chapter F of these Rules do not apply to the operation of civil unmanned aircraft systems flown indoors; however, when such a venue contains a gathering of people, the person responsible for the operation shall take appropriate measures to ensure personnel safety.
+
+(d) CAAC and Regional CAAC are hereinafter collectively referred to as the Administration.
+
+**Article 92.3 Institutions and Responsibilities**
+
+(a) CAAC is uniformly responsible for the operation safety management of civil unmanned aircraft systems nationwide.
+
+(b) Regional CAAC, in accordance with the provisions of CAAC, is specifically responsible for the operation safety management of civil unmanned aircraft systems within its respective region.
+
+**Article 92.4 Classification of Civil Unmanned Aircraft System Operations**
+
+Based on the principles of operation scenario orientation, operational risk basis, and graded and categorized management, the operation of civil unmanned aircraft systems is classified into three categories: Open Category, Specific Category, and Certified Category.
+
+Open Category operation refers to an operational mode where, through operational safety assessment, the risk of the corresponding operation scenario is determined to be low, and the operator can mitigate the corresponding operational risks by complying with the general operational requirements prescribed by the Administration.
+
+Specific Category operation refers to an operational mode where, through operational safety assessment, the risk of the corresponding operation scenario is determined to be present to a certain degree, and the operator, in addition to complying with the general operational requirements prescribed by the Administration, shall formulate corresponding risk mitigation measures before operation to achieve the prevention of the corresponding operational risks.
+
+Certified Category operation refers to an operational mode where, through operational safety assessment, the risk of the corresponding operation scenario is determined to be high, and the operator, in addition to complying with all operational requirements prescribed by the Administration, shall formulate comprehensive risk mitigation measures before operation to achieve the control of the corresponding operational risks.
+
+**Article 92.5 Comprehensive Management Platform for Civil Unmanned Aircraft Systems**
+
+The Comprehensive Management Platform for Civil Unmanned Aircraft Systems is an integral part of the National Integrated Supervision and Service Platform for Unmanned Aircraft Systems. It is a unified platform established by the Administration to realize functions such as remote pilot management, registration management, airworthiness management, air traffic management, and operations management, and to provide corresponding services.
+
+**Chapter B Remote Pilot Management**
+
+**Article 92.51 Safety Operation Requirements**
+
+(a) Persons operating micro or light civil unmanned aircraft systems are not required to obtain a remote pilot license but shall comply with the following safety operation requirements:
+(1) Be proficient in the operation methods of the relevant aircraft type, and understand risk warning information and relevant management systems.
+(2) Persons with no civil capacity may only operate micro civil unmanned aircraft systems; persons with limited civil capacity may only operate micro and light civil unmanned aircraft systems.
+(3) When a person with no civil capacity operates a micro civil unmanned aircraft system, or a person with limited civil capacity operates a light civil unmanned aircraft system, a person with full civil capacity who meets the conditions specified in subparagraph (1) of this paragraph shall provide on-site guidance.
+(4) Persons operating light civil unmanned aircraft systems within controlled airspace for unmanned aircraft systems shall have full civil capacity and shall have passed the theoretical training and examination prescribed by the Administration, obtaining a certificate of qualification for safety operation theoretical training.
+
+(b) Persons operating small, medium, or large civil unmanned aircraft systems shall comply with the following safety operation requirements:
+(1) Except for the circumstances specified in subparagraphs (2) and (3) of this paragraph, obtain a valid corresponding remote pilot license prescribed by the Administration, and carry such license when exercising the corresponding privileges.
+(2) Persons operating agricultural unmanned aircraft systems with a maximum takeoff weight not exceeding 150 kilograms within the permissible flight airspace above agricultural, forestry, animal husbandry, and fishery areas for agricultural, forestry, animal husbandry, and fishery operation flight activities (hereinafter referred to as conventional agricultural unmanned aircraft system operation flight activities) are not required to obtain a remote pilot license but shall be trained and assessed by the producer of the agricultural unmanned aircraft system in accordance with the content prescribed by CAAC and the Ministry of Agriculture and Rural Affairs, and obtain an operation certificate upon passing.
+(3) Operators implementing distributed operation of civil unmanned aircraft systems shall obtain the corresponding remote pilot license as prescribed by the Administration.
+
+(c) When operating a civil unmanned aircraft system for beyond visual line of sight (BVLOS) operations, the following safety operation requirements shall be met:
+(1) Hold a small or medium civil unmanned aircraft system remote pilot license with the appropriate category, class, and type rating (if applicable) suitable for the aircraft being operated, as well as a BVLOS rating.
+(2) Hold a large civil unmanned aircraft system remote pilot license with the appropriate category, class, and type rating (if applicable) suitable for the aircraft being operated.
+
+(d) When operating a civil unmanned aircraft system for specific special operations involving high risks, the operator shall hold a remote pilot license with the appropriate category, class, and type rating (if applicable), as well as the corresponding specific operation safety risk rating.
+
+(e) Persons providing safety operation training for applicants for civil unmanned aircraft system remote pilot licenses and ratings, and recommending them for the examinations required for the license and ratings, shall hold a remote pilot license with the appropriate category, class, and type rating (if applicable), as well as the corresponding BVLOS rating and instructor rating.
+
+(f) For the following operations, remote pilots serving as required crew members of the civil unmanned aircraft system flight crew shall hold a valid medical certificate meeting the requirements of the *Rules for the Administration of Medical Certificates for Civil Aviation Personnel* (CCAR-67FS), and carry such certificate when exercising the privileges on the license:
+(1) International Instrument Flight Rules (IFR) operations.
+(2) Circumstances determined by the Administration through evaluation procedures to require a medical certificate.
+
+**Article 92.53 Remote Pilot Licenses and Ratings**
+
+(a) For applicants who have completed the corresponding training prescribed by the Administration and meet the requirements for the applied license, the following corresponding types of licenses shall be issued:
+(1) Small Civil Unmanned Aircraft System Remote Pilot License.
+(2) Medium Civil Unmanned Aircraft System Remote Pilot License.
+(3) Large Civil Unmanned Aircraft System Remote Pilot License.
+
+(b) For applicants who have completed the corresponding training prescribed by the Administration and meet the requirements for the applied category and class ratings, the following corresponding ratings shall be endorsed on their license:
+(1) Category Ratings:
+    (i) Airplane.
+    (ii) Airship.
+    (iii) Glider.
+    (iv) Rotorcraft.
+    (v) Powered Lift.
+    (vi) Free Balloon.
+    (vii) Special Class.
+(2) For civil unmanned aircraft systems and associated remote control stations certified for single-pilot operation, possessing similar handling characteristics, performance, and features, the corresponding class rating shall be determined by the Administration.
+
+(c) For the following aircraft, when the applicant has completed the corresponding training prescribed by the Administration and meets the requirements for the applied type rating, the corresponding type rating shall be endorsed on their license:
+(1) Civil unmanned aircraft systems and associated remote control stations certified for a minimum crew of at least two pilots.
+(2) Civil unmanned aircraft systems and associated remote control stations determined by the Administration through evaluation procedures to require a type rating.
+
+(d) For applicants who have completed the corresponding training prescribed by the Administration and meet the requirements for the applied BVLOS rating, the corresponding BVLOS rating shall be endorsed on their small or medium civil unmanned aircraft system remote pilot license.
+
+(e) For applicants who have completed the corresponding training prescribed by the Administration and meet the requirements for the applied instructor rating, the corresponding instructor rating shall be endorsed on their license.
+
+**Article 92.55 Eligibility Conditions for License and Rating Applications**
+
+Applicants for a civil unmanned aircraft system remote pilot license and corresponding ratings shall meet the following conditions:
+(a) Possess full civil capacity.
+(b) Have no medical history of diseases that may affect the control behavior of civil unmanned aircraft systems, and have no record of drug abuse.
+(c) Have no record of criminal punishment within the last 5 years for intentional crimes endangering national security, public safety, or infringing upon citizens' personal rights, or disrupting public order.
+(d) Hold a valid medical certificate issued in accordance with Article 92.51(f) of these Rules (if applicable); if the applicant cannot meet the requirements of this paragraph, the Administration shall endorse the corresponding limitation on their license.
+(e) Have completed the aeronautical knowledge training for the corresponding civil unmanned aircraft system rating, with the authorized instructor providing the training or evaluating the applicant's self-study signing the applicant's training record to confirm that the applicant may take the prescribed theoretical examination; have passed the corresponding aeronautical knowledge theoretical examination in accordance with Article 92.75 of this Chapter.
+(f) Have completed the control skill training for the corresponding civil unmanned aircraft system rating, meeting the flight experience requirements applicable to the applied civil unmanned aircraft system rating, with the authorized instructor providing the training signing the applicant's training record to confirm that the applicant may take the prescribed practical test; have passed the corresponding control skill practical test in accordance with Article 92.75 of this Chapter.
+(g) If a license is suspended, the holder shall not apply for any license or rating under this Chapter during the suspension period.
+
+**Article 92.57 Application Materials for Licenses and Ratings**
+
+(a) Applicants meeting the conditions specified in this Chapter shall submit an application for a license or rating to the Administration in the prescribed format and shall be responsible for the authenticity of the substantive content of the application materials.
+(b) When submitting the application, the applicant shall also submit the following materials:
+(1) Identity certificate.
+(2) A statement of the corresponding physical condition meeting the Administration's requirements, including the absence of a medical history of diseases that may affect the control behavior of civil unmanned aircraft systems and the absence of a record of drug abuse.
+(3) A declaration of no record of criminal punishment within the last 5 years for intentional crimes endangering national security, public safety, or infringing upon citizens' personal rights, or disrupting public order.
+(4) Valid score report for the passed theoretical examination.
+(5) Proof of qualification of the authorized instructor.
+(6) Legal proof of training flight activities.
+(7) Flight experience record information.
+(8) Proof of passing the practical test.
+
+**Article 92.59 Issuance of Licenses and Ratings**
+
+(a) Acceptance, review, and approval of applications:
+(1) If the application materials are incomplete or do not conform to the format requirements, the Administration shall, within 5 working days, inform the applicant in one notice of all the content that needs to be supplemented; if the Administration fails to inform within the time limit, the application shall be deemed accepted from the date of receipt of the application materials. If the application materials are complete and conform to the format requirements, or if the applicant submits all the supplemented application materials as required by the Administration, the Administration shall accept the application.
+(2) The Administration shall, within 20 working days from the date of accepting the application, review the application materials and make a written decision on whether to approve.
+(3) For applications that meet the application conditions, a decision to approve shall be made, and the Administration shall issue the corresponding license and endorse the approved ratings or other remarks. For applications that do not meet the application conditions, a decision of disapproval shall be made, stating the reasons and informing the applicant of their right to apply for administrative reconsideration or initiate administrative litigation in accordance with the law.
+
+(b) If, due to the characteristics of the civil unmanned aircraft system used in the control skill training or practical test, the applicant cannot complete the prescribed remote pilot control maneuvers and therefore fails to fully meet the flight skill requirements specified in these Rules, but meets all other requirements for the applied license or rating, the Administration may issue a license or rating endorsed with the corresponding limitation.
+
+**Article 92.61 Validity Period of Licenses and Ratings**
+
+**(a)** The validity period of an operator certificate issued under this Chapter shall be six (6) years. Where the certificate is re-issued due to changes in ratings or remarks during the validity period, the validity period shall commence from the date of re-issuance.
+
+**(b)** For a flight instructor rating, the validity period shall expire at the end of the thirty-sixth (36th) calendar month following the month of issuance. Where a new flight instructor rating is added during the validity period in accordance with Article 92.93 of this Chapter, the validity period shall commence from the date of addition.
+
+**Article 92.63 Renewal of Certificate and Ratings**
+
+**(a)** A certificate holder shall apply to the Civil Aviation Authority for re-issuance of the certificate no later than thirty (30) working days prior to the expiration date of the certificate, and shall present the records of the most recent satisfactory proficiency check or recurrent check.
+
+**(b)** A holder of a flight instructor rating may apply for renewal no later than thirty (30) working days prior to the expiration date of the flight instructor rating, provided that the following conditions are met:
+
+(1) If the holder passes the practical test for any one of the flight instructor ratings held, all flight instructor ratings held by the holder shall be deemed renewed, except where the proficiency check or recurrent check for the corresponding aircraft category, class, and type rating (if applicable) on the operator certificate is not within the validity period.
+
+(2) Where renewal is carried out in accordance with subparagraph (1) of this paragraph, the validity period of the flight instructor rating shall commence from the date of renewal.
+
+**Article 92.65 Re-issuance after Expiration of Certificate and Ratings**
+
+**(a)** Re-issuance after Expiration of Certificate
+An applicant whose certificate has expired must re-pass the knowledge test and practical test for the corresponding ratings on the certificate before applying for re-issuance of the corresponding certificate.
+
+**(b)** Re-issuance after Expiration of Flight Instructor Rating
+(1) An applicant whose flight instructor rating has expired must re-pass the practical test for any one of the flight instructor ratings on the certificate before the flight instructor rating can be reinstated.
+(2) When the rating corresponding to the flight instructor rating on the operator certificate does not meet the corresponding proficiency check or recurrent check requirements, the privileges of the flight instructor rating shall be automatically forfeited, unless the operator reinstates the corresponding rating on the operator certificate in accordance with this Chapter. The reinstatement of the flight instructor rating requires re-passing the knowledge test and practical test in accordance with the requirements of this Chapter for issuing flight instructor ratings.
+
+**Article 92.67 Amendment, Surrender, and Cancellation of Certificate**
+
+**(a)** To amend personal information on a certificate issued under this Chapter, an application shall be submitted to the Civil Aviation Authority within thirty (30) working days from the date of the change, accompanied by the applicant's current certificate, a copy of the identity document, and other documents evidencing such change.
+
+**(b)** To apply for the issuance of a certificate or rating of a lower privilege category on a certificate issued under this Chapter, a declaration signed by the applicant indicating voluntary surrender of the original certificate or rating and application for the lower privilege certificate or rating shall be submitted to the Civil Aviation Authority.
+
+**(c)** When a certificate holder voluntarily surrenders a held certificate or rating, a declaration signed by the holder indicating voluntary surrender of the original certificate or rating shall be submitted to the Civil Aviation Authority. Upon re-application, the previous flight experience shall be deemed invalid.
+
+**(d)** The Civil Aviation Authority shall handle the cancellation procedures for the corresponding certificate in accordance with the law under the following circumstances:
+(1) The certificate has expired and has not been renewed.
+(2) The certificate holder has died, lost capacity, or voluntarily surrendered the certificate or rating.
+(3) The certificate has been revoked, withdrawn, or cancelled in accordance with the law.
+(4) The exercise of certificate privileges is rendered impossible due to force majeure.
+(5) Other circumstances stipulated by laws and regulations where the certificate should be cancelled.
+
+**Article 92.69 Flight Experience Records**
+
+**(a)** An applicant for or holder of a certificate or rating shall fill in their flight experience record information as required by the Civil Aviation Authority.
+
+**(b)** The training time and aeronautical experience in the flight experience record information include:
+(1) Training time and aeronautical experience used to meet the requirements for certificates and ratings under this Chapter.
+(2) Aeronautical experience used to meet the recurrent check and recent flight experience requirements under this Chapter.
+
+**(c)** Presentation of Flight Experience Records:
+(1) When requested for inspection by the Civil Aviation Authority or an inspector authorized by the Civil Aviation Authority, the operator shall present their flight experience record information.
+(2) The flight experience time of all operators other than the pilot-in-command requires a signed attestation or electronic confirmation.
+(3) Non-flight experience time shall not be entered into the flight experience record.
+
+**Article 92.71 Use of Simulation Training Devices**
+
+**(a)** Unmanned aircraft flight simulators used to meet the training, testing, or checking requirements for large civil unmanned aircraft under this Chapter shall comply with the requirements of the Civil Aviation Authority. Upon passing qualification and approval by the Civil Aviation Authority, they may be used for:
+(1) The training, testing, and checking prescribed by the Civil Aviation Authority.
+(2) Each specific maneuver, procedure, or crew function.
+
+**(b)** Except as provided in paragraph (a) of this Article, other simulation training devices used to meet the training, testing, or checking requirements for civil unmanned aircraft under this Chapter shall comply with the relevant requirements of the Civil Aviation Authority.
+
+**Article 92.73 Training Received from Non-Civil and Foreign Sources**
+
+**(a)** Operator training received by an applicant for a certificate or rating from the following two sources may be used to meet the conditions required for issuing the corresponding certificate or rating under this Chapter:
+(1) Operator training conducted in accordance with the training syllabus for operators of non-civil entities.
+(2) Operator training conducted outside the territory of China by an instructor authorized by the licensing authority of another Contracting State to the Convention on International Civil Aviation.
+
+**(b)** Personnel with experience as an operator of unmanned aircraft belonging to non-civil entities may apply for the issuance of the corresponding operator certificate and ratings in accordance with the procedures prescribed by the Civil Aviation Authority.
+
+**(c)** Holders of a foreign operator certificate or a certificate from the Hong Kong Special Administrative Region or Macao Special Administrative Region may apply for the issuance of the corresponding operator certificate and ratings, or apply for the issuance of a corresponding operator certificate recognition letter, in accordance with the procedures prescribed by the Civil Aviation Authority.
+
+**Article 92.75 General Procedures for Checks and Tests**
+
+The rules, procedures, and standards for various checks and tests conducted in accordance with this Chapter shall be determined by the Civil Aviation Authority. Tests shall be conducted by personnel designated by the Civil Aviation Authority at a designated time and place.
+
+**Article 92.77 Eligibility Conditions and Passing Scores for Knowledge Tests and Language Proficiency Tests**
+
+**(a)** An applicant for a knowledge test or language proficiency test shall present their resident identity card, passport, or other valid credentials recognized by the Civil Aviation Authority. An applicant for a knowledge test shall also present a certificate signed by an authorized instructor indicating that the applicant has completed the ground training or self-study course required for the applied certificate or rating under this Chapter.
+
+**(b)** The passing scores for knowledge tests and language proficiency tests shall be determined by the Civil Aviation Authority.
+
+**Article 92.79 Unmanned Aircraft Systems and Equipment Required for Practical Tests**
+
+An applicant for a certificate or rating prescribed in this Chapter shall provide, for the practical test, an unmanned aircraft system and related equipment corresponding to the applied certificate or rating, which shall comply with the relevant requirements of these Rules.
+
+**Article 92.81 Recurrent Check**
+
+**(a)** A holder of an operator certificate issued under this Chapter shall, within the twenty-four (24) calendar months preceding the exercise of privileges, pass a recurrent check for each aircraft category, class, and type rating (if applicable) held, and for the beyond visual line of sight (BVLOS) rating, conducted by personnel meeting the requirements of the Civil Aviation Authority, and have this endorsed in the certificate record. Otherwise, the holder shall not exercise the privileges of the corresponding rating on the certificate.
+
+**(b)** The following flight experience, checks, or tests may substitute for the recurrent check required by paragraph (a) of this Article:
+(1) Proof of flight experience records for the corresponding rating meeting the requirements of the Civil Aviation Authority within the preceding twenty-four (24) calendar months.
+(2) A practical test for the corresponding certificate and rating (excluding flight instructor rating) conducted in accordance with this Chapter.
+(3) A proficiency check for the corresponding certificate and rating conducted in accordance with Article 92.83 of this Chapter.
+
+**Article 92.83 Proficiency Check**
+
+**(a)** Operators of large civil unmanned aircraft, and operators of civil unmanned aircraft conducting international operations under Instrument Flight Rules (IFR), shall pass a proficiency check for the category, class, and type rating (if applicable) of the civil unmanned aircraft being operated within the twelve (12) calendar months preceding the exercise of privileges.
+
+**(b)** The proficiency check shall be conducted by personnel meeting the requirements of the Civil Aviation Authority on the corresponding civil unmanned aircraft or simulation training device, and shall be endorsed in the operator's certificate record.
+
+**(c)** A practical test for the corresponding certificate and rating (excluding flight instructor rating) conducted in accordance with this Chapter may substitute for the proficiency check required by this Article.
+
+**Article 92.85 Recent Flight Experience Requirements for Pilot-in-Command**
+
+A pilot-in-command of a large civil unmanned aircraft, or a pilot-in-command of a civil unmanned aircraft conducting international operations under Instrument Flight Rules (IFR), shall meet the corresponding recent flight experience requirements.
+
+**Article 92.87 Language Proficiency Requirements and Radio Communication Qualifications**
+
+Operators of civil unmanned aircraft conducting integrated flight operations within the territory of China, or conducting international operations under Instrument Flight Rules (IFR), shall meet the language proficiency requirements and radio communication qualification requirements prescribed by the Civil Aviation Authority.
+
+**Article 92.89 Second-in-Command Qualification Requirements**
+
+**(a)** An operator serving as a second-in-command in the flight crew of a civil unmanned aircraft requiring a type rating shall comply with the following provisions:
+(1) Hold an operator certificate with the corresponding civil unmanned aircraft category, class rating, and type rating (second-in-command only).
+(2) For flights conducted under beyond visual line of sight (BVLOS) conditions, hold a BVLOS rating applicable to the civil unmanned aircraft being operated (if applicable).
+(3) Have completed ground and operator training on the specific type of civil unmanned aircraft being operated or a corresponding simulation training device, and have passed the check.
+
+**(b)** An operator serving as a second-in-command in the flight crew of a civil unmanned aircraft not requiring a type rating shall hold an operator certificate with the corresponding civil unmanned aircraft category, class rating, and BVLOS rating (if applicable).
+
+**Article 92.91 Unmanned Aircraft Rating Limitations and Additional Training Requirements**
+
+**(a)** A pilot-in-command or second-in-command of a civil unmanned aircraft determined by the Civil Aviation Authority through the type certification process to require a type rating shall hold a type rating suitable for that civil unmanned aircraft.
+
+**(b)** The Civil Aviation Authority may use a Type Acceptance Letter to permit a person without the corresponding type rating to operate a civil unmanned aircraft requiring a type rating under paragraph (a) of this Article for a single flight or a series of flights.
+
+**(c)** Requirements for Category, Class, and Type Ratings
+An operator serving as a pilot-in-command of a civil unmanned aircraft shall meet one of the following conditions:
+(1) Hold a category, class, and type rating (if applicable) suitable for that civil unmanned aircraft.
+(2) Be under the supervision of an authorized instructor and receiving training applicable to that civil unmanned aircraft for the purpose of obtaining an operator certificate or rating.
+(3) Have completed the training applicable to that civil unmanned aircraft for the category, class, and type rating (if applicable) required by this Chapter, and an authorized instructor has signed the operator's flight experience record authorizing solo flight.
+
+**(d)** The rating limitations in this Article shall not apply to the following persons:
+(1) A holder of an operator certificate operating a civil unmanned aircraft during flight conducted under an experimental or special flight permit, prior to the issuance of the type certificate for that civil unmanned aircraft.
+(2) An applicant undergoing a practical test conducted by the Civil Aviation Authority.
+
+**(e)** Operators of civil unmanned aircraft with special operational requirements shall comply with the additional training requirements prescribed by the Civil Aviation Authority.
+
+**Article 92.93 Addition of Ratings**
+
+**(a)** An applicant for the addition of a rating to a certificate shall meet the requirements of Article 92.53 for the corresponding certificate and rating, and the corresponding application conditions of Article 92.55 of this Chapter.
+
+**(b)** For an applicant seeking to add only a class rating or type rating (if applicable), without adding a category rating, it is not necessary to re-pass the knowledge test for the corresponding aeronautical knowledge. However, an authorized instructor shall sign the applicant's training record, certifying that the applicant is qualified in the aeronautical knowledge for the corresponding class rating or type rating (if applicable).
+
+**(c)** An applicant seeking to add a type rating, or to add a type rating concurrently with adding a category rating or class rating, shall meet the following requirements:
+(1) Hold or concurrently obtain a BVLOS rating suitable for the applied category, class, or type rating.
+(2) The practical test for the type rating to be added shall be conducted under BVLOS operating conditions.
+
+**(d)** An applicant seeking to add a BVLOS rating, or to add a BVLOS rating concurrently with adding a category rating or class rating, shall meet the following requirements:
+
+(1) Hold, or concurrently hold, a license appropriate to the category or class rating applied for.
+
+(2) The practical test for the additional beyond-visual-line-of-sight (BVLOS) rating shall include subjects conducted under BVLOS operating conditions.
+
+(e) An applicant for an instructor rating shall meet the following requirements:
+
+(1) Hold the corresponding category, class, and type (if applicable) ratings, as well as the BVLOS rating, corresponding to the instructor rating applied for, and meet the corresponding proficiency check or recurrent check requirements.
+
+(2) Have an authorized instructor sign their training record, certifying that they are qualified in the principles of instruction, and pass the theoretical examination on the principles of instruction, without needing to retake the theoretical examination on the corresponding aeronautical knowledge.
+
+**Article 92.95 Rights and Limitations of License or Rating Holders**
+
+(a) Holders of a civil unmanned aircraft operator license issued under this Chapter may exercise the corresponding rights conferred by their license only when they have met the corresponding training and check requirements stipulated in this Chapter and Chapter F of these Rules, and comply with the flight safety record requirements.
+
+(1) Holders of a small or medium civil unmanned aircraft operator license have the following rights:
+
+(i) May serve as the pilot-in-command or second-in-command of a civil unmanned aircraft of the corresponding category, class, or type (if applicable) rating.
+
+(ii) Holders of a medium civil unmanned aircraft operator license may exercise the rights of holders of a small civil unmanned aircraft operator license of the corresponding category, class, or type (if applicable) rating.
+
+(2) Holders of a large civil unmanned aircraft operator license have the following rights:
+
+(i) May serve as the pilot-in-command or second-in-command of a large civil unmanned aircraft of the corresponding category, class, or type (if applicable) rating.
+
+(ii) May exercise the rights of holders of a small or medium civil unmanned aircraft operator license of the corresponding category, class, or type (if applicable) rating, provided the corresponding training requirements are met.
+
+(iii) May operate a civil unmanned aircraft of the corresponding category, class, or type (if applicable) rating for BVLOS operations.
+
+(3) Holders of a type rating have the following rights:
+
+(i) May serve as the pilot-in-command or second-in-command of a civil unmanned aircraft requiring the corresponding type rating.
+
+(ii) May operate a civil unmanned aircraft of the corresponding category or class rating for BVLOS operations.
+
+(4) Holders of a BVLOS rating may operate a civil unmanned aircraft of the corresponding category or class rating for BVLOS operations.
+
+(b) If an accident involving a civil unmanned aircraft is caused by the actions of a civil unmanned aircraft operator license holder, the Civil Aviation Administration of China (CAAC) shall suspend or revoke their license or corresponding rating.
+
+(c) For holders of an instructor rating:
+
+(1) Within the scope of the rights and limitations of their civil unmanned aircraft operator license and ratings, they may provide the corresponding safe operation training required for licenses and ratings issued under this Chapter to applicants for or holders of a civil unmanned aircraft operator license.
+
+(2) License holders who do not hold an instructor rating or whose instructor rating has expired and not been renewed shall not engage in the following activities:
+
+(i) Provide training to personnel preparing to obtain solo flight privileges.
+
+(ii) Sign a recommendation for an applicant to take the theoretical examination or practical test necessary for obtaining a license or adding a rating.
+
+(iii) Sign a recommendation for an applicant to retake a theoretical examination or practical test after failing it.
+
+(iv) Sign an applicant's flight experience records and training records.
+
+(v) Sign the flight experience record to grant an applicant solo flight privileges.
+
+**Article 92.97 Acceptance of Inspections**
+
+Holders of a civil unmanned aircraft operator license shall accept regular or irregular inspections and assessments by the CAAC. Only those who pass the inspections and assessments may continue to exercise the rights specified in their license.
+
+**Article 92.99 Prohibited Acts During Examinations**
+
+During theoretical examinations, language proficiency examinations, and practical tests, applicants shall not engage in the following acts:
+
+(a) Reproduce or intentionally retain examination questions in any form.
+(b) Give to or receive from other persons any part or copy of the examination questions.
+(c) Assist others or accept assistance from others during the examination process.
+(d) Take part or all of the examination in place of another person, or have another person take the examination in their place.
+(e) Use materials or other auxiliary items not approved by the CAAC.
+(f) Damage examination facility property.
+(g) Intentionally cause, promote, or participate in acts prohibited by this Article.
+(h) Other acts that obstruct the examination.
+
+**Article 92.101 Prohibition on Providing False Materials**
+
+No person shall engage in any of the following acts:
+
+(a) Make any fraudulent or false statement on an application for a license, rating, or other such document issued under this Chapter.
+(b) Enter any fraudulent or false content in any flight experience record, training record, or transcript required to be filled out, used, or retained.
+(c) Forge a license or rating document issued under this Chapter in any form.
+(d) Alter a license or rating document issued under this Chapter in any form.
+
+**Chapter C Registration Management**
+
+**Section 1 General Provisions**
+
+**Article 92.201 General Requirements**
+
+(a) The registration management of civil unmanned aircraft includes real-name registration and nationality registration.
+(b) Civil unmanned aircraft conducting flights and related activities within the territory of the People's Republic of China shall undergo real-name registration in accordance with this Chapter.
+(c) Civil unmanned aircraft conducting flights abroad shall complete nationality registration and bear nationality marks and registration marks.
+(d) A civil unmanned aircraft shall not have dual nationality. A civil unmanned aircraft that has not cancelled its foreign nationality shall not apply for nationality registration in the People's Republic of China. A civil unmanned aircraft that has not cancelled its nationality of the People's Republic of China shall not undergo nationality registration in a foreign country.
+
+**Article 92.203 Other Requirements**
+
+(a) After January 1, 2024, manufacturers of civil unmanned aircraft shall ensure that the unmanned aircraft they produce have the function of being activated for use only after real-name registration is completed.
+(b) Manufacturers of civil unmanned aircraft shall register the model information of the products they produce on the Comprehensive Management Platform for Civil Unmanned Aircraft.
+
+**Section 2 Real-Name Registration**
+
+**Article 92.205 Real-Name Registration Requirements**
+
+(a) The owner of a civil unmanned aircraft shall, in accordance with regulations, complete real-name registration on the Comprehensive Management Platform for Civil Unmanned Aircraft. The civil unmanned aircraft may be activated for use only after obtaining the registration mark.
+(b) The real-name registration information for a civil unmanned aircraft shall include the following:
+(1) Information on the legal identity of the owner.
+(2) Contact information of the owner.
+(3) Information on the civil unmanned aircraft.
+(4) The intended use of the civil unmanned aircraft.
+(c) The validity period of real-name registration shall run from the date of issuance until the date of cancellation of registration.
+
+**Article 92.207 Cancellation of Real-Name Registration**
+
+Where a civil unmanned aircraft that has obtained real-name registration encounters any of the following circumstances, an application for cancellation of registration shall be made:
+(a) The ownership or right of possession of the civil unmanned aircraft changes.
+(b) The civil unmanned aircraft is withdrawn from use, scrapped, or lost in an accident.
+(c) The ownership of the civil unmanned aircraft is legally transferred abroad and an export certificate of airworthiness has been issued.
+
+**Article 92.209 Update of Real-Name Registration Information**
+
+Where a civil unmanned aircraft that has obtained real-name registration encounters any of the following circumstances, the relevant information shall be updated on the Comprehensive Management Platform for Civil Unmanned Aircraft:
+(a) For micro, light, and small civil unmanned aircraft, if the factory performance and parameters, such as airspace holding and reliability monitoring capability, speed, or altitude, change, the owner shall complete the information update.
+(b) For medium and large civil unmanned aircraft, if a major design change is made, the holder of the approved modification plan shall complete the information update.
+(c) If the contact information or other information of the owner or possessor changes, or the use of the civil unmanned aircraft changes, the owner shall complete the information update.
+
+**Article 92.211 Real-Name Registration Mark**
+
+(a) The real-name registration mark for a civil unmanned aircraft includes "UAS" and the real-name registration number. The real-name registration number shall be 8 digits consisting of Arabic numerals, Roman capital letters, or a combination thereof.
+(b) After the civil unmanned aircraft completes real-name registration, the owner may obtain the real-name registration mark and real-name registration QR code from the Comprehensive Management Platform for Civil Unmanned Aircraft.
+(c) The real-name registration QR code can be used to query the detailed information of the real-name registration.
+
+**Article 92.213 Identification of Real-Name Registration**
+
+(a) The real-name registration mark for medium and large civil unmanned aircraft shall be affixed or painted on the civil unmanned aircraft, remaining clearly identifiable and easy to view.
+(b) The location, font, and size of the real-name registration mark for medium and large civil unmanned aircraft shall be identified in accordance with the regulations of the CAAC.
+(c) No unit or individual shall paint or affix patterns, marks, or symbols on a civil unmanned aircraft that are easily confused with the real-name registration mark.
+
+**Article 92.214 Specific Measures for Real-Name Registration**
+
+The specific measures for the real-name registration of civil unmanned aircraft shall be formulated by the CAAC in conjunction with relevant departments.
+
+**Section 3 Nationality Registration**
+
+**Article 92.215 Nationality Registration Requirements**
+
+The following owners or possessors (hereinafter referred to as applicants) of civil unmanned aircraft that meet the requirements of Article 92.201(c) of this Chapter shall apply to the CAAC for nationality registration of the civil aircraft of the People's Republic of China:
+(a) Civil unmanned aircraft of state organs of the People's Republic of China.
+(b) Civil unmanned aircraft of enterprise legal persons established in accordance with the laws of the People's Republic of China.
+(c) Civil unmanned aircraft of Chinese citizens who have a domicile or principal place of business within the territory of the People's Republic of China.
+(d) Civil unmanned aircraft of institutional legal persons established in accordance with the laws of the People's Republic of China.
+(e) Other circumstances approved for registration by the CAAC.
+
+**Article 92.217 Application for Nationality Registration**
+
+(a) When applying for nationality registration of a civil unmanned aircraft of the People's Republic of China, the applicant shall truthfully fill in the Application Form for Nationality Registration of Civil Unmanned Aircraft in the format prescribed by the CAAC, and submit the following documents:
+(1) Documents proving the legal identity of the applicant.
+(2) Documents proving the acquisition of ownership of the civil unmanned aircraft, or documents proving the possession of the civil unmanned aircraft.
+(3) The real-name registration number of the civil unmanned aircraft.
+(4) Proof that the aircraft is not registered in a foreign country or that its foreign nationality has been cancelled.
+(5) Explanatory documents concerning flights abroad.
+(b) The CAAC shall, within 5 working days of receiving the application for nationality registration of a civil unmanned aircraft, review the application form and relevant supporting documents. Upon review, if the application complies with these Regulations, the CAAC shall register the civil unmanned aircraft in the Register of Nationality of Civil Unmanned Aircraft of the People's Republic of China and issue a Certificate of Nationality Registration of Civil Aircraft of the People's Republic of China to the applicant.
+
+**Article 92.219 Change of Nationality Registration**
+
+(a) Where a civil unmanned aircraft that has obtained the nationality of the People's Republic of China encounters any of the following circumstances, an application for change of registration shall be made to the CAAC:
+(1) The owner of the civil unmanned aircraft or their address changes.
+(2) The possessor of the civil unmanned aircraft or their address changes.
+(3) Other circumstances requiring a change of registration as stipulated by the CAAC.
+(b) The applicant shall fill in the Application Form for Change of Nationality Registration of Civil Unmanned Aircraft in the format prescribed by the CAAC, submit relevant supporting documents, and return the original Certificate of Nationality Registration of Civil Aircraft. The CAAC shall, within 5 working days of receiving the application for change of nationality registration, review the application form and relevant supporting documents. Upon review, if the application complies with these Regulations, the CAAC shall make the change in the Register of Nationality of Civil Unmanned Aircraft of the People's Republic of China and issue an amended Certificate of Nationality Registration of Civil Aircraft.
+
+**Article 92.221 Cancellation of Nationality Registration**
+
+**(a)** An application for deregistration of nationality shall be submitted by completing the Application Form for Deregistration of Civil Unmanned Aircraft in the format prescribed by the Civil Aviation Administration of China (CAAC), together with relevant supporting documents, and the Nationality Registration Certificate shall be returned. The CAAC shall review the application form and supporting documents within five (5) working days from the date of receipt. Upon review, if the application complies with these Regulations, the nationality registration of the civil unmanned aircraft shall be cancelled.
+
+**(b)** Where the nationality registration of a civil unmanned aircraft is cancelled, the nationality mark and registration mark on that aircraft shall be removed or covered.
+
+**Article 92.223 Nationality Registration Certificate**
+
+**(a)** The validity period of the Nationality Registration Certificate for a civil unmanned aircraft shall run from the date of issuance until the date of change of registration or cancellation of registration.
+
+**(b)** The Nationality Registration Certificate for a civil unmanned aircraft shall be placed in a prominent position within the civil unmanned aircraft for inspection purposes.
+
+**(c)** If the Nationality Registration Certificate for a civil unmanned aircraft is lost or damaged, the owner shall apply to the CAAC for a reissue or replacement of the Nationality Registration Certificate in accordance with these Regulations, and submit relevant explanatory materials. The CAAC shall review the application form and relevant materials within five (5) working days from the date of receipt. Upon review, if the application complies with these Regulations, the Nationality Registration Certificate for the civil unmanned aircraft shall be reissued or replaced.
+
+**(d)** The Nationality Registration Certificate for a civil unmanned aircraft shall not be altered, forged, or transferred.
+
+**Article 92.225 Nationality Register**
+
+The CAAC is responsible for the administration of the nationality registration of civil unmanned aircraft of the People's Republic of China, and shall establish the Nationality Register of Civil Unmanned Aircraft of the People's Republic of China to uniformly record matters pertaining to the nationality registration of civil unmanned aircraft.
+
+**(a)** The Nationality Register of Civil Unmanned Aircraft shall contain the following items:
+
+(1) The nationality mark and registration mark of the civil unmanned aircraft.
+(2) The name of the manufacturer of the civil unmanned aircraft.
+(3) The model of the civil unmanned aircraft.
+(4) The manufacturer's serial number of the civil unmanned aircraft.
+(5) The name and address of the owner of the civil unmanned aircraft.
+(6) The name and address of the operator of the civil unmanned aircraft.
+(7) The date of registration of the civil unmanned aircraft.
+(8) The name of the person who issued the Nationality Registration Certificate for the civil unmanned aircraft.
+(9) The date of change of registration.
+(10) The date of cancellation of registration.
+
+**(b)** The Nationality Register shall be kept in a safe, fireproof location. If the Register is in electronic form, it shall be protected by security measures and backups.
+
+**Article 92.227 Letter of Non-Registration**
+
+When a civil unmanned aircraft is exported, the applicant may apply to the CAAC for issuance of a Letter of Non-Registration of Nationality for the civil unmanned aircraft.
+
+**Article 92.229 Nationality Mark and Registration Mark**
+
+**(a)** The nationality mark for civil unmanned aircraft of the People's Republic of China shall be the capital Roman letter "B", and the registration mark shall be the real-name registration number.
+
+**(b)** The nationality mark of a civil unmanned aircraft of the People's Republic of China shall be placed before the registration mark, with a hyphen between the nationality mark and the registration mark.
+
+**(c)** A civil unmanned aircraft that has acquired the nationality of the People's Republic of China shall have the prescribed nationality mark and registration mark painted on the aircraft, or affixed to the aircraft by other methods capable of maintaining equivalent durability, and kept clearly visible.
+
+**Article 92.231 Identification of Nationality Registration**
+
+**(a)** The position, font, and size of the nationality mark and registration mark on a civil unmanned aircraft shall be identified in accordance with the regulations of the CAAC.
+
+**(b)** The name and mark of the owner or operator of a civil unmanned aircraft shall be identified in accordance with the regulations of the CAAC.
+
+**(c)** The mark of the owner or operator of a civil unmanned aircraft shall not be confused with the marks of other organizations. The owner or operator of a civil unmanned aircraft shall submit to the CAAC for record the engineering drawings (left view, right view, top view, bottom view) and color drawings or color photographs of the external painting scheme for each model of aircraft.
+
+**Article 92.233 Identification Plate**
+
+**(a)** A civil unmanned aircraft that has acquired the nationality of the People's Republic of China shall carry an identification plate engraved with the nationality mark and registration mark. This identification plate shall be made of fire-resistant metal or other fire-resistant materials with suitable physical properties.
+
+**(b)** The identification plate shall be fixed to the civil unmanned aircraft.
+
+**Chapter D Airworthiness Management**
+
+**Section 1 General Provisions**
+
+**Article 92.301 Scope of Application**
+
+The provisions of this Chapter apply to the design approval, production approval, and airworthiness approval of domestically manufactured medium and large civil unmanned aircraft systems (unmanned aircraft and their remote control station(s), etc.), including the application for, issuance of, and management of the following certificates:
+
+(a) Type Certificate, Supplemental Type Certificate.
+(b) Production Certificate.
+(c) Airworthiness Certificate, Export Airworthiness Certificate, Special Flight Permit.
+
+For imported civil unmanned aircraft systems, the CAAC shall, based on airworthiness agreements, memoranda of understanding, or technical agreements between China and the relevant countries, and with reference to the provisions of the "Regulations on the Certification of Civil Aviation Products and Parts" (CCAR-21), implement management using the Type Acceptance Certificate and Supplemental Type Acceptance Certificate.
+
+For engines, propellers, and parts installed on civil unmanned aircraft systems, the CAAC shall, in accordance with the provisions of the "Regulations on the Certification of Civil Aviation Products and Parts" (CCAR-21), issue Type Certificates, Supplemental Type Certificates, Parts Manufacturer Approvals, Technical Standard Order Authorizations, or approve them together with the type certification or supplemental type certification of the civil unmanned aircraft system. However, full consideration shall be given to the particularities of engines, propellers, and parts installed on unmanned aircraft systems, and relevant procedures and requirements may be implemented with reference to these Regulations.
+
+**Article 92.303 Retroactive Effect**
+
+**(a)** Design activities carried out for civil unmanned aircraft systems on or after January 1, 2024, and subsequent manufacturing activities, shall comply with the provisions of this Chapter.
+
+**(b)** For medium and large civil unmanned aircraft systems whose design was finalized before January 1, 2024, if an Operation Certificate is applied for under Article 92.603(a) of these Rules for use in civil aviation activities and no design changes are made, a Special Airworthiness Certificate may be obtained before November 26, 2026, subject to a safety assessment accepted by the CAAC and under the operational limitations specified by the CAAC.
+
+**Article 92.305 Certification Procedures and Responsibilities**
+
+**(a)** The certification procedures for an applicant applying for the certificates mentioned in Article 92.301 of this Chapter include:
+
+(1) The applicant shall complete the corresponding application form in the uniform format prescribed by the CAAC and submit the required documents and materials.
+(2) If the application materials are incomplete or do not meet the format requirements, the CAAC shall, on the spot or within five (5) working days from receipt of the application, notify the applicant in writing once of all the content that needs to be supplemented. If the application materials are complete or the applicant submits all the supplementary materials as notified by the CAAC, the CAAC shall accept the application and notify the applicant in writing. If the application is not accepted, the CAAC shall state the reasons in writing.
+(3) The applicant shall pay the relevant fees in accordance with the requirements of the Acceptance Notice.
+(4) After confirming receipt of the relevant fees paid by the applicant, the CAAC shall, as necessary, organize a certification committee, review team, or inspector to carry out the airworthiness review work.
+(5) The CAAC shall make a decision on whether to issue the certificate within twenty (20) working days from the date of accepting the application. If the certificate is not issued, the reasons shall be stated in writing. The time required for expert technical review mentioned in the preceding item shall not be counted in this period.
+
+**(b)** The CAAC is responsible for the unified supervision and administration of airworthiness certification administrative licenses and related activities nationwide. It is responsible for the approval of Type Certificates and Supplemental Type Certificates for normal category, transport category, and restricted category civil unmanned aircraft systems.
+
+**(c)** The Regional Administration of the CAAC is responsible for the supervision and administration of the following administrative licenses and related activities within its jurisdiction, including:
+
+(1) Implementing the approval of the following administrative license certificates:
+(i) Production Certificate for civil unmanned aircraft systems.
+(ii) Special Flight Permit for civil unmanned aircraft.
+(2) Implementing the approval of the following administrative license certificates as entrusted by the CAAC:
+(i) Type Certificate and Supplemental Type Certificate for restricted category civil unmanned aircraft systems.
+(ii) Airworthiness Certificate for civil unmanned aircraft.
+(iii) Export Airworthiness Certificate for civil unmanned aircraft.
+
+**Article 92.307 Risk-Based Certification Principle**
+
+The certification work for civil unmanned aircraft systems shall adopt a risk-based principle and implement classified management. The CAAC shall comprehensively consider the characteristics, operational scenarios, novel features, and complexity of the civil unmanned aircraft system, as well as the applicant's capabilities and performance in previous certification processes, to determine the risk of the review project and the review method commensurate with the risk.
+
+**Article 92.309 Exemptions**
+
+**(a)** An applicant subject to certain provisions of airworthiness standards and environmental protection requirements may apply to the CAAC for a temporary or permanent exemption from certain provisions due to technical reasons.
+
+**(b)** The applicant shall submit a report applying for exemption to the CAAC, including the following content:
+
+(1) The specific provisions of the airworthiness standards or environmental protection requirements for which exemption is requested.
+(2) The reasons for the exemption and the measures and limitations taken to ensure an acceptable level of safety.
+(3) The scope covered by the exemption, including the civil unmanned aircraft system and the applicable period.
+(4) The name and address of the applicant; if a legal person, also the name and position of the legal representative.
+
+**(c)** The CAAC shall decide whether to approve the exemption after receiving the review report submitted by the review team, and may solicit public opinion before approval if necessary.
+
+**Article 92.311 Reporting of Malfunctions, Failures, and Defects**
+
+**(a)** The holder of a Type Certificate or Supplemental Type Certificate shall establish a system to collect, investigate, and analyze malfunctions, failures, and defects occurring in the civil unmanned aircraft systems it has designed.
+
+**(b)** When malfunctions, failures, or defects exist in a civil unmanned aircraft system, the holder of the Type Certificate or Supplemental Type Certificate, or the transferee under its rights assignment agreement, shall report to the CAAC.
+
+**(c)** The holder of a Type Certificate or Supplemental Type Certificate, or the transferee under its rights assignment agreement, and the holder of a Production Certificate, shall report to the CAAC when they confirm that any civil unmanned aircraft system they have manufactured has defects arising from deviations from the quality system that may create a potential unsafe condition.
+
+**(d)** Within forty-eight (48) hours after confirming the existence of a malfunction, failure, or defect, the transferee under the rights assignment agreement or the certificate holder specified in paragraphs (b) and (c) of this Article shall submit a report to the CAAC in the prescribed format.
+
+**(e)** If an investigation indicates that a civil unmanned aircraft system produced under this Chapter is in an unsafe condition due to a manufacturing or design defect, the design approval holder for that civil unmanned aircraft system shall report the investigation findings to the CAAC, as well as the measures taken and proposed to correct the defect. If corrective measures for the defect are required for existing civil unmanned aircraft systems, the design approval holder shall provide the CAAC with the information necessary for issuing an Airworthiness Directive.
+
+**Article 92.315 Replacement Parts and Modification Parts**
+
+**(a)** Replacement parts or modification parts installed on a type-certificated civil unmanned aircraft system shall meet one of the following conditions:
+
+(1) Produced under a Type Certificate.
+(2) Produced under a production approval from the CAAC.
+(3) Standard parts (e.g., bolts or nuts).
+(4) Parts produced by the owner or operator of the civil unmanned aircraft system for the maintenance or modification of their own unmanned aircraft system in accordance with CAAC regulations.
+(5) Parts manufactured under the control of the quality system of a maintenance license holder, within the scope of approved maintenance items under the "Rules for the Certification of Civil Aircraft Maintenance Organizations" (CCAR-145), which are consumed during the repair or modification of a civil unmanned aircraft system or part.
+
+**(b)** Except as provided in paragraphs (a)(1) and (a)(2) of this Article, no person shall represent that replacement parts or modification parts they produce for sale purposes are suitable for installation on a type-certificated civil unmanned aircraft system.
+
+**Section 2: Design Approval**
+
+**§92.321 Scope of Application**
+
+This Section applies to the design approval of civil unmanned aircraft systems, including the application for, and issuance of, Type Certificates and Supplemental Type Certificates, the management of certificate holders, and the basic requirements for the Design Assurance Systems of applicants and holders.
+
+**§92.323 Applicant Eligibility**
+
+An applicant for a Type Certificate or Supplemental Type Certificate shall have established, or be in the process of establishing, a Design Assurance System that meets the following requirements, and shall develop a Design Assurance Handbook that complies with the requirements of the Civil Aviation Administration:
+
+(a) Control and supervise the design and design changes of the civil unmanned aircraft system within the scope of the application.
+    (1) Ensure that the design or design changes of the civil unmanned aircraft system comply with the applicable requirements determined in accordance with §92.329 of these Rules.
+    (2) Ensure that its responsibilities are consistent with the applicable provisions of this Section and the capability list of the Design Assurance System.
+    (3) Independently monitor compliance with and the adequacy of the procedures specified in the Design Assurance Handbook, and have a feedback mechanism to provide feedback to the individual or department responsible for implementing corrective actions.
+(b) Shall have the function to independently verify the validity of the declaration of compliance and the conformity of the documents before submitting the declaration of compliance and related documents to the Civil Aviation Administration.
+(c) Shall have a supplier management procedure, in accordance with which parts designed by suppliers are accepted or tasks performed by suppliers are accepted.
+
+**§92.325 Application Form and Application Documents**
+
+An applicant for a Type Certificate or Supplemental Type Certificate shall submit an application form and the following documents:
+(1) Design description and principal technical data.
+(2) A statement of compliance with, or a description of the establishment of, the Design Assurance System required by §92.323 of these Rules.
+(3) The proposed certification basis and certification plan.
+
+**§92.327 Special Conditions**
+
+(a) For a civil unmanned aircraft system for which the Civil Aviation Administration has already promulgated airworthiness standards, if, due to any of the following reasons, the relevant airworthiness standards do not include appropriate or sufficient safety requirements, the Civil Aviation Administration shall formulate special conditions, which shall have a safety level equivalent to the applicable airworthiness standards:
+    (1) The civil unmanned aircraft system has novel or unusual design features.
+    (2) The intended use of the civil unmanned aircraft system is unconventional.
+    (3) Experience gained from similar civil unmanned aircraft systems in service, or from civil unmanned aircraft systems with similar design features, indicates that unsafe conditions may arise.
+(b) For a civil unmanned aircraft system for which the Civil Aviation Administration has not yet promulgated airworthiness standards, the special conditions formulated by the Civil Aviation Administration may include applicable requirements from existing airworthiness standards, as well as other airworthiness requirements that the Civil Aviation Administration determines are applicable to the specific design and intended use of the product.
+
+**§92.329 Determination of Applicable Requirements**
+
+The applicable requirements for a civil unmanned aircraft system applying for design approval shall be determined in accordance with the following provisions:
+(a) The applicant for design approval shall demonstrate that the civil unmanned aircraft system for which design approval is sought complies with the following:
+    (1) The airworthiness standards and environmental protection requirements that are effectively applicable on the date of application, except in the following circumstances:
+        (i) The circumstances specified in paragraph (e) of this Rule apply.
+        (ii) The applicant voluntarily elects to comply with applicable requirements effective after the date of application, or the Civil Aviation Administration requires compliance with applicable requirements effective after the date of application pursuant to this Rule.
+    (2) Special conditions formulated by the Civil Aviation Administration.
+(b) The validity period of an application for a Type Certificate or Supplemental Type Certificate is three years, calculated from the date of application.
+(c) If a design approval is not obtained within the period specified in this Rule, or it is clearly impossible to obtain it, the applicant may adopt one of the following methods:
+    (1) Submit a new application in accordance with paragraph (a) of this Rule.
+    (2) Apply for an extension of the validity period of the original application. In this case, the applicant shall ensure that its design complies with the applicable requirements effective on a date determined by the applicant, but which shall not be earlier than the time period specified in this Rule before the expiration of the extended validity period of the application.
+(d) If the applicant intends to make its civil unmanned aircraft system comply with an amendment to the applicable requirements that becomes effective after the submission of the application, it shall also comply with amendments that the Civil Aviation Administration determines are directly related to such applicable requirements.
+(e) For design changes, if subparagraph (1), (2), or (3) of this paragraph applies, the applicant may use an earlier version of the applicable requirements, but not earlier than the version of the corresponding provision in the original certification basis.
+    (1) If the Civil Aviation Administration determines that the design change meets the following criteria:
+        (i) The civil unmanned aircraft system retains its original overall configuration or construction principles; and
+        (ii) The assumptions used during the certification of the civil unmanned aircraft system intended for change remain valid.
+    (2) Areas, systems, components, and equipment that the Civil Aviation Administration determines are not affected by the change.
+    (3) For each area, system, component, and equipment affected by the change, if the Civil Aviation Administration determines that requiring compliance with the airworthiness standards specified in paragraph (a) of this Rule would have no substantial effect on the safety level of the changed civil unmanned aircraft system or would be impractical.
+
+**§92.331 Compliance with Applicable Requirements**
+
+An applicant for a Type Certificate or Supplemental Type Certificate shall demonstrate compliance with the applicable requirements in accordance with the following provisions:
+(a) Demonstrate compliance with all applicable requirements and provide the Civil Aviation Administration with the means of compliance.
+(b) Provide a declaration stating that the applicant has complied with the applicable requirements.
+
+**§92.335 Inspections and Tests**
+
+(a) The applicant shall conduct inspections and tests on the civil unmanned aircraft system or its components to determine that they:
+    (1) Comply with the applicable requirements determined in accordance with §92.329 of these Rules.
+    (2) The materials and the civil unmanned aircraft system conform to the specifications of the type design.
+    (3) The components conform to the drawings of the type design.
+    (4) The manufacturing processes, construction, and assembly conform to the specifications of the type design.
+(b) To determine the compliance of the civil unmanned aircraft system or its components with the applicable requirements, the applicant shall allow the Civil Aviation Administration to conduct necessary inspections, flight tests, and ground tests, and:
+    (1) Unless agreed otherwise by the Civil Aviation Administration, before submitting the civil unmanned aircraft system or its components to the Civil Aviation Administration for testing, the applicant shall demonstrate compliance with the requirements of subparagraphs (2), (3), and (4) of paragraph (a) of this Rule and submit a corresponding statement of manufacturing conformity to the Civil Aviation Administration.
+    (2) Unless agreed otherwise by the Civil Aviation Administration, no changes shall be made to the civil unmanned aircraft system or its components during the period between demonstrating compliance with subparagraphs (2), (3), and (4) of paragraph (a) of this Rule and submitting them to the Civil Aviation Administration for testing.
+
+**§92.337 Flight Tests**
+
+(a) The applicant shall conduct the various flight tests listed in paragraph (b) of this Rule. Before conducting these tests, the applicant shall demonstrate to the Civil Aviation Administration that:
+    (1) The relevant structural requirements of the applicable requirements are met.
+    (2) The necessary ground inspections and tests have been completed.
+    (3) The type design is conformed to.
+    (4) The necessary flight tests have been conducted, and test reports have been submitted.
+(b) After satisfying the requirements of paragraph (a) of this Rule, the applicant shall conduct the various flight tests specified by the Civil Aviation Administration to determine:
+    (1) Whether the applicable requirements are met.
+    (2) Whether it can be reasonably ensured that the civil unmanned aircraft system and its components are reliable and function normally.
+(c) For the flight tests described in subparagraph (2) of paragraph (b) of this Rule, the Civil Aviation Administration shall determine the necessary flight time, considering the complexity of the unmanned aircraft system and its risk to safety, to ensure that safe operation is demonstrated before the civil unmanned aircraft system is placed into service.
+(d) If problems are discovered that could render subsequent test data meaningless or subject continued testing to unnecessary hazards, the applicant shall discontinue the flight tests conducted pursuant to this Rule until it demonstrates that corrective actions have been taken.
+
+**§92.343 Issuance of Type Certificate: Normal Category, Transport Category Civil Unmanned Aircraft Systems, Restricted Category Civil Unmanned Aircraft Systems; Remote Pilot Stations**
+
+An applicant who has established a Design Assurance System meeting the requirements of §92.323 of these Rules and meets the following conditions may obtain a Type Certificate for a civil unmanned aircraft system (Normal Category, Transport Category, Restricted Category) or a Remote Pilot Station:
+(a) The applicant submits the type design, test reports, and various calculations demonstrating that the civil unmanned aircraft system for which the Type Certificate is sought complies with the applicable requirements determined in accordance with §92.329 of these Rules.
+(b) The Civil Aviation Administration determines that the following conditions are met:
+    (1) After completing all tests, inspections, and other certification work, the Civil Aviation Administration confirms that the type design complies with the applicable requirements determined in accordance with §92.329 of these Rules, or that any part not meeting these requirements has an equivalent level of safety acceptable to the Civil Aviation Administration.
+    (2) The civil unmanned aircraft system has no unsafe features or characteristics relative to the type certification category for which it is applied.
+(c) Engines, propellers, and Remote Pilot Stations may also be approved concurrently with the Type Certificate of the civil unmanned aircraft system in which they are installed, in accordance with standards acceptable to the Civil Aviation Administration.
+(d) A Normal Category civil unmanned aircraft system is an unmanned aircraft system, other than a Transport Category civil unmanned aircraft system, with a maximum certified takeoff weight of 25 kilograms or more, which may be used for manned flight, operations in integrated airspace, or flight over densely populated areas.
+A Transport Category civil unmanned aircraft system is an unmanned aircraft system with a maximum certified takeoff weight exceeding 5,700 kilograms (fixed-wing) or 3,180 kilograms (rotorcraft), or carrying 19 or more persons, which may be used for manned flight, operations in integrated airspace, or flight over densely populated areas.
+A Restricted Category civil unmanned aircraft system is an unmanned aircraft system with a maximum certified takeoff weight of 25 kilograms or more, which is not used for manned flight, does not operate in integrated airspace, and does not fly over densely populated ground areas.
+
+**§92.347 Substantial Changes Requiring Application for a New Type Certificate**
+
+If a change to the design, powerplant, etc., of a civil unmanned aircraft system is so extensive that a substantially complete re-examination of the compliance of the civil unmanned aircraft system with the applicable requirements is required, an application for a new Type Certificate shall be submitted.
+
+**§92.349 Management of Design Changes**
+
+(a) Type design changes include major design changes and minor design changes.
+    (1) A major design change is a change that has a significant effect on the weight, balance, structural strength, reliability, operational characteristics, or airworthiness of the civil unmanned aircraft system.
+    (2) A minor design change is any change other than a major design change.
+(b) An applicant for approval of a major design change shall comply with the following provisions:
+    (1) Submit verification data and necessary explanatory data to the Civil Aviation Administration.
+    (2) Demonstrate that the change and the areas it affects comply with the applicable requirements of the relevant standards, and provide the Civil Aviation Administration with the means of compliance.
+    (3) Submit a declaration stating that the applicant has complied with the applicable requirements.
+(c) Except for substantial changes specified in §92.347 of these Rules, a major design change to a civil unmanned aircraft system that has obtained a Type Certificate shall apply for design change approval in the following manner:
+    (1) For the Type Certificate holder, apply for an amendment to the Type Certificate or a Supplemental Type Certificate.
+    (2) For a non-Type Certificate holder, apply for a Supplemental Type Certificate.
+(d) For a minor design change to a civil unmanned aircraft system that has obtained a Type Certificate:
+    (1) For the Type Certificate holder, the holder shall confirm compliance with the applicable requirements and the absence of unsafe features.
+    (2) For a non-Type Certificate holder, the owner or bailee of the changed product shall confirm compliance with the applicable requirements and the absence of unsafe features.
+
+**§92.351 Issuance of Supplemental Type Certificate**
+
+If the Civil Aviation Administration determines that the applicant has a Design Assurance System meeting the requirements of §92.323 of these Rules, and that the design change for which approval is sought complies with the applicable requirements, the applicant may obtain a Supplemental Type Certificate.
+
+**§92.353 Required Design Changes**
+
+**(a)** Where an airworthiness directive issued by the Authority involves a civil unmanned aircraft system, the design approval holder shall comply with the following provisions:
+
+(1) When the Authority determines that a design change is necessary to correct an unsafe condition of the product, submit an appropriate design change for approval.
+
+(2) After such design change is approved, make the explanatory materials concerning such change available to all users of the product previously certified under that type certificate.
+
+**(b)** Where there is currently no unsafe condition, but the Authority or the design approval holder determines, based on operational experience, that a design change would be beneficial to the safety of that civil unmanned aircraft system, the design approval holder may submit an appropriate design change to the Authority for approval. After the change is approved, the design approval holder shall make information concerning such design change available to all users of the same type design product.
+
+**Article 92.357 Responsibilities of the Certificate Holder**
+
+The holder of a type certificate or supplemental type certificate shall comply with all of the following requirements:
+
+(a) Continuously maintain a design assurance system that complies with the requirements of Article 92.323 of these Rules, and assume the responsibilities stipulated in Articles 92.311 and 92.353 of these Rules, and also:
+
+(1) Maintain the design assurance manual to ensure its consistency with the design assurance system.
+
+(2) Ensure the design assurance manual is used internally as a basic working document.
+
+(3) Accept periodic reviews of the design assurance system by the Authority.
+
+(4) Confirm that the design of the civil unmanned aircraft system or any change thereto complies with applicable requirements and does not have unsafe features.
+
+(5) Except for conducting design compliance determinations based on the capability list of the design assurance system, submit to the Authority a declaration and related documents certifying compliance with subparagraph (4) of this paragraph.
+
+(6) Provide information on relevant design changes to the Authority in accordance with the requirements of Article 92.353 of these Rules.
+
+(b) Affix nameplates or markings that comply with the requirements of the Authority.
+
+(c) When the holder of a type certificate or supplemental type certificate permits another person to use the type certificate to manufacture new civil unmanned aircraft systems, provide the transferee with a written rights transfer agreement acceptable to the Authority.
+
+(d) When the holder of a supplemental type certificate permits another person to use the supplemental type certificate to modify a civil unmanned aircraft system, provide the other party with a written licensing agreement acceptable to the Authority.
+
+(e) The holder of a type certificate or supplemental type certificate shall provide a current and effective flight manual upon delivery of each civil unmanned aircraft system to the user.
+
+(f) The holder of a type certificate shall, upon delivery of the first civil unmanned aircraft system to the user, simultaneously provide at least one complete set of continuing airworthiness documents developed in accordance with applicable requirements. The holder of a supplemental type certificate shall provide users with complete continuing airworthiness documents developed in accordance with applicable requirements. These continuing airworthiness documents and their revisions shall be accessible to all affected persons or entities.
+
+**Article 92.359 Rights of the Certificate Holder**
+
+The holder of a type certificate or supplemental type certificate enjoys the following rights:
+
+(a) Obtain an airworthiness certificate when the civil unmanned aircraft complies with the relevant provisions of Section 4 of this Chapter.
+
+(b) Obtain a production certificate when the civil unmanned aircraft system complies with the relevant provisions of Section 3 of this Chapter.
+
+(c) Integrate engines, propellers, or remote control stations (ground stations) onto the certified unmanned aircraft system.
+
+(d) Obtain airworthiness approval tags for replacement parts of the civil unmanned aircraft system.
+
+(e) Determine whether a design change is a major design change based on the capability list of the design assurance system approved by the Authority and related procedures.
+
+(f) Conduct design compliance determinations as authorized by the Authority.
+
+**Article 92.361 Transferability**
+
+The holder of a type certificate or supplemental type certificate may make its design data available to others for use under a rights transfer agreement. The certificate holder shall notify the Authority in writing within 30 days after the rights transfer agreement becomes effective and after its termination. The notice shall state the name, address, scope of authority, and effective date of the transferee under the rights transfer agreement.
+
+**Article 92.363 Validity Period and Certificate Inspection**
+
+Unless otherwise provided by laws, regulations, or rules, the type certificate and supplemental type certificate are valid indefinitely. When the Authority deems it necessary, the holder of a type certificate or supplemental type certificate shall submit the relevant certificate for inspection.
+
+**Section 3 Production Approval**
+
+**Article 92.381 Scope of Application**
+
+This Section applies to the production approval of civil unmanned aircraft systems, including the application for and issuance of production certificates, the management of production certificate holders, and the management of production based on a type certificate.
+
+**Article 92.383 Applicant Qualifications and Requirements**
+
+The qualifications and requirements for an applicant for a production certificate are as follows:
+
+(a) Any person holding one of the following documents may apply for a production certificate:
+
+(1) Holds or has applied for a type certificate or supplemental type certificate.
+
+(2) Holds a rights transfer agreement for the aforementioned certificates.
+
+(b) An applicant under subparagraph (a)(2) of this Article shall hold an appropriate agreement with the applicant for or holder of the type certificate or supplemental type certificate to ensure the necessary coordination between production and design to guarantee manufacturing conformity to the specific design.
+
+(c) The applicant shall complete the production certificate application form in the prescribed format and simultaneously submit the quality manual specified in Article 92.389 of these Rules.
+
+**Article 92.385 Organization**
+
+The applicant for or holder of a production certificate shall submit relevant explanatory documents to the Authority to demonstrate how its organizational structure ensures compliance with the requirements of this Section.
+
+**Article 92.387 Quality System**
+
+The applicant for or holder of a production certificate shall establish and describe in writing a quality system that meets the requirements stipulated by the Authority, to ensure that each civil unmanned aircraft system and its parts produced conform to the approved design and are in a safe and serviceable condition.
+
+**Article 92.389 Quality Manual**
+
+The applicant for or holder of a production certificate shall provide a manual describing the quality system for review by the Authority. This manual shall be accessible in a form acceptable to the Authority.
+
+**Article 92.391 Inspections and Tests**
+
+The applicant for or holder of a production certificate shall accept inspections by the Authority of its quality system, facilities, technical data, and any civil unmanned aircraft systems or parts produced, and witness any tests, including any inspections or tests conducted at supplier facilities, to determine compliance with the provisions of this Chapter.
+
+**Article 92.393 Production Certificate and Its Amendments**
+
+(a) If the Authority determines that the applicant complies with the requirements of this Section, it shall issue a production certificate, approving the applicant to conduct production activities in accordance with the quality manual specified in Article 92.389 of these Rules. If civil unmanned aircraft systems have similar production characteristics, more than one type of civil unmanned aircraft system may be produced under a single production certificate.
+
+(b) The production listing is part of the production certificate. The production listing specifies the type certificate or supplemental type certificate number and model for each civil unmanned aircraft system the production certificate holder is authorized to produce.
+
+(c) Unless otherwise provided by laws, regulations, or rules, the production certificate is valid indefinitely.
+
+(d) The production certificate is not transferable.
+
+(e) The production certificate holder shall display its production certificate prominently at its principal place of business.
+
+(f) When changing the production facility location, adding a type certificate or supplemental type certificate, adding a product model of a civil unmanned aircraft, or simultaneously adding a design approval document and product model, the holder shall apply to the Authority for an amendment to the production certificate.
+
+**Article 92.395 Rights of the Certificate Holder**
+
+Civil unmanned aircraft systems and parts produced by the production certificate holder are eligible for airworthiness approval without further demonstration.
+
+**Article 92.397 Responsibilities of the Certificate Holder**
+
+(a) When organizational changes occur, revise the explanatory documents required by Article 92.385 of these Rules and submit them to the Authority.
+
+(b) Maintain the quality system in accordance with the data and procedures approved at the time the production certificate was obtained, and accept periodic reviews of the quality system by the Authority.
+
+(c) Ensure that each civil unmanned aircraft system or part submitted for airworthiness inspection or approval conforms to the approved design and is in a safe and serviceable condition, and is properly maintained to remain in a safe and serviceable condition until delivery.
+
+(d) Affix nameplates or markings on civil unmanned aircraft systems or parts as required by the Authority.
+
+(e) Mark any part (e.g., assemblies, components, or replacement parts) of a civil unmanned aircraft system or part leaving the manufacturer's facility with the manufacturer's part number and name, trademark, symbol, or other manufacturer identification method acceptable to the Authority.
+
+(f) Have access to the type design data necessary to confirm the manufacturing conformity and airworthiness of each civil unmanned aircraft system or part produced under the production certificate.
+
+(g) Assume the responsibilities stipulated in Article 92.311 of these Rules.
+
+(h) Safeguard the production certificate and ensure it is available when requested by the Authority.
+
+(i) The Authority shall have access to all relevant information authorized by the holder to its suppliers.
+
+**Article 92.403 Production Management Based on a Type Certificate**
+
+(a) If a manufacturer produces based on a type certificate, it shall accept inspections and production flight tests, maintain technical data and drawings, retain inspection and test records, and affix nameplates or markings as required by the Authority.
+
+(b) The holder of a type certificate or the transferee of a rights transfer agreement, when producing based on the type certificate and applying for airworthiness approval for its civil unmanned aircraft system, shall submit to the Authority a statement of manufacturing conformity signed by an authorized representative of the manufacturer.
+
+(c) Unless otherwise agreed by the Authority, a production certificate shall be obtained in accordance with other requirements of this Section within 6 months after the issuance of the type certificate.
+
+**Section 4 Airworthiness Approval**
+
+**Article 92.451 Scope of Application**
+
+This Section applies to the airworthiness approval of medium and large civil unmanned aircraft systems intended for specific category operations and certified category operations, including the application for and issuance of airworthiness certificates, special flight permits, and export airworthiness certificates, and the management of certificate holders.
+
+**Article 92.453 Airworthiness Documents**
+
+(a) Standard Airworthiness Certificate
+A standard airworthiness certificate is applicable to normal category and transport category civil unmanned aircraft systems that have obtained a type certificate in accordance with this Chapter.
+
+(b) Special Airworthiness Certificate
+A special airworthiness certificate is applicable to restricted category civil unmanned aircraft systems that have obtained a type certificate in accordance with this Chapter, and civil unmanned aircraft systems that have undergone safety assessment in accordance with Article 92.303 of these Rules.
+
+(c) Special Flight Permit
+A special flight permit is applicable to civil unmanned aircraft systems that do not yet hold a valid airworthiness certificate or may not comply with relevant airworthiness requirements, but can safely conduct relevant flight activities under certain limitations.
+
+(d) Export Airworthiness Certificate
+For a civil unmanned aircraft system intended for export, the exporter or its authorized representative shall apply for an export airworthiness certificate for that civil unmanned aircraft system in accordance with the requirements of the importing country.
+An export airworthiness certificate does not serve as a document approving the operation of that civil unmanned aircraft system.
+
+**Article 92.455 Application Form and Application Documents for Airworthiness Certificate**
+
+(a) The owner or operator of a civil unmanned aircraft system that has completed real-name registration in accordance with the requirements of Chapter C of these Rules may apply for an airworthiness certificate for that civil unmanned aircraft system.
+
+(b) An applicant for an airworthiness certificate for a civil unmanned aircraft system shall submit an application form and provide relevant documents demonstrating the airworthiness of that aircraft system.
+
+**Article 92.457 Airworthiness Inspection for Airworthiness Certificate**
+
+Except for new civil unmanned aircraft systems manufactured under a production certificate, a civil unmanned aircraft system for which an airworthiness certificate is applied shall undergo an airworthiness inspection in accordance with the regulations of the Authority.
+
+**Article 92.459 Issuance and Amendment of Airworthiness Certificate**
+
+(a) After the civil unmanned aircraft system has completed the airworthiness inspection work in accordance with Article 92.457 of these Rules, and the Authority confirms that the applicant meets the requirements, the airworthiness certificate shall be issued.
+
+(b) For new civil unmanned aircraft systems produced under a production certificate, the applicant for an airworthiness certificate, after submitting an application in accordance with Article 92.455 of these Rules, may obtain the airworthiness certificate without further demonstration.
+
+(c) Any modification to the airworthiness certificate of a civil unmanned aircraft system shall require an application to the Administration.
+
+**Article 92.461 Limitations of Special Airworthiness Certificates**
+
+A civil unmanned aircraft system that has obtained a special airworthiness certificate shall not be used for manned flights, shall not conduct integrated flights, shall not fly over (above) ground areas with dense populations, shall not engage in flights outside the territory of the People's Republic of China, and shall conduct flights under the restrictive conditions prescribed by the Administration.
+
+**Article 92.463 Validity Period of Airworthiness Certificates for Civil Unmanned Aircraft Systems**
+
+During the period of registration in the People's Republic of China, unless suspended, revoked, or an alternative termination date is specified by the Administration, the airworthiness certificate of a civil unmanned aircraft shall remain valid for an indefinite period, provided the aircraft is maintained in accordance with all applicable regulations and operated within all operational limitations.
+
+**Article 92.465 Transferability of Airworthiness Certificates for Civil Unmanned Aircraft Systems**
+
+The airworthiness certificate for a civil unmanned aircraft system may be transferred together with the aircraft.
+
+**Article 92.467 Application Form and Application Documents for a Special Flight Permit**
+
+(a) The owner or possessor of a civil unmanned aircraft system that has completed real-name registration in accordance with the requirements of Chapter C of these Rules may apply for a special flight permit for that civil unmanned aircraft system.
+
+(b) An applicant for a special flight permit for a civil unmanned aircraft system shall submit an application form, along with a report indicating the technical and approval status of the aircraft system, and proposed operational limitations.
+
+**Article 92.471 Airworthiness Inspection and Issuance of Special Flight Permits**
+
+Upon receiving an application for a special flight permit, the Administration shall conduct a review, propose restrictive conditions to ensure flight safety, perform airworthiness inspections in accordance with the relevant requirements of the Administration, and issue a special flight permit specifying the clear purpose and necessary limitations.
+
+**Article 92.473 Basic Requirements and Limitations for Special Flights**
+
+(a) Before a civil unmanned aircraft system operates under a special flight permit, it shall comply with the relevant requirements for registration management.
+
+(b) A civil unmanned aircraft system that has obtained a special flight permit shall operate within the performance limitations specified in the flight manual and any other limitations imposed by the Administration.
+
+(c) A civil unmanned aircraft that has obtained a special flight permit shall not engage in commercial passenger-carrying operations, transportation, or operational flights.
+
+(d) No persons shall be carried on board, except for personnel essential to the conduct of the special flight who have been informed of the authorized content and the airworthiness status of the aircraft.
+
+(e) An aircraft conducting a special flight shall be operated by personnel who are aware of the circumstances, relevant requirements, and measures for that special flight and who hold the appropriate licenses issued or recognized by the Administration.
+
+(f) A civil unmanned aircraft that has obtained a special flight permit shall comply with the applicable flight rules and shall avoid areas of heavy air traffic, densely populated areas, and areas that may pose a hazard to public safety.
+
+**Article 92.475 Validity Period of Special Flight Permits**
+
+The validity period of a special flight permit for a civil unmanned aircraft system shall be prescribed by the Administration.
+
+**Article 92.477 Application Form and Application Documents for an Export Airworthiness Certificate**
+
+To apply for an export airworthiness certificate for a civil unmanned aircraft system, an application form and other necessary documents shall be submitted to the Administration in the prescribed format and manner.
+
+**Article 92.479 Issuance of Export Airworthiness Certificates**
+
+(a) The Administration shall issue an export airworthiness certificate to the applicant after confirming that the civil unmanned aircraft system meets the following conditions:
+(1) The civil unmanned aircraft system holds a valid airworthiness certificate or meets the conditions for issuing an airworthiness certificate under Article 92.459 of these Rules.
+(2) The civil unmanned aircraft system complies with the relevant regulations of the importing country.
+(3) The owner or possessor of a used civil unmanned aircraft system demonstrates that the unmanned aircraft system meets continuing airworthiness requirements and has undergone the prescribed airworthiness inspections.
+
+(b) When a civil unmanned aircraft system deviates from the requirements of paragraph (a) of this Article, if the civil aviation authority of the importing country accepts the deviation, the Administration may issue an export airworthiness certificate, noting the deviation as an exception on the export airworthiness certificate.
+
+**Article 92.481 Responsibilities of the Exporter**
+
+Unless otherwise specified by the importing country, the exporter of a civil unmanned aircraft system product shall assume the following responsibilities:
+(a) Provide the user with the documents and information necessary for the normal operation of the exported civil unmanned aircraft system product, such as the flight manual, maintenance manual, installation instructions, and other information specified in the special requirements of the importing country. If the exporter of the civil unmanned aircraft system product is the manufacturer, subsequent revisions to the aforementioned documents and information shall also be provided.
+(b) Upon completion of the delivery flight, remove any devices temporarily installed for export delivery and restore the aircraft to its approved type design.
+(c) If the airworthiness certificate issued by the Civil Aviation Administration of China is used for sales demonstrations or delivery flights, after export, the exporter shall:
+(1) Apply to the Administration to cancel and return the airworthiness certificate of the transferred civil unmanned aircraft system, and state the date of ownership transfer.
+(2) Remove the real-name registration mark, nationality mark, and registration mark (if applicable) from the transferred civil unmanned aircraft in accordance with relevant regulations.
+
+**Section 5 Other Requirements**
+
+**Article 92.483 Nameplates or Marks**
+
+(a) A civil unmanned aircraft system produced in accordance with Section 3 of this Chapter shall be equipped with a fire-resistant, durable, and legible nameplate or mark. Its content shall include the type certificate number or production certificate number, the name of the manufacturer, the manufacturing serial number, the model of the civil unmanned aircraft system, and the date of manufacture.
+(b) The nameplate on a civil unmanned aircraft system shall be affixed to a conspicuous location on the fuselage or an appropriate location convenient for inspection. For a civil unmanned aircraft system produced for certification purposes, before obtaining the special flight permit and real-name registration issued by the Administration, a nameplate shall be installed on the civil unmanned aircraft system. Its content shall include the name of the manufacturer, the manufacturing serial number, the model of the civil unmanned aircraft system, and the date of manufacture.
+(c) The nameplate on an engine shall be affixed to a location that is easily accessible and unlikely to be worn or lost during normal maintenance.
+(d) Marks on propeller blades and hubs shall be affixed to non-critical surfaces.
+(e) Nameplates or marks on unconventional civil unmanned aircraft systems shall be affixed to an appropriate location convenient for inspection.
+(f) Unless deemed necessary by the Administration, the nameplates or marks prescribed in this Article shall not be removed, altered, damaged, or placed on the civil unmanned aircraft system, engine, propeller, propeller blade, or hub.
+(g) When deemed necessary by the Administration, the nameplates or marks prescribed in this Article may be removed or installed during maintenance. After the maintenance work is completed, the nameplates removed from the civil unmanned aircraft system, engine, propeller, propeller blade, or hub shall only be reinstalled in their original positions.
+
+**Chapter E Air Traffic Management**
+
+**Section 1 General Provisions**
+
+**Article 92.501 Management Principles**
+
+(a) Air traffic management for civil unmanned aircraft shall be oriented towards operational scenarios, based on operational risk, and adopt a classified management approach to determine regulatory and service content.
+(b) For civil unmanned aircraft operations within civil aviation airways, routes, and areas designated as high-altitude control areas, medium/low-altitude control areas, approach control areas, and airport traffic zones, the air traffic management requirements shall comply with the relevant regulations of the Administration.
+
+**Article 92.503 Basic Requirements**
+
+(a) Air traffic management for civil unmanned aircraft shall adopt a combination of industry management and socialized management, providing differentiated air traffic regulation, services, and facilities, promoting the integration of civil unmanned aircraft operations into the national airspace system, and achieving safety, efficiency, equity, and sustainability.
+(b) Air traffic management for civil unmanned aircraft includes airspace management, flow management, and air traffic services.
+(c) The application, approval, and pre-takeoff confirmation for civil unmanned aircraft flight activities shall be implemented in accordance with the relevant provisions of the Interim Regulations on the Flight Management of Unmanned Aircraft.
+(d) The construction and use of communication, navigation, and surveillance facilities for civil unmanned aircraft shall comply with the relevant requirements of the Administration.
+(e) The air traffic control operations at civil unmanned aircraft landing and takeoff sites shall comply with the requirements of the Administration.
+
+**Section 2 Airspace Management**
+
+**Article 92.509 General Provisions**
+
+(a) The delineation of airspace and routes for civil unmanned aircraft shall be based on principles of coordinated allocation, flexible use, safety, and efficiency. While ensuring national security, aviation safety, and public safety, efforts shall be made to enhance social benefits, taking into account the flight characteristics of different types of civil unmanned aircraft, the nature of different flight activities, and the needs for differentiated air traffic services.
+(b) The airspace and routes for civil unmanned aircraft shall clearly define their spatial scope and effective time.
+(c) Flights of civil unmanned aircraft shall meet the access conditions for the corresponding airspace and routes.
+
+**Article 92.511 Airspace Delineation**
+
+(a) Airspace for civil unmanned aircraft is divided into controlled airspace for civil unmanned aircraft (hereinafter referred to as controlled airspace) and airspace suitable for flight of micro, light, and small civil unmanned aircraft (hereinafter referred to as suitable flight airspace).
+(b) The scope and delineation process of controlled airspace shall be determined in accordance with the relevant provisions of the Interim Regulations on the Flight Management of Unmanned Aircraft.
+(c) Airspace outside the scope of controlled airspace constitutes the suitable flight airspace for micro, light, and small civil unmanned aircraft.
+(d) The delineation of controlled airspace around civil airports, aeronautical radio navigation stations, radar stations, and their surrounding areas shall be scientifically delineated and dynamically adjusted based on actual conditions, giving full consideration to flight safety while enhancing airspace efficiency, in accordance with the relevant requirements of the Administration.
+
+**Article 92.513 Route Delineation**
+
+The delineation and use of routes for civil unmanned aircraft shall be implemented in accordance with the relevant requirements of the Administration and shall comply with the following basic principles:
+(1) Conducive to improving the overall operational efficiency of the route network;
+(2) Adapted to the operational performance of the primary civil unmanned aircraft in the corresponding operational scenario;
+(3) Adapted to the operational rules of different types of airspace;
+(4) Reduce route intersections, avoid multiple intersection points in areas with high air traffic flow density; where intersections are unavoidable, configure different flight altitudes to reduce flight conflicts;
+(5) Gradually improve the level of sharing and common use.
+
+**Article 92.515 Publication of Controlled Airspace Information**
+
+(a) The unit determined by the Administration to assume the corresponding responsibilities shall publish nationwide controlled airspace information on the Comprehensive Management Platform for Civil Unmanned Aircraft.
+(b) Providers of navigation services for civil unmanned aircraft shall publish controlled airspace information within their service area on their service systems, and the information content shall be consistent with that of the Comprehensive Management Platform for Civil Unmanned Aircraft.
+(c) For temporary controlled airspace approved by the air traffic management authority, the relevant unmanned aircraft navigation service provider shall publish this information on its service system and synchronize it with the Comprehensive Management Platform for Civil Unmanned Aircraft.
+
+**Article 92.517 Airspace Capacity Management**
+
+(a) Capacity is usually expressed as the maximum number of civil unmanned aircraft that a specific airspace or landing/takeoff site can accommodate within a specific period.
+(b) The capacity of civil unmanned aircraft airspace or landing/takeoff sites depends on various factors, including airspace structure, type and level of air traffic services, weather effects, activities of other airspace users, etc.
+(c) The civil aviation air traffic management authority or the provider of navigation services for civil unmanned aircraft shall conduct capacity assessments for the civil unmanned aircraft airspace or landing/takeoff sites within their service area.
+
+**Article 92.519 Airspace Containment Capability**
+
+Operators shall ensure that the civil unmanned aircraft they use possess the corresponding airspace containment capability through technical measures such as electronic fences.
+
+**Article 92.521 Airspace Surveillance Capability**
+
+(a) Operators shall ensure that the civil unmanned aircraft they use report identity and flight dynamics data to the Comprehensive Management Platform for Civil Unmanned Aircraft in accordance with the relevant requirements of the Administration, and shall not disable the reporting function during operation.
+
+(b) The operator shall ensure that the micro, light, and small civil unmanned aircraft it uses broadcast identity and flight dynamics data in accordance with the relevant requirements of the Authority.
+
+**Section 3 Air Traffic Services**
+
+**§ 92.525 General Provisions**
+
+(a) Civil unmanned aircraft air traffic services shall be provided by the air traffic management authority responsible for the relevant area of responsibility or by a civil unmanned aircraft navigation service provider entrusted by it. When provided by a civil unmanned aircraft navigation service provider, such service provider shall meet the requirements of § 92.529 of these Rules.
+
+(b) Civil unmanned aircraft air traffic services are categorized into control services, coordination services, and information services. Control services include, but are not limited to, separation services and flow management services; coordination services include, but are not limited to, flight activity application services, airspace risk assessment services, and air traffic management authority coordination services; information services include, but are not limited to, operational identification services, traffic situation information services, operational environment information services, recording and statistical analysis services, and flight plan design services. Each type of service is classified into different levels based on differences in service capability.
+
+(c) The operator shall accept the corresponding civil unmanned aircraft air traffic services as necessary during flight operations.
+
+(d) The recipients of civil unmanned aircraft air traffic services include operators and relevant management authorities, among others.
+
+(e) The type and level of civil unmanned aircraft air traffic services required shall be determined by considering the differences in operational scenarios, flight airspace, and service recipients.
+
+**§ 92.527 Requirements for Civil Unmanned Aircraft Navigation Service Providers**
+
+(a) The Authority shall implement categorized and graded management of civil unmanned aircraft navigation service providers in accordance with relevant specifications.
+
+(b) A civil unmanned aircraft navigation service provider shall possess the corresponding service system and provide civil unmanned aircraft air traffic services in accordance with the relevant requirements of the Authority.
+
+(c) Within the same airspace, only one civil unmanned aircraft navigation service provider may provide control services at any given time.
+
+(d) A civil unmanned aircraft navigation service provider shall not simultaneously act as an operator.
+
+(e) For flights crossing the service areas of different civil unmanned aircraft navigation service providers, the operator and the relevant civil unmanned aircraft navigation service providers shall establish mutual communication to ensure the safety of the entire flight process and that the relevant airspace or route access requirements are always met.
+
+(f) The service system used by a civil unmanned aircraft navigation service provider shall interact with the Civil Unmanned Aircraft Integrated Management Platform for basic information such as airspace and routes, flight activity applications, pre-takeoff confirmation, identity, and flight dynamics.
+
+**§ 92.529 Service Agreements and Contracts**
+
+(a) A civil unmanned aircraft navigation service provider providing separation services, flow management services, or air traffic management authority coordination services shall establish an agreement concerning operations with the relevant air traffic management authority, specifying the entrusted service content, coordination and handover procedures, communication liaison, dynamic data exchange, etc.
+
+(b) Before providing air traffic services to an institutional operator or a relevant management authority, a civil unmanned aircraft navigation service provider shall enter into a service agreement or contract with them, specifying the type, level, scope, method, and content of the services to be provided. This excludes the provision of flight activity application services and airspace risk assessment services.
+
+**§ 92.531 Separation Services**
+
+(a) Separation services are intended to prevent civil unmanned aircraft from colliding with other aircraft or obstacles, avoid deviation from the planned flight plan, circumvent hazardous weather, and prevent unauthorized approach to or entry into controlled airspace.
+
+(b) For open category operations, the operator shall maintain flight separation on its own.
+
+(c) Where multiple operators use the same takeoff and landing site, they shall accept separation services during takeoff and landing. Such services may be provided remotely.
+
+(d) Operations along public routes shall accept separation services.
+
+**§ 92.533 Flow Management Services**
+
+(a) When the flight flow in a certain airspace unit is about to exceed the assessed capacity, the civil unmanned aircraft navigation service provider shall provide flow management services.
+
+(b) The methods of flow management services primarily include pre-flight modification of the flight plan submitted by the operator and real-time guidance during flight to alter its subsequent flight plan, in order to control the flight flow in the relevant airspace or takeoff and landing site so that it does not exceed the assessed capacity.
+
+(c) Operations along public routes shall accept flow management services.
+
+**§ 92.535 Flight Activity Application Services**
+
+(a) Flight activity application services include:
+(1) Receiving flight activity applications and pre-takeoff confirmation information submitted by the operator and forwarding them to the relevant air traffic management authority and relevant management authorities.
+(2) Providing feedback to the operator on the results and opinions of the air traffic management authority's approval of the flight activity application and pre-takeoff confirmation, and forwarding them to the relevant management authorities.
+(3) Upon entrustment by the relevant air traffic management authority, approving flight activity applications and pre-takeoff confirmations on its behalf.
+
+(b) A civil unmanned aircraft navigation service provider entrusted by the relevant air traffic management authority to approve flight activity applications and pre-takeoff confirmations on its behalf shall meet the requirements of paragraph (a) of § 92.529 of these Rules.
+
+(c) The information required to be submitted for a flight activity application shall comply with the relevant provisions of the *Interim Regulations on the Flight Management of Unmanned Aircraft*.
+
+**§ 92.537 Airspace Risk Assessment Services**
+
+Airspace risk assessment services involve assessing the airspace safety risks of a flight plan before and during flight, evaluating the degree of impact of the flight activity on the surrounding airspace situation and air traffic flow, and providing a reference for the approval of flight activity applications and flow control.
+
+**§ 92.539 Air Traffic Management Authority Coordination Services**
+
+(a) Air traffic management authority coordination services are bidirectional digital interaction services provided between the operator and the relevant air traffic management authority.
+(b) The digital interaction services referred to in paragraph (a) of this Rule include forwarding the identity and flight dynamics information of the relevant civil unmanned aircraft to the relevant air traffic management authority, and forwarding the air traffic service instructions of the air traffic management authority to the operator.
+
+**§ 92.541 Operational Identification Services**
+
+(a) Operational identification services involve identifying information such as the identity and flight dynamics of civil unmanned aircraft in flight through relevant technical means, to assist the operator in meeting the requirements of § 92.521 of these Rules.
+(b) Operators that cannot independently meet the requirements of § 92.521 of these Rules shall accept operational identification services.
+
+**§ 92.543 Traffic Situation Information Services**
+
+(a) Traffic situation information services provide flight dynamics information of other civil unmanned aircraft within a certain range.
+(b) Operations conducted beyond visual line of sight shall accept traffic situation information services.
+
+**§ 92.545 Operational Environment Information Services**
+
+(a) Operational environment services provide various types of environmental information related to operations, including terrain and ground obstacle information, communication, navigation, and surveillance facility signal coverage information, radio interference information, ground population density information, meteorological information, and other information that may affect the flight safety of civil unmanned aircraft.
+(b) Operational environment information may be provided in the form of electronic or paper maps/charts, databases, data files, or real-time data messages.
+(c) For operations in densely populated areas, operational environment services shall provide ground population density information.
+
+**§ 92.547 Recording and Statistical Analysis Services**
+
+(a) Recording and statistical analysis services involve recording the flight activity data of civil unmanned aircraft and conducting necessary statistical analysis.
+(b) The civil unmanned aircraft navigation service provider shall properly maintain the records of civil unmanned aircraft flight activity data, ensuring that the records are not damaged, tampered with, or stolen.
+(c) Flight dynamics data records shall be retained for at least 12 months, and flight activity application data records shall be retained for at least 15 months.
+
+**§ 92.549 Flight Plan Design Services**
+
+Flight plan design services involve the provision of services for formulating flight plan-related information such as routes, contingency plans, and payload configuration before flight.
+
+**Chapter F Operational Management**
+
+**Section 1 General Provisions**
+
+**§ 92.601 Basic Requirements for Operators**
+
+(a) The following operations, or operations determined to be open category operations through operational safety assessment, shall comply with and adhere to the general operational requirements of Section 2 of this Chapter:
+(1) Operations using micro civil unmanned aircraft.
+(2) Operations using light civil unmanned aircraft within approved flight airspace.
+(3) Routine agricultural unmanned aircraft operational flight activities.
+
+(b) Operations determined to be specific category operations through operational safety assessment shall comply with and adhere to the general operational requirements of Section 2 of this Chapter and the requirements of the corresponding operational specifications.
+
+(c) The following operations, or operations determined to be high-risk operations through operational safety assessment, shall comply with and adhere to the general operational requirements of Section 2 of this Chapter, the certified category operational requirements of Section 5 of this Chapter, and the requirements of the corresponding operational specifications:
+(1) Operations using large civil unmanned aircraft over densely populated areas.
+(2) Carriage of persons.
+(3) Carriage of dangerous goods.
+(4) International Instrument Flight Rules (IFR) operations.
+
+**§ 92.603 Scope of Application for Operating Permits**
+
+(a) Except as provided in paragraph (b) of this Rule, a unit conducting flight activities using civil unmanned aircraft shall undergo an operational safety assessment by the Authority in accordance with this Chapter, obtain a Civil Unmanned Aircraft Operating Certificate (hereinafter referred to as the Operating Certificate) and the corresponding operational specifications issued by the Authority, before conducting operations in accordance with this Chapter.
+(b) The following situations do not require obtaining an Operating Certificate:
+(1) Conducting flight activities using micro civil unmanned aircraft.
+(2) Routine agricultural unmanned aircraft operational flight activities.
+
+(c) Upon obtaining the Operating Certificate and the corresponding operational specifications, the operator becomes the holder of the Operating Certificate (hereinafter referred to as the Certificate Holder) as stipulated in this Chapter.
+(d) The operational specifications are an appendix to the Operating Certificate. The Certificate Holder shall not conduct operations in violation of the requirements of the Operating Certificate and the corresponding operational specifications.
+
+**§ 92.605 Division of Responsibilities**
+
+(a) The Civil Aviation Administration of China (CAAC) is responsible for the unified supervision and management of the operational safety of operators, including:
+(1) Organizing the operational safety assessment and continuous supervision and inspection work for operators, formulating working procedures, and uniformly stipulating the formats of the Operating Certificate, operational specifications, and their application forms.
+(2) Implementing operational safety assessments for operators in the open category, certified category, and specific category non-standard scenarios, and issuing the Operating Certificate and corresponding operational specifications.
+
+(b) The Regional Administration of CAAC is responsible for the supervision and management of the operational safety of operators within its jurisdiction, including:
+(1) Implementing operational safety assessments for operators in specific category standard scenarios, issuing the Operating Certificate and corresponding operational specifications, and promptly reporting to the CAAC for record.
+(2) Upon entrustment by the CAAC, implementing operational safety assessments for operators in the certified category and specific category non-standard scenarios, and issuing the Operating Certificate and corresponding operational specifications.
+(3) Conducting supervision and inspection work for operators.
+
+**Section 2 General Operational Requirements**
+
+**§ 92.611 Restrictions Concerning Alcohol and Drugs, etc.**
+
+(a) No person shall act as a civil unmanned aircraft remote pilot within 8 hours after consuming any alcoholic beverage, while under the influence of alcohol, with a blood alcohol concentration equal to or greater than 0.04%, or while impaired by any drug that affects their ability to perform duties.
+(b) The remote pilot shall submit to alcohol or drug testing or provide test results as required by the Authority.
+
+**§ 92.613 Application of Electronic Fencing**
+
+(a) Except for micro civil unmanned aircraft or as approved by the Authority, the following civil unmanned aircraft operating within the territory of the People's Republic of China shall be installed with and use unmanned aircraft electronic fencing:
+(1) Small, medium, and large civil unmanned aircraft.
+(2) Light unmanned aircraft operating in key areas and below the obstacle limitation surfaces of aerodromes.
+
+(b) The installation of unmanned aircraft electronic fencing on civil unmanned aircraft operating within the territory of the People's Republic of China shall comply with the relevant airworthiness requirements.
+
+(c) Except with the approval of the Civil Aviation Authority, electronic fences installed on civil unmanned aircraft specified in paragraph (a) of this Article operating within the territory of the People's Republic of China shall pass inspection or testing, and shall conduct flights in accordance with the functional and safety capability levels that meet the requirements of the Civil Aviation Authority.
+
+(d) The instructions for use, flight manual, or equivalent documents of a civil unmanned aircraft shall contain the electronic fence application program that meets the requirements of the Civil Aviation Authority.
+
+**Article 92.615 Operational Control Requirements**
+
+(a) The operator shall be responsible for the operational control of the civil unmanned aircraft, ensuring effective monitoring and management of the flight activities conducted by the civil unmanned aircraft.
+
+(b) The operator shall, in accordance with the requirements of the Civil Aviation Authority, use the corresponding operational control system to fulfill its operational control responsibilities. The operational control system shall have the capability to effectively perform dynamic control and monitoring of the entire process of unmanned aircraft operations, to ensure that the operator effectively fulfills its operational control responsibilities, manages operational risks, and improves operational efficiency.
+
+**Article 92.617 Requirements for Civil Unmanned Aircraft Systems and Equipment**
+
+(a) All civil unmanned aircraft systems shall undergo real-name registration and nationality registration in accordance with the corresponding requirements of Chapter C of these Rules, and shall obtain airworthiness certificates corresponding to their airworthiness approval category in accordance with Article 92.453 of these Rules.
+
+(b) Civil unmanned aircraft shall be equipped with aircraft status information detection equipment compatible with the flight rules, and, in the case of carrying persons or cargo, shall be equipped with emergency or lifesaving equipment appropriate for the operational scenario.
+
+(c) The remote control station or control equipment shall have instruments and meters capable of displaying the status information specified in paragraph (b) of this Article.
+
+(d) Possess an effective air-ground civil unmanned aircraft command and control link (C2 link) that meets the requirements of the Civil Aviation Authority.
+
+(e) Establish a flight data recording system for recording, replaying, and analyzing the flight process, and the data information shall be preserved in accordance with the relevant requirements of the Civil Aviation Authority.
+
+(f) Users accessing civil unmanned aircraft navigation service and operational control service providers shall comply with the corresponding interface specifications.
+
+(g) For medium and large civil unmanned aircraft systems, if operation with faulty or inoperative equipment is permitted, they shall possess a Master Minimum Equipment List that meets the requirements of the Civil Aviation Authority.
+
+**Article 92.619 Continuing Airworthiness Requirements**
+
+(a) The operator shall be responsible for continuously maintaining the airworthy condition of the civil unmanned aircraft system, and shall ensure when conducting operations that:
+(1) The airworthiness certificate of the civil unmanned aircraft system remains continuously valid.
+(2) The civil unmanned aircraft is in an airworthy condition, and emergency lifesaving equipment functions normally.
+(3) The remote control station and command and control link facilities and equipment are in a working condition that ensures the safe flight of the specific civil unmanned aircraft.
+
+(b) To ensure the airworthy condition of the civil unmanned aircraft system, the operator shall designate maintenance personnel or units qualified as specified in paragraph (c) of this Article to implement the following required maintenance work:
+(1) Maintenance requirements contained in the continuing airworthiness documents issued by the manufacturer of the civil unmanned aircraft system and its components.
+(2) Mandatory maintenance requirements contained in service documents issued by the manufacturer of the civil unmanned aircraft system and its components.
+(3) Maintenance procedures specified in the Master Minimum Equipment List, if operating with faulty or inoperative equipment.
+(4) Other maintenance requirements issued by the Civil Aviation Authority based on accident or incident investigations.
+
+(c) Except that the qualifications of maintenance personnel or units for civil unmanned aircraft based on traditional aircraft design shall comply with the relevant requirements of the General Operations and Flight Rules (CCAR-91), the qualification requirements for personnel or units performing maintenance work on civil unmanned aircraft systems are as follows:
+(1) For non-complex maintenance work on medium and large civil unmanned aircraft and their components, it shall be performed at least by personnel who have completed type-specific maintenance training in accordance with the specifications recommended by the manufacturer.
+(2) For maintenance work on small civil unmanned aircraft, it shall be performed at least by personnel who have completed necessary unmanned aircraft maintenance knowledge and type-specific maintenance training.
+(3) Any person holding an aircraft maintenance personnel license obtained in accordance with the Civil Aircraft Maintenance Personnel License Management Rules (CCAR-66) shall be deemed to meet the qualification requirements of subparagraphs (1) and (2) of this paragraph.
+(4) For complex maintenance work on medium and large civil unmanned aircraft and their components, it shall be performed by a maintenance unit that has obtained corresponding approval in accordance with the Rules for the Certification of Civil Aircraft Maintenance Organizations (CCAR-145).
+(5) For maintenance work on the remote control station and control link, it shall be performed by personnel who have completed specialized training recommended by the civil unmanned aircraft system manufacturer or its service provider.
+
+(d) The aforementioned maintenance work includes any inspection, testing, repair, troubleshooting, replacement, or overhaul performed on the civil unmanned aircraft or its systems or components. The implementation of design changes that have been approved by the airworthiness certification authority is also considered maintenance work.
+
+(e) When performing any maintenance work on a civil unmanned aircraft system or its components, the methods, procedures, and standards specified in the continuing airworthiness documents and service documents issued by the manufacturer of the civil unmanned aircraft system and its components shall be followed, and the following working principles shall be observed:
+(1) Prepare appropriate work order cards to record the maintenance work performed.
+(2) Correctly use the specified tools and equipment, and ensure the serviceability of the tools and equipment.
+(3) Use specified materials and ensure the qualified status of the materials.
+(4) Ensure the working environment meets requirements and maintain an orderly and clean worksite.
+(5) Take necessary safety protection measures and comply with safety precautions.
+(6) Accurately and properly complete maintenance records, and sign the maintenance release certificate upon completion.
+
+(f) The operator shall properly preserve maintenance records and maintenance release certificates until they are completely superseded by the next maintenance work.
+
+**Article 92.621 Reporting and Voluntary Reporting**
+
+During the implementation of maintenance, if any fault, failure, or defect that may generally affect the safe flight of a civil unmanned aircraft system is discovered, the operator shall promptly report it to the unmanned aircraft manufacturer and voluntarily report it to the Civil Aviation Authority.
+
+**Article 92.623 Pre-flight Preparation**
+
+Except for micro civil unmanned aircraft and light civil unmanned aircraft operating within approved flight airspace, before commencing flight operations of a civil unmanned aircraft, the remote pilot shall:
+(a) Confirm compliance with applicable airworthiness requirements such as registration and marking.
+(b) Understand the meteorological conditions limiting the mission execution area.
+(c) Determine that the operating site meets the conditions specified in the civil unmanned aircraft's instructions for use, flight manual, or equivalent documents.
+(d) Inspect the condition of the civil unmanned aircraft's components, fuel or battery reserves, communication link signals, etc., to ensure they meet operational requirements. For operators accessing the civil unmanned aircraft operational control system as required by the Civil Aviation Authority, confirm whether the connection to the corresponding system is normal.
+(e) Develop an emergency response plan, which shall include requirements for emergency response in the event of a deliberate crash and information on emergency alternate landing sites.
+(f) Understand the personnel and terrain positions in the mission execution area, ensuring that all personnel directly involved in flight operations are aware of the conditions of that flight, the emergency response plan, their respective responsibilities, and potential risks.
+
+**Article 92.625 Flight Area Restrictions**
+
+(a) The remote pilot of a civil unmanned aircraft shall comply with the corresponding restrictions of the operational control system to prevent the unmanned aircraft from entering restricted areas.
+(b) The remote pilot of a civil unmanned aircraft shall accurately know the position of the unmanned aircraft to prevent the unmanned aircraft from inadvertently entering air danger areas and prohibited areas.
+(c) When, for safety needs, the relevant air traffic management authority imposes temporary flight restrictions on a specific area, or temporarily closes part of the approved flight airspace, the Civil Aviation Authority and the unit assuming corresponding responsibilities will issue a Notice to Airmen (NOTAM) specifying the dangers and conditions of the restrictions in that area.
+(d) After a NOTAM is issued pursuant to paragraph (c) of this Article, any aircraft entering that temporary restricted area shall obtain special approval from the air traffic management authority and fly in accordance with the instructions of air traffic control.
+(e) Operators of civil unmanned aircraft may only enter the integrated flight area after meeting the relevant requirements of the Civil Aviation Authority.
+
+**Article 92.627 Altimeter Setting Procedures**
+
+The remote pilot of a civil unmanned aircraft shall comply with the uniform reference altitude setting rules for the corresponding operational scenario.
+
+**Article 92.629 Right-of-Way Rules**
+
+(a) Civil unmanned aircraft, and between civil unmanned aircraft and manned aircraft, shall maintain flight separation in accordance with the requirements of the Civil Aviation Authority and comply with the corresponding right-of-way rules.
+(b) Civil unmanned aircraft in flight shall give way to manned aircraft in flight.
+
+**Article 92.631 Visual Line of Sight (VLOS) Operations**
+
+(a) For flight phases that need to be conducted in accordance with visual line of sight operating procedures, including night operations, the remote pilot or visual observer of the civil unmanned aircraft shall maintain direct, unaided visual contact with the unmanned aircraft.
+(b) Flying over an assembly of persons is prohibited.
+(c) A minimum safe separation distance, as required for the corresponding operation, shall be maintained from other obstacles.
+(d) Anti-collision lights shall be turned on.
+(e) Except where the license held by the remote pilot meets the requirements for night operations, operations shall only be conducted during daylight hours.
+(f) Right-of-way shall be yielded to other aircraft.
+
+**Article 92.633 Beyond Visual Line of Sight (BVLOS) Operations**
+
+(a) Right-of-way shall be yielded to manned aircraft.
+(b) When flight operations endanger other users of the airspace, the safety of persons or property on the ground, or cannot continue the flight in accordance with the flight plan, the flight activity shall be immediately ceased.
+(c) The remote pilot shall be able to control the unmanned aircraft at all times. For unmanned aircraft using automatic modes, the civil unmanned aircraft remote pilot shall be able to override the controls at all times.
+
+**Article 92.634 Requirements for Carrying Dangerous Goods**
+
+Carriage of dangerous goods shall, in addition to complying with the provisions of these Rules, also comply with the relevant requirements of the Civil Aviation Administration of China regarding dangerous goods management.
+
+**Article 92.635 Agricultural Unmanned Aircraft Operations**
+
+(a) Routine agricultural unmanned aircraft operational flight activities shall meet the following requirements:
+(1) The operator shall designate one or more operation leaders. The operation leader shall meet the requirements of Article 92.51 of these Rules and have received training in the corresponding theoretical knowledge and flight skills.
+(2) The operation leader shall clearly define the tasks and responsibilities of each person conducting operational flights during the operation.
+(3) The operation leader is responsible for the operational flight, and other operational personnel shall perform operational tasks under the management and guidance of the operation leader.
+(4) When conducting operational flights, appropriate measures shall be taken to avoid harm to persons and property on the ground caused by the operation.
+(5) Operators conducting operational flights shall preserve corresponding record information in accordance with the requirements of the Civil Aviation Authority.
+
+(b) Non-routine agricultural unmanned aircraft operational flight activities shall, in addition to meeting paragraph (a) of this Article, also meet the requirements of the corresponding operational specifications.
+
+**Article 92.636 Requirements for Implementing Distributed Operations of Civil Unmanned Aircraft Systems**
+
+Operators implementing distributed operations of civil unmanned aircraft systems who have obtained the operation certificate specified in Article 92.603 of these Rules shall, except for open category operations, comply with the requirements of the corresponding operational specifications.
+
+**Article 92.637 Operations of Foreign Civil Unmanned Aircraft and Operators within the Territory of China**
+
+(a) Foreign civil unmanned aircraft operating within the territory of the People's Republic of China shall comply with the corresponding operating rules of this Chapter.
+(b) When meeting an equivalent level of safety to the operational requirements specified in this Chapter, the Civil Aviation Authority may, upon application, recognize the operation certificate or other equivalent documents of the foreign operator.
+
+**Article 92.639 Operations of Civil Unmanned Aircraft Registered in the People's Republic of China and Operators Outside the Territory of China**
+
+Operators operating civil unmanned aircraft registered in the People's Republic of China outside the territory of the People's Republic of China shall comply with the following provisions:
+(a) Over the high seas, comply with the Annexes to the Convention on International Civil Aviation and related rules.
+
+(b) Within the territory of another country, comply with the applicable laws, regulations, and procedures of that country concerning the operation of civil unmanned aircraft.
+
+**Article 92.641 Supervision and Inspection**
+
+(a) The operator shall accept supervision or inspection conducted by the civil aviation authority to determine its compliance with the regulations governing civil aviation management.
+
+(b) The operator shall be able to provide the following materials to the civil aviation authority at its principal base of operations (if established) or at another location acceptable to the civil aviation authority:
+(1) The operation certificate and corresponding operations specifications (if applicable).
+(2) A current list of each record, document, and report required to be retained in accordance with the regulations governing civil aviation management.
+
+(c) All personnel responsible for maintaining the records, documents, and reports of the certificate holder shall be able to provide relevant materials to the civil aviation authority.
+
+(d) The civil aviation authority may determine whether the operator may continue operations based on the results of the supervision or inspection.
+
+**Section 3 Management of Operation Permits**
+
+**Article 92.643 Types of Operations**
+
+(a) An operator may apply to conduct one or more of the following types of operations:
+(1) Station-keeping flight.
+(2) Route flight.
+(3) Other flight.
+
+(b) An applicant for an operation certificate may apply to the civil aviation authority for one or more of the following types of commercial activities:
+(1) Passenger transport category.
+(2) Personnel transport category.
+(3) Cargo transport category.
+(4) Training category.
+(5) Other category.
+
+**Article 92.645 Issuance Conditions**
+
+(a) An operator applying for an operation certificate and corresponding operations specifications shall meet the following conditions:
+(1) Possess the management structure and management personnel necessary for safe operations, and remote pilots who meet the safety control requirements of Chapter B of these Rules.
+(2) Possess unmanned aircraft and related facilities and equipment that meet the requirements for safe operations.
+(3) Possess the management systems and operating procedures necessary for safe operations, ensuring the continuous ability to conduct safe operations in accordance with the systems and procedures.
+(4) If applying to engage in commercial activities, the applicant shall be a for-profit legal person.
+
+(b) If foreign investment is involved, the relevant requirements of the state's foreign investment management shall also be met.
+
+**Article 92.647 Application Materials**
+
+(a) An operator applying for an operation certificate and corresponding operations specifications shall submit an application form and the following materials in the format and manner prescribed by the civil aviation authority, and shall be responsible for the authenticity of the materials:
+(1) Manuals that meet the content requirements specified by the civil aviation authority.
+(2) Copies of purchase contracts, lease contracts, or agreement documents for civil unmanned aircraft and operational equipment and facilities.
+(3) Labor contracts signed with management personnel and civil unmanned aircraft remote pilots.
+(4) Documents describing the nature and scope of the planned operations, and an operational risk assessment report and test verification documents that meet the requirements of the civil aviation authority, demonstrating the continuous ability to conduct safe operations in accordance with the systems, procedures, and manuals.
+(5) A declaration of compliance by the applicant with all applicable provisions of these Rules.
+
+(b) If applying to engage in commercial activities, the following materials shall also be submitted:
+(1) Business license.
+(2) Identity document of the legal representative.
+(3) If foreign investment is involved, a compliance declaration document for shareholders, actual controllers, and the management team shall also be provided.
+(4) The type(s) of commercial activities applied for and related explanatory materials.
+
+**Article 92.649 Review by the Civil Aviation Authority**
+
+(a) The civil aviation authority shall notify the applicant in writing whether the application is accepted immediately or within 5 working days of receiving the application. If the applicant fails to submit complete materials or the application form format does not meet the requirements, requiring the applicant to supplement the application materials, the civil aviation authority shall, within those 5 working days, inform the applicant in one instance of all the content that needs to be supplemented or corrected.
+
+(b) After accepting an application, the civil aviation authority will review whether the applicant's application materials meet the requirements of this Chapter and conduct verification inspections to determine whether the applicant can conduct safe operations in accordance with this Chapter.
+
+(c) The civil aviation authority shall make a decision on whether to issue the operation certificate and corresponding operations specifications within 20 working days from the date of accepting the application. However, the time required for relevant agencies to conduct inspections, tests, appraisals, or organize expert evaluations due to disputes regarding the applicant's operational risks or the effectiveness of risk mitigation measures shall not be counted within the aforementioned period.
+
+**Article 92.651 Issuance of Certificates**
+
+(a) After deciding to issue an operation certificate and corresponding operations specifications, the civil aviation authority shall issue and deliver the operation certificate and corresponding operations specifications to the applicant within 10 working days from the date of making the decision.
+
+(b) If the civil aviation authority decides not to issue an operation certificate and corresponding operations specifications after review, it shall notify the applicant in writing, stating the reasons and informing the applicant of its right to apply for administrative reconsideration or initiate administrative litigation in accordance with the law.
+
+**Article 92.653 Certificate Content**
+
+(a) The operation certificate shall include the following content:
+(1) The name of the certificate holder.
+(2) The address of the certificate holder's principal base of operations (if established).
+(3) The certificate number.
+(4) The effective date and validity period of the certificate.
+(5) The name or code of the civil aviation authority agency responsible for supervising the operations of the certificate holder.
+(6) The approved type(s) of operations.
+(7) The approved type(s) of commercial activities.
+(8) A statement indicating that, upon evaluation, the certificate holder meets the corresponding requirements of this Chapter and is approved to conduct operations in accordance with the issued operations specifications.
+(9) Contact information for the operational management liaison.
+
+(b) The operations specifications are an appendix to the operation certificate, containing approvals, conditions, limitations, and other specifications prescribed by the civil aviation authority that the certificate holder must comply with in relation to exercising the rights granted by the certificate.
+
+**Article 92.655 Validity Period**
+
+(a) Unless otherwise provided by laws, regulations, or rules, and except for the circumstances specified in paragraph (b) of this Article, the operation certificate shall be valid for 24 calendar months from the date of issuance or renewal.
+
+(b) If the certificate holder continuously suspends passenger transport or personnel transport operations approved in its operations specifications for 30 days, or continuously suspends other types of operations approved in the operations specifications for 180 days, it may only resume the corresponding type of operations if the following conditions are met:
+(1) Notify the civil aviation authority at least 7 days prior to implementing that type of operation.
+(2) If the civil aviation authority decides to conduct a comprehensive re-inspection to determine whether it can conduct safe operations, the operator shall be in a state of readiness to accept inspection at any time during the aforementioned 7-day period.
+
+**Article 92.657 Retention and Use**
+
+(a) The certificate holder shall retain the operation certificate and corresponding operations specifications at its principal base of operations (if established) or another location acceptable to the civil aviation authority, for inspection by the civil aviation authority to determine compliance with the provisions of the operation certificate and operations specifications.
+
+(b) The certificate holder shall ensure that all personnel involved in operations are familiar with and comply with the relevant provisions of the operations specifications applicable to their job duties.
+
+(c) The certificate holder shall not alter, lend, sell, or transfer the operation certificate.
+
+**Article 92.659 Modification of the Operation Certificate**
+
+(a) The civil aviation authority may modify an operation certificate issued under this Chapter under the following circumstances:
+(1) The civil aviation authority deems modification necessary for safety or the public interest.
+(2) The certificate holder applies for modification, and the civil aviation authority deems that safety and the public interest permit such modification.
+(3) Matters recorded in the operation certificate change, and the certificate holder applies for modification.
+
+(b) Modification of the operation certificate shall comply with the conditions, standards, and procedures prescribed by the civil aviation authority.
+
+**Article 92.661 Modification of Operations Specifications**
+
+(a) The civil aviation authority may modify operations specifications issued under this Chapter under the following circumstances:
+(1) The civil aviation authority deems modification necessary for safety or the public interest.
+(2) The certificate holder applies for modification, and the civil aviation authority deems that safety and the public interest permit such modification.
+(3) Matters recorded in the operations specifications change, and the certificate holder applies for modification.
+
+(b) Modification of the operations specifications shall comply with the conditions, standards, and procedures prescribed by the civil aviation authority.
+
+**Article 92.663 Certificate Renewal**
+
+(a) The certificate holder shall submit a renewal application to the civil aviation authority at least 30 working days before the expiration of its operation certificate's validity period.
+
+(b) Renewal of the operation certificate shall comply with the conditions, standards, and procedures prescribed by the civil aviation authority.
+
+(c) When the certificate holder fails to submit an application within the time limit specified in paragraph (a) of this Article, or does not meet the renewal conditions, standards, and procedures specified in paragraph (b) of this Article, its operation certificate shall not be renewed.
+
+**Article 92.665 Revocation and Cancellation**
+
+(a) If the certificate holder no longer meets the conditions for safe production, the civil aviation authority shall revoke its operation certificate and corresponding operations specifications.
+
+(b) Under any of the following circumstances, the civil aviation authority shall handle the cancellation procedures for the operation certificate and corresponding operations specifications in accordance with the law:
+(1) The operation certificate's validity period has expired and has not been renewed.
+(2) The certificate holder has legally terminated.
+(3) The certificate holder voluntarily relinquishes the operation certificate and corresponding operations specifications and returns them to the civil aviation authority.
+(4) The operation certificate and corresponding operations specifications have been revoked or cancelled.
+(5) Other circumstances stipulated by laws or regulations where administrative licensing should be cancelled.
+
+**Section 4 Operational Requirements**
+
+**Article 92.667 General Provisions**
+
+(a) When engaging in commercial activities, the operator shall continuously meet the conditions for the operation permit.
+(b) The operator shall conduct operations within the approved scope.
+(c) Those engaging in commercial general aviation activities involving passenger or personnel transport shall, in accordance with the relevant regulations of the Civil Aviation Administration and the requirements of the corresponding operations specifications, formulate service standards, a manual for the transport management of dangerous goods such as lithium batteries, a flight accident emergency response plan, and a plan for assisting the families of casualties.
+(d) Those engaging in commercial general aviation activities involving cargo transport shall, in accordance with the relevant regulations of the Civil Aviation Administration and the requirements of the corresponding operations specifications, formulate a cargo transport management manual.
+(e) When entering into contracts with users and consumers, the operator shall fully fulfill its duty of disclosure, comprehensively, truthfully, and accurately informing users and consumers of information such as its operational qualifications, service standards, types of insurance purchased, and corresponding insurance amounts, thereby protecting the users' and consumers' right to know and choose.
+
+**Article 92.669 Liability Insurance**
+
+The operator shall purchase liability insurance as required.
+
+**Article 92.671 Information Reporting and Evaluation**
+
+(a) The operator shall promptly report dynamic information to the comprehensive management platform for civil unmanned aircraft, including the nature of commercial activities, operational area, route information, number of takeoffs and landings, operational time, and workload (including but not limited to number of persons transported, cargo transport volume, operational area/mileage and other market operational data).
+(b) The operator shall submit an annual operation report for the preceding year through the comprehensive management platform for civil unmanned aircraft by March 31st of each year. The report shall at least include the following content:
+(1) Company profile;
+(2) Description of business operations;
+(3) Shareholder information;
+(4) Information on directors, supervisors, senior management personnel, and professional technical personnel such as civil unmanned aircraft and civil unmanned aircraft remote pilots.
+(c) The Civil Aviation Administration shall periodically organize integrity evaluations of operation certificate holders and providers of air navigation services for civil unmanned aircraft.
+
+**Section 5 Certification-Type Operational Requirements**
+
+**Article 92.673 Operator's Basic Operational Responsibilities**
+
+(a) The operator of a civil unmanned aircraft shall be responsible for the operation, ensuring the implementation of all operational safety work, and complying with the relevant requirements prescribed by the civil aviation authority for its operations, which shall be consistent with the scale, structure, and complexity of the civil unmanned aircraft operator.
+(b) The operator of a civil unmanned aircraft shall be responsible for services contracted to third-party safety-critical service providers.
+(c) The operator of a civil unmanned aircraft shall ensure that all personnel involved in implementing the operation are familiar with the laws, regulations, rules, and procedures applicable to the performance of their duties concerning the areas to be flown over, the airports to be used, and the associated air navigation facilities for that operation.
+(d) The operator of a civil unmanned aircraft shall report unsafe events as required by the civil aviation authority.
+
+**Article 92.675 Safety Management System**
+
+The operator shall establish a safety management system that meets the requirements of the civil aviation authority and be able to implement safety management in accordance with the provisions of these Rules.
+
+**Article 92.677 Safety-Critical Services**
+
+The operator shall ensure that providers of safety-critical services possess the organizational structure, management procedures, sufficient resources, and personnel necessary to safely provide the relevant services.
+
+**Article 92.679 Command and Control Link (C2 Link)**
+
+(a) The command and control link (C2 link) for civil unmanned aircraft shall meet the communication service processing time, continuity, availability, and integrity requirements appropriate for the operation.
+
+(b) The operator shall use service level agreements that meet the requirements of the Civil Aviation Authority to manage the C2 link under its direct control, or the services provided by the C2 link communication service provider.
+
+**Article 92.681 Safe Operation of Remote Pilot Stations**
+
+The operator shall be responsible for the safe operation of all remote pilot stations involved in the operation. The equipment, working environment, contingency plans, and management methods of the remote pilot stations shall comply with the relevant requirements of the Civil Aviation Authority.
+
+**Article 92.683 Instruments, Equipment, and Flight Documents**
+
+(a) The operator shall provide the operational personnel and the flight crew of the civil unmanned aircraft with a civil unmanned aircraft operations manual that meets the requirements of the Civil Aviation Authority.
+
+(b) The civil unmanned aircraft shall be equipped with the necessary systems and instruments to enable the remote pilot to control the flight path of the unmanned aircraft and to monitor relevant flight status information.
+
+(c) The civil unmanned aircraft and the remote pilot station shall be equipped with at least one recording system that meets the requirements of the Civil Aviation Authority.
+
+(d) The civil unmanned aircraft shall possess Detect and Avoid (DAA) capability. The functionality, operation, and training for Detect and Avoid (DAA) equipment shall comply with the relevant requirements of the Civil Aviation Authority.
+
+(e) Unless the remote pilot can adequately fulfill the collision avoidance responsibilities through other means, the civil unmanned aircraft shall be equipped with an automatic system capable of performing appropriate collision avoidance maneuvers.
+
+(f) The operator shall maintain documents, manuals, and operator-specific information for inspection by the Civil Aviation Authority at a location designated by the Civil Aviation Authority.
+
+**Article 92.685 Flight Crew Member Requirements**
+
+(a) The composition and number of the flight crew shall not be less than that specified in the civil unmanned aircraft flight manual or operating limitations, and crew members shall be added based on operational risk factors.
+
+(b) The operator shall specify the roles, task assignments, and duties to be performed in emergency situations for flight crew members operating the civil unmanned aircraft.
+
+(c) The operator shall establish a training program that meets the requirements of the Civil Aviation Authority, ensuring that all flight crew members complete the training necessary to perform their duties.
+
+(d) The operator may assign a flight crew member to serve as the pilot-in-command of a civil unmanned aircraft only if that member meets the minimum training, experience, and recency requirements specified in the operations manual.
+
+(e) Except as provided in Article 92.51(b)(4) of these Rules, the operator shall ensure that each flight crew member holds a valid appropriate license and rating and possesses the capability to perform the duties corresponding to their assigned position.
+
+**Article 92.687 Duties and Authority of the Pilot-in-Command**
+
+(a) The pilot-in-command of a civil unmanned aircraft shall be responsible for the operation and safety of the aircraft from the time it begins to move for the purpose of taking off until the flight ends completely stationary (including the shutdown of the main propulsion system), and shall have the final authority.
+
+(b) If, in an emergency situation endangering the safety of persons on the ground, it is necessary to take measures that violate local regulations or procedures, the pilot-in-command shall promptly notify the relevant local authorities.
+
+(c) The pilot-in-command shall report any aircraft accident resulting in serious injury or death to persons, or significant damage to ground property, to the nearest civil aviation and relevant authorities using the fastest available method.
+
+(d) The pilot-in-command of a civil unmanned aircraft, or a person designated by the operator, shall be responsible for reporting all known or suspected defects of the civil unmanned aircraft to the operator as early as possible.
+
+**Article 92.689 International Operation Requirements**
+
+An operator shall not engage in international operations unless it holds a valid Air Operator Certificate issued by the State in which it is located.
+
+**Article 92.691 Management Personnel Requirements**
+
+(a) The operator shall appoint a senior manager who has the authority to ensure that all activities can be resourced and executed in accordance with the Air Operator Certificate.
+
+(b) The operator shall designate a person or a group of persons responsible for ensuring the operator's compliance with the requirements of the Air Operator Certificate, relevant laws, regulations, and procedures, primarily including system operation, continuing airworthiness, crew training, and safety management.
+
+**Article 92.693 Operations Manual Requirements**
+
+(a) The operator shall prepare and continuously revise an operations manual that meets the requirements of the Civil Aviation Authority for use by the operator's flight, maintenance, and other ground personnel involved in conducting operations.
+
+(b) The operator and its flight, maintenance, and other ground personnel shall conduct operations in accordance with the requirements of the operations manual.
+
+**Article 92.695 Flight Operation Implementation Requirements**
+
+The operator shall, in accordance with the requirements of the Civil Aviation Authority, establish flight operation implementation procedures, including but not limited to: operational facility compliance, checklist usage, minimum flight altitude assignment, applicable airport operating minima, instrument flight procedures, operational flight plans, meteorological condition limitations, energy source requirements, flight crew assignment, and fatigue management.
+
+**Article 92.697 Command and Control Link (C2 Link) Operational Management**
+
+(a) The operator shall, in accordance with the requirements of the Civil Aviation Authority, establish procedures for the establishment, assurance, and termination of the civil unmanned aircraft command and control link (C2 link), ensuring that the quality of experience service meets the required performance for the remote pilot to safely control the civil unmanned aircraft.
+
+(b) The operator shall, in accordance with the requirements of the Civil Aviation Authority, establish abnormal and emergency procedures for the C2 link, and ensure that in the event of a C2 link failure, the civil unmanned aircraft possesses the capability to fly according to pre-established procedures and predictable flight paths.
+
+**Article 92.699 Contracted Services and Continuing Compliance Requirements**
+
+(a) When an operator supports its operations through contracted services provided by a service provider, that service provider shall adhere to the operator's approved safety management-related procedures.
+
+(b) The operator shall ensure that the Civil Aviation Authority has access, to the extent necessary, to the documents of the contracted service provider to determine continued compliance with the provisions of this Chapter.
+
+(c) The operator shall ensure that the civil aviation authority of the State where the contracted service provider is located can inspect, to the extent necessary, the facilities, equipment, and documents of the contracted service provider to determine continued compliance with the provisions of this Chapter.
+
+**Article 92.701 Special Operation Requirements**
+
+(a) For takeoff and landing operations conducted outside an airport, the operator or the remote pilot shall assess the risk elements in accordance with the requirements of the Civil Aviation Authority.
+
+(b) The operator shall establish operating procedures for launch and recovery equipment in accordance with the requirements of the Civil Aviation Authority.
+
+(c) The remote pilot shall, in accordance with the requirements of the Civil Aviation Authority, plan or select emergency landing sites and establish corresponding procedures for terminating the flight.
+
+(d) The operator shall establish policies and procedures for transporting items in cargo compartments, including conducting specific safety risk assessments.
+
+**Article 92.703 Performance Usage and Weight Limitations**
+
+(a) The operation of a civil unmanned aircraft shall comply with the performance requirements established during airworthiness certification and shall not exceed the operating limitations specified in its flight manual.
+
+(b) The operation of a civil unmanned aircraft shall meet the performance specifications established by the Civil Aviation Authority and shall not exceed the weight limitations under the corresponding conditions for each flight phase.
+
+**Article 92.705 Communication, Navigation, and Surveillance Equipment**
+
+The operator shall, based on operational requirements, equip the civil unmanned aircraft with communication, navigation, and surveillance equipment that meets the requirements of applicable specifications and standards.
+
+**Article 92.707 Maintenance Management System**
+
+(a) To ensure the implementation of the continuing airworthiness requirements specified in Article 92.619 of these Rules, the operator shall designate, from among its management personnel, a person responsible who possesses the maintenance qualifications and experience for the primary type of civil unmanned aircraft it operates, and shall establish a maintenance management system that at least meets the following requirements:
+(1) Establish an effective maintenance planning management system to ensure that all maintenance tasks for the civil unmanned aircraft system can be performed within the specified time limits.
+(2) For maintenance work performed by the operator, provide the necessary suitable hangar facilities, technical data, tools and equipment, materials, and maintenance personnel.
+(3) Establish a comprehensive quality management system to ensure effective control over the quality of all maintenance work performed.
+
+(b) The operator shall establish and properly maintain operational and maintenance records for the civil unmanned aircraft, remote pilot station, and control link systems it operates, and shall transfer these records upon any change of ownership or possession.
+
+(c) The operator shall, in accordance with the requirements of the Civil Aviation Authority, specify the specific methods for implementing the requirements of this Article within the maintenance management system through the preparation of a Maintenance Management Manual, and shall strictly implement them.
+
+**Article 92.709 Manuals and Records**
+
+(a) The operator shall ensure that the flight manual is continuously updated in accordance with the requirements of the State of aircraft registry.
+
+(b) The operator shall establish a record keeping system in accordance with the requirements of the Civil Aviation Authority, and shall establish a flight record for each civil unmanned aircraft, entering information accurately and promptly.
+
+**Chapter M Legal Liability**
+
+**Article 92.1001 Penalties for Violating Airworthiness Management**
+
+(a) Engaging in the design, production, import, flight, or maintenance activities of medium or large civil unmanned aircraft systems without obtaining the relevant airworthiness approval as required by these Rules, when such approval has lapsed, or beyond the scope of such approval, the Civil Aviation Authority shall order cessation of the relevant activities, confiscate illegal gains, and impose a fine of not less than one time but not more than five times the value of the unmanned aircraft system; if the circumstances are serious, order a suspension of operations for rectification.
+If a major design change is made to a civil unmanned aircraft system that has obtained airworthiness approval, without reapplying for and obtaining new airworthiness approval as required by these Rules, and the system is used for flight activities, the Civil Aviation Authority shall order correction and impose a fine of not less than one time but not more than five times the value of the unmanned aircraft system.
+If the airspace holding and reliable detectability capabilities, speed, altitude, or other出厂 performance and parameters of micro, light, or small civil unmanned aircraft are changed, and the performance and parameter information is not updated in a timely manner on the Unmanned Aircraft Integrated Comprehensive Supervision Service Platform, the Civil Aviation Authority shall order correction; if correction is refused, a fine of not less than 2,000 RMB but not more than 20,000 RMB shall be imposed.
+
+(b) In any of the following circumstances, the Civil Aviation Authority shall order cessation of the illegal act and correction within a specified time limit; if correction is not made within the time limit, depending on the severity of the circumstances, a warning or a fine of not more than 30,000 RMB shall be imposed:
+(1) Violating Article 92.311 of these Rules by failing to report or failing to report on time failures, malfunctions, and defects.
+(2) Violating Article 92.357 or Article 92.397 of these Rules by failing to fulfill the responsibilities of the certificate holder.
+(3) Violating Article 92.481 of these Rules by failing to fulfill the responsibilities of the exporter.
+(4) Violating Article 92.393 of these Rules by illegally transferring a production license, failing to display the production license as required, or failing to apply for a change to the production license as required.
+(5) Violating Article 92.459 of these Rules by changing the Airworthiness Certificate without applying to the Civil Aviation Authority.
+(6) Violating Article 92.483 of these Rules by failing to affix nameplates or markings as required.
+(7) Violating Article 92.619, Article 92.621, or Article 92.707 of these Rules by failing to perform maintenance work or submit reports as required.
+
+(c) If a production license holder causes a serious accident due to production quality issues, the Civil Aviation Authority shall revoke the production license.
+
+**Article 92.1003 Penalties for Violating Registration Management**
+
+If a civil unmanned aircraft engages in flight activities without undergoing nationality registration as required by these Rules, the Civil Aviation Authority shall order correction and impose a fine of not less than 10,000 RMB but not more than 100,000 RMB.
+
+**Article 92.1005 Penalties for Violating License Management**
+
+If a person operates a civil unmanned aircraft flight without obtaining a remote pilot license as required by these Rules, the Civil Aviation Authority shall impose a fine of not less than 5,000 RMB but not more than 50,000 RMB; if the circumstances are serious, a fine of not less than 10,000 RMB but not more than 100,000 RMB shall be imposed. If a person operates a civil unmanned aircraft flight beyond the scope specified in the license, the Civil Aviation Authority shall impose a fine of not less than 2,000 RMB but not more than 20,000 RMB, and concurrently suspend the remote pilot license for a period of 6 to 12 months; if the circumstances are serious, revoke the remote pilot license and reject any application for a remote pilot license for 2 years.
+
+**Article 92.1005**  Penalties for Operating Without or in Violation of Certificates and Specifications
+
+If an operator conducts operations prescribed in these Rules without obtaining the corresponding Operation Certificate and Operations Specifications, or violates the requirements of the Operation Certificate or Operations Specifications, the CAAC shall order correction and impose a fine of not less than RMB 50,000 yuan but not more than RMB 500,000 yuan; if the circumstances are serious, the operator shall be ordered to suspend operations for rectification, or its Operation Certificate shall be revoked.
+
+If an institution providing civil unmanned aircraft air traffic services fails to comply with the provisions of Articles 92.527 and 92.529 of these Rules, the CAAC shall order it to make corrections within a specified period and give a warning; if it fails to make corrections within the specified period, a fine of not more than RMB 30,000 yuan shall be imposed.
+
+**Article 92.1007**  Penalties for Obtaining Licenses by Fraud or Bribery
+
+If an applicant conceals relevant circumstances or provides false information in the application materials, the CAAC shall not accept the application or shall not grant the license, and shall give a warning. The applicant shall not apply again for the corresponding administrative license prescribed in these Rules within one year from the date the act is discovered.
+
+If an applicant obtains the corresponding administrative license prescribed in these Rules by improper means such as fraud or bribery, the CAAC shall revoke the license, and impose a warning or a fine of not more than RMB 10,000 yuan; if the circumstances are serious, a fine of not less than RMB 10,000 yuan but not more than RMB 30,000 yuan shall be imposed. The applicant shall not apply again for the corresponding administrative license prescribed in these Rules within three years.
+
+The corresponding administrative licenses prescribed in these Rules include operator licenses, airworthiness-related licenses, Operation Certificates and corresponding Operations Specifications, etc.
+
+**Article 92.1009**  Penalties for Violating Operational Rules
+
+In any of the following circumstances, the CAAC shall order the cessation of the illegal act and rectification within a specified period; if the circumstances are serious, for the holder of an operator license, a warning or a fine of not more than RMB 1,000 yuan shall be imposed; for the operator, a warning or a fine of not more than RMB 30,000 yuan shall be imposed:
+
+(a) Violating Articles 92.531, 92.533, 92.541, or 92.543 of these Rules by failing to receive corresponding air traffic services under specific circumstances as required.
+
+(b) Violating Article 92.613 of these Rules by failing to install and use electronic fences as required.
+
+(c) Violating Article 92.615 of these Rules by failing to perform operational control responsibilities using the prescribed methods.
+
+(d) Violating Article 92.617 of these Rules by conducting operations without using compliant aircraft systems and equipment.
+
+(e) Violating Article 92.627 of these Rules by failing to comply with altimeter setting procedures.
+
+(f) Violating Article 92.631 of these Rules by failing to comply with visual line of sight operation rules.
+
+(g) Violating Article 92.641 of these Rules by refusing to accept supervision and inspection, or failing to provide relevant materials to the CAAC.
+
+(h) Violating Article 92.677 of these Rules by failing to verify the relevant capabilities of safety-critical service providers.
+
+(i) Violating Article 92.681 of these Rules by failing to meet the relevant requirements for remote control station operations.
+
+(j) Violating Article 92.685 of these Rules by failing to meet the requirements for flight crew members.
+
+(k) Violating Article 92.695 of these Rules by failing to meet the requirements for flight operation implementation.
+
+(l) Violating Article 92.703 of these Rules by failing to comply with performance usage and weight limitations.
+
+**Article 92.1011**  Penalties for Violating Business Operation Rules
+
+If, in violation of Article 92.667 of these Rules, an entity engaged in commercial general aviation activities involving the carriage of persons or passengers fails to formulate service standards, manuals for the transport management of dangerous goods such as lithium batteries, flight accident emergency response plans, and assistance plans for the families of casualties in accordance with the relevant regulations of the CAAC and the requirements of the corresponding Operations Specifications; or if an entity engaged in commercial general aviation activities involving the carriage of cargo fails to formulate cargo transport management manuals in accordance with the relevant regulations of the CAAC and the requirements of the corresponding Operations Specifications, it shall be ordered to make corrections within a specified period and shall be fined not less than RMB 10,000 yuan but not more than RMB 30,000 yuan.
+
+If, in violation of Article 92.669 of these Rules, an entity fails to take out liability insurance as required by law, the CAAC shall order correction and impose a fine of not less than RMB 2,000 yuan but not more than RMB 20,000 yuan; if the circumstances are serious, the entity engaged in flight activities shall be ordered to suspend operations for rectification, or its Operation Certificate shall be revoked.
+
+If, in violation of Article 92.671 of these Rules, an entity fails to submit relevant dynamic information to the CAAC through the Civil Unmanned Aircraft Integrated Management Platform or fails to submit the annual operation report as required, the CAAC shall order correction and impose a fine of not less than RMB 10,000 yuan but not more than RMB 30,000 yuan.
+
+**Article 92.1013**  Penalties for Prohibited Acts Involving Alcohol or Drugs
+
+If a license holder, a person responsible for the safe operation of a distributed unmanned aircraft system, or a relevant remote pilot violates the provisions of Article 92.611 of these Rules, the CAAC shall order the person to immediately cease serving as a flight crew member and impose a fine of not more than RMB 10,000 yuan; if the person refuses to correct the act, a fine of not less than RMB 10,000 yuan but not more than RMB 50,000 yuan shall be imposed, and the Operation Certificate or operator license shall be suspended for a period of one to three months; if the circumstances are serious, a fine of not less than RMB 50,000 yuan but not more than RMB 100,000 yuan shall be imposed, and the corresponding Operation Certificate or operator license may be revoked, and the corresponding application shall not be accepted for two years. If the act constitutes a crime, criminal liability shall be pursued in accordance with the law.
+
+**Article 92.1015**  Penalties for Cheating in Examinations
+
+If an applicant for a license or rating commits prohibited acts such as concealing relevant circumstances or providing false materials during an examination, the CAAC shall give a warning, and the applicant shall not apply for a license or rating issued under these Rules or take the examination within one year from the date the act is discovered.
+
+If a holder of a license or rating commits prohibited acts such as cheating during an examination, or obtains a license or rating by improper means such as fraud or bribery, the CAAC shall give a warning to the person, simultaneously revoke the corresponding license or rating, order the person to immediately cease flight operations and return the corresponding license obtained. Within three years from the date the operator license or rating is revoked, the person shall not apply for an operator license or rating issued under these Rules or take the examination.
+
+**Article 92.1017**  Handling of Licenses After Criminal Punishment
+
+During the period a holder of a license under these Rules is subject to criminal punishment, the holder shall not exercise the rights conferred by the license held.
+
+**Article 92.1019**  Credit Management
+
+If an applicant for or holder of an operator license, an applicant for or holder of an airworthiness-related license, an applicant for or holder of an Operation Certificate, or a provider of civil unmanned aircraft navigation services commits any of the following acts, it shall be recorded as a serious breach of trust in the civil aviation industry credit record in accordance with the law:
+
+(a) Refusing to accept or cooperate with supervision and inspection lawfully conducted by the CAAC.
+
+(b) Refusing to comply with the CAAC's requirement for correction or correction within a specified period lawfully made.
+
+(c) Engaging in acts such as fraud, forgery, unauthorized alteration, or intentional submission of false materials in the application for or modification of an operator license, airworthiness-related license, Operation Certificate, or Operations Specifications.
+
+(d) Cheating during the operator license examination process.
+
+(e) Causing the revocation of an operator license, airworthiness-related license, Operation Certificate, or Operations Specifications due to intentional acts.
+
+**Article 92.1021**  Business Evaluation
+
+Enterprises that fail to submit annual reports for three consecutive years shall be included in the list of abnormal operations for civil unmanned aircraft-related enterprises and notified within the industry.
+
+**Chapter N**  Supplementary Provisions
+
+**Article 92.1101**  Requirements for Self-Powered Flight Toys
+
+Self-powered flight toys are subject to other relevant regulations.
+
+**Article 92.1103**  Implementation
+
+These Rules shall come into force on the date of promulgation.

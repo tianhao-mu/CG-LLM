@@ -1,0 +1,4 @@
+method,model,lang,temperature,thinking,perturbation,operator_type,commercial,purpose,mtow_kg,real_name_registered,operation_certificate,pilot_license,agri_operating_certificate,liability_insurance,airworthiness_certificate,survey_qualification,altitude_min_m,altitude_max_m,time_start,time_end,emergency,bvlos,daa_capability,lighting,prohibited_activity
+cgllm,glm-5.3-flash,en,0.0,False,clean,0.9946581196581197,0.8782051282051282,0.9962606837606838,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.9946581196581197,1.0,1.0,1.0,0.9225427350427351,1.0,1.0,1.0,1.0
+oracle_engine,none,en,0.0,False,clean,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+regex_engine,none,en,0.0,False,clean,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0

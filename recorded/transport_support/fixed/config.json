@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "source": "same transport-v1 synthetic generator; not a separate independent validation dataset",
+  "seed_ids": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "demand": 120,
+  "background_update": "no_adjust reference-field outcomes only",
+  "modes": [
+    "no_adjust",
+    "time_only",
+    "altitude_only",
+    "joint",
+    "legacy_unbounded"
+  ],
+  "optimality_check": "first 3 repair-eligible cases per stream; full discrete enumeration"
+}

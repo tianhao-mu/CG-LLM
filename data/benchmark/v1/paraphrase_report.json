@@ -1,0 +1,14 @@
+{
+  "attempted": 624,
+  "kept": 481,
+  "usage": {
+    "glm-4-flash": {
+      "calls": 624,
+      "cached": 49,
+      "prompt_tokens": 127621,
+      "completion_tokens": 107798,
+      "cost_cny": 0.0,
+      "errors": 0
+    }
+  }
+}

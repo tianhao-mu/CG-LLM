@@ -1,0 +1,13 @@
+# Offline end-to-end check with the mock model (no API key, no cost).
+name: smoke
+benchmark: data/benchmark/v1/cases.jsonl
+split: test
+subsample_stride: 10
+langs: [en, zh]
+models: [mock, mock-noisy]
+methods: [llm_direct, llm_rules, llm_rag, llm_rules_rag, react, regex_engine, oracle_engine,
+          cgllm, cgllm_no_review, cgllm_no_rag_review, cgllm_request_query, cgllm_free_mod, cgllm_llm_sep, cgllm_sc]
+temperatures: [0.0]
+repeats: 2
+retriever: {mode: bm25, top_k: 5}
+workers: 8

@@ -1,0 +1,8 @@
+# Short real-API check before the full runs (every 25th test case).
+extends: main.yaml
+name: pilot
+models: [glm-5.3-flash]
+methods: [llm_rules_rag, react, cgllm]
+subsample_stride: 25
+repeats: 1
+workers: 4

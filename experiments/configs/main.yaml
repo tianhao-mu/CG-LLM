@@ -1,0 +1,16 @@
+# RQ1: CG-LLM vs baselines on the clean test split with the main model.
+name: main
+benchmark: data/benchmark/v1/cases.jsonl
+split: test
+langs: [en]
+models: [glm-5.3-flash]
+# Ordered so the key comparisons finish first; the run is resumable at any point.
+methods: [regex_engine, oracle_engine, cgllm, llm_rules_rag, react, llm_rules, llm_rag, llm_direct]
+temperatures: [0.0]
+# Token budget (~55M on glm-5.3-flash): repeats only for the two methods used in the consistency analysis.
+repeats: 1
+method_repeats: {cgllm: 3, llm_rules_rag: 3}
+thinking: false
+# hybrid needs sentence-transformers + BGE-M3; it falls back to BM25 when unavailable.
+retriever: {mode: hybrid, reranker: null, top_k: 5}
+workers: 3

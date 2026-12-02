@@ -1,0 +1,3 @@
+model,lang,temperature,thinking,perturbation,method,reference,n,ref_acc,acc,a_only,b_only,p_value,p_holm
+glm-5.3-flash,en,0.7,False,clean,llm_rules_rag,cgllm,156,0.9102564102564102,0.7884615384615384,31,12,0.005401572654591291,0.005401572654591291
+glm-5.3-flash,en,1.0,False,clean,llm_rules_rag,cgllm,156,0.9551282051282052,0.7564102564102564,35,4,3.353161446284503e-07,3.353161446284503e-07

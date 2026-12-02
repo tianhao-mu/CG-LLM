@@ -1,0 +1,5 @@
+method,sum,size,all_15_correct
+current_glm_fields,3600,3600,240
+old_glm_fields,3600,3600,240
+policy_sensitive_authorization,3600,3600,240
+strong_regex,3600,3600,240

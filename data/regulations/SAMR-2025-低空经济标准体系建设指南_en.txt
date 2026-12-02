@@ -1,0 +1,321 @@
+**Guidelines for the Construction of the Low-Altitude Economy Standards System (2025 Edition)**
+
+Currently, China's low-altitude economy has entered an accelerated industrialization phase, forming a full-chain ecosystem spanning technology research and development, equipment manufacturing, operational services, and infrastructure. To thoroughly implement the national development strategy, systematically promote high-quality development of the low-altitude economy, fully leverage the foundational and leading role of standardization in industrial development, and coordinate the advancement of low-altitude economy standardization to form a nationwide "unified chessboard" working pattern, these construction guidelines are hereby formulated.
+
+**I. Overall Requirements**
+
+Guided by Xi Jinping Thought on Socialism with Chinese Characteristics for a New Era, thoroughly implement the guiding principles of the 20th National Congress of the Communist Party of China and the Second, Third, and Fourth Plenary Sessions of the 20th Central Committee, anchor the construction goals of the *National Standardization Development Outline*, adhere to the work policy of "Safety as Foundation, Innovation-Driven, Industrial Synergy, International Alignment," focus on the five core areas of low-altitude aircraft, low-altitude infrastructure, low-altitude air traffic management, safety supervision, and application scenarios, establish a "four-dimensional integration" standard supply system that integrates technical standards with management norms, domestic standards with international rules, mandatory standards with recommended standards, and foundational standards with scenario-specific standards, strengthen full lifecycle management of standards, and build a standardized innovation ecosystem featuring central-local coordination and industry-university-research collaboration, providing strong support for the safe and healthy development of the low-altitude economy.
+
+**Build a Foundation with Safety, Promote Orderly Development.** Adhere to the concept of safe development, proactively respond to the new security situations and risk challenges arising from low-altitude flight activities, strengthen the top-level design and systematic construction of low-altitude safety standards, fortify the safety defense line, and safeguard the bottom line of public safety.
+
+**Innovation-Driven, Lead Scenario Expansion.** Coordinate and advance the deep integration process of scientific research, standard development, and industrial development, and strive to promote the deep integration and innovation of low-altitude aircraft with new-generation information technologies such as big data and artificial intelligence.
+
+**Strengthen Industrial Synergy, Promote Adaptation and Integration.** Deepen cross-departmental coordination and central-local linkage, build a "full-element, full-chain, full-scenario" standardization work system, and coordinate the full-chain standardization construction of low-altitude aircraft R&D and manufacturing, low-altitude infrastructure construction, air traffic management, safety supervision systems, and application scenario ecosystems.
+
+**Deepen International Alignment, Expand Open Cooperation.** Fully leverage China's technological first-mover advantage in the field of unmanned aircraft and its ultra-large-scale market advantage in the low-altitude economy, promote international cooperation in low-altitude economy standards, deepen exchanges and cooperation with international standardization organizations and major economies, promote the alignment of China's low-altitude economy standards with international standards, and create a new high ground for globally competitive low-altitude economy standards.
+
+By 2027, the low-altitude economy standards system will be basically established, essentially meeting the needs for the safe and healthy development of the low-altitude economy. By 2030, the number of standards in the low-altitude economy field will exceed 300, and a low-altitude economy standards system characterized by optimized structure, advanced rationality, and international compatibility will be basically formed, providing strong support for the safe and healthy development of the low-altitude economy.
+
+**II. Standards System Structure and Framework**
+
+**(A) Structure of the Low-Altitude Economy Standards System**
+
+The structure of the standards system primarily reflects the compositional relationships among the various sub-systems within the standards system.
+
+**A Low-Altitude Aircraft Standards** cover foundational commonality, management, safety, unmanned aircraft systems, manned aircraft, etc., providing technical basis and compliance criteria for the design, manufacture, operation, and maintenance of low-altitude aircraft.
+
+**B Low-Altitude Infrastructure Standards** include low-altitude intelligent network systems, low-altitude takeoff and landing infrastructure, low-altitude flight management service support infrastructure, low-altitude quality technical infrastructure, low-altitude safety protection infrastructure, etc., collectively building the foundational environment supporting the safe and efficient conduct of low-altitude economic activities.
+
+**C Low-Altitude Air Traffic Management Standards** involve airspace management, flight flow management, air traffic services, and air traffic control support, providing normative support for the efficient utilization of airspace resources and the safe and orderly operation of flight activities.
+
+**D Safety Supervision Standards** include radio management, personnel management, operations and emergency management, accident investigation and rescue, etc., supporting the construction of a comprehensive, multi-level safety supervision system for low-altitude activities covering the entire process.
+
+**E Application Scenario Standards** focus on fields such as agriculture, transportation, energy, surveying and mapping, cultural tourism, sports, medical rescue, meteorology, land, and oceans, promoting the standardized application and large-scale development of low-altitude technologies in typical scenarios.
+
+**(B) Framework of the Low-Altitude Economy Standards System**
+
+The framework of the low-altitude economy standards system is mapped downward from the structure of the low-altitude economy standards system and constitutes the basic constituent units of the low-altitude economy standards system. The framework of the low-altitude economy standards system includes five parts: A Low-Altitude Aircraft, B Low-Altitude Infrastructure, C Low-Altitude Air Traffic Management, D Safety Supervision, and E Application Scenarios.
+
+**III. Construction Content**
+
+**(A) Low-Altitude Aircraft Standards**
+
+Low-altitude aircraft standards are the core part of the low-altitude economy standards system, including foundational commonality, management, safety, unmanned aircraft systems, and manned aircraft standards, helping to improve the safety, reliability, and performance level of aircraft and promoting the upgrading and development of the aircraft manufacturing industry.
+
+**Foundational Commonality Standards:** Include terminology definitions, classification and grading, coding and identification, and other standards.
+
+**Management Standards:** Include airworthiness management, registration management, recall management, and other standards (e.g., aircraft dismantling, scrapping).
+
+**Safety Standards:** Include system safety, component safety, information security, and other standards.
+
+**Unmanned Aircraft Systems Standards:** Include standards for micro, light, and small unmanned aircraft systems and medium and large unmanned aircraft systems. Specifically, standards for micro, light, and small unmanned aircraft systems include product, testing and evaluation, and other standards; standards for medium and large unmanned aircraft systems include system-level, sub-system-level, component-level, and other standards.
+
+**Manned Aircraft Standards:** Include standards for fixed-wing aircraft, aerostats, rotorcraft, and others. Specifically, fixed-wing aircraft standards include standards for traditional fixed-wing airplanes and gliders; aerostat standards include standards for airships and balloons; rotorcraft standards include standards for helicopters and gyroplanes; other standards include standards for powered lift aircraft, etc.
+
+**Key Construction Points for Low-Altitude Aircraft Standards**
+
+**Safety Standards.** Focus on the formulation and revision of standards for low-altitude aircraft perception and obstacle avoidance, data link network security, flight control system data recording, etc.
+
+**Unmanned Aircraft Systems Standards.** Focus on the formulation and revision of standards for system integration, test flights, unmanned aircraft data links, ground control systems, mission payloads, etc.
+
+**(B) Low-Altitude Infrastructure Standards**
+
+Low-Altitude infrastructure standards include low-altitude intelligent network systems, low-altitude takeoff and landing infrastructure, low-altitude flight management service support infrastructure, low-altitude quality technical infrastructure, low-altitude safety protection infrastructure, and other standards, serving as the fundamental guarantee for the efficient operation of the low-altitude economy.
+
+**Low-Altitude Intelligent Network System Standards:** Include foundational commonality, data foundation, and application platform standards.
+
+**Low-Altitude Takeoff and Landing Infrastructure Standards:** Include standards for takeoff and landing sites, drone nests, firefighting facilities, and ground connection facilities.
+
+**Low-Altitude Flight Management Service Support Infrastructure Standards:** Include standards for low-altitude communication equipment and facilities, low-altitude navigation equipment and facilities, low-altitude surveillance equipment and facilities, and low-altitude meteorological equipment and facilities.
+
+**Low-Altitude Quality Technical Infrastructure Standards:** Include standards for complete aircraft test and verification infrastructure, sub-system test and verification infrastructure, key component test and verification infrastructure, and comprehensive test sites.
+
+**Low-Altitude Safety Protection Infrastructure Standards:** Include standards for early warning and identification equipment and facilities, radio interference equipment and facilities, and interception equipment and facilities.
+
+**Other Standards:** Include standards for aircraft maintenance and repair equipment and facilities, etc.
+
+**(C) Low-Altitude Air Traffic Management Standards**
+
+**Airspace Management Standards:** Include standards for application airspace classification and delineation, route network classification and delineation, important target airspace classification and delineation, airspace safety separation, airspace access, and airspace digitization.
+
+**Flight Flow Management Standards:** Include standards for flight capacity management, flight plan management, and flight flow regulation.
+
+**Air Traffic Service Standards:** Include standards for flight information service, air traffic control service, and alerting service.
+
+**Air Traffic Control Support Standards:** Include standards for communication support, navigation support, surveillance support, meteorological support, and aeronautical information data support.
+
+**Key Construction Points for Low-Altitude Air Traffic Management Standards**
+
+**Air Traffic Service Standards.** Focus on the formulation and revision of standards for flight information service, air traffic control service, alerting service, etc.
+
+**Air Traffic Control Support Standards.** Focus on the formulation and revision of standards for low-altitude navigation and positioning data transmission, operational identification service, low-altitude flight meteorological service, etc.
+
+**(D) Safety Supervision Standards**
+
+Safety supervision standards include radio management, personnel management, operations and emergency management, accident investigation and rescue, and other standards, serving as an important prerequisite for the safe and orderly development of low-altitude economic activities.
+
+**Radio Management Standards:** Include standards for spectrum resource allocation, electromagnetic environment safety, electromagnetic interference and defense, and others.
+
+**Personnel Management Standards:** Include standards for the qualifications and training of operators, pilots, maintenance and repair personnel, flight service personnel, and other personnel.
+
+**Operations and Emergency Management Standards:** Include standards for operational management, business management, and emergency management.
+
+**Accident Investigation and Rescue Standards:** Include standards for incident reporting, accident investigation, and accident rescue.
+
+**Key Construction Points for Safety Supervision Standards**
+
+**Personnel Management Standards.** Focus on the formulation and revision of standards for operator qualifications and training, etc.
+
+**Operations and Emergency Management Standards.** Focus on the formulation and revision of standards for the operational management of civil unmanned aircraft systems, market operation management of low-altitude operating enterprises, etc.
+
+**(E) Application Scenario Standards**
+
+Application scenario standards include standards for agriculture, transportation, energy, surveying and mapping, cultural tourism, sports, medical rescue, meteorology, land, oceans, and others.
+
+**Key Construction Points for Application Scenario Standards**
+
+**Agriculture Standards.** Focus on the formulation and revision of standards for low-altitude aircraft smart agriculture application technical specifications, operational procedures, operational quality assessment, and intelligent management platforms.
+
+**Transportation Standards.** Focus on the formulation and revision of standards for general low-altitude transportation, low-altitude transportation logistics, low-altitude cruise and inspection of transportation infrastructure, and low-altitude transportation emergency rescue.
+
+**Energy Standards.** Focus on the formulation and revision of standards for low-altitude aircraft power equipment inspection technical specifications, test methods, work procedures, management systems, assessment technologies, application management systems, as well as standards for low-altitude aircraft oil and gas pipeline, station and storage facility inspection and monitoring technical specifications, test methods, work procedures, management systems, assessment technologies, application management systems.
+
+**Surveying and Mapping Standards.** Focus on the formulation and revision of standards for low-altitude digital map surveying, UAV emergency surveying, low-altitude airspace surveying, etc.
+
+**Cultural Tourism Standards.** Focus on the formulation and revision of standards for low-altitude aircraft light and shadow performance technical specifications, low-altitude sightseeing tourism safety procedures, low-altitude aircraft + VR/AR integrated application, etc.
+
+**Sports Standards.** Focus on the formulation and revision of standards for low-altitude sports, model aircraft sports, simulated flight, etc.
+
+**Medical Rescue Standards.** Focus on the formulation and revision of standards related to low-altitude medical rescue, such as the transport of injured patients and medical supplies by low-altitude aircraft.
+
+**Meteorology Standards.** Focus on the formulation and revision of standards for multi-rotor UAV meteorological detection system test methods, weather modification UAVs, etc.
+
+**Land Standards.** Focus on the formulation and revision of standards for low-altitude airspace planning, low-altitude use control, low-altitude new infrastructure layout, low-altitude resource planning "one map" construction, as well as technical method standards for land/ocean airborne gravity, airborne magnetic, airborne electromagnetic, airborne radiometric, and airborne remote sensing geological surveys.
+
+**Ocean Standards.** Focus on the formulation and revision of standards for low-altitude marine environment monitoring, low-altitude coastal zone terrain survey, low-altitude island survey, etc.
+
+**IV. Organization and Implementation**
+
+**(A) Strengthen Organizational Coordination**
+
+The State Administration for Market Regulation shall uniformly manage the standardization work for the low-altitude economy, take the lead in carrying out the construction of the low-altitude economy standards system, promote the resolution of major issues in the formulation, revision, and application of standards, and supervise the implementation of low-altitude economy standardization work.
+
+**(B) Strengthen Work Coordination**
+
+The Office of the Central Air Traffic Control Commission and the relevant administrative departments of the State Council shall, according to their respective responsibilities, be responsible for the standardization work of the low-altitude economy within their respective fields, accelerate the formulation and implementation of standards, and promote the coordinated development of government standards and market standards.
+
+**(C) Implement Dynamic Updates**
+
+Closely follow the needs for the safe and healthy development of the low-altitude economy, timely iterate and update the low-altitude economy standards system, continuously formulate and revise relevant low-altitude economy standards, strengthen publicity, implementation, and enforcement, and continuously enhance the applicability and timeliness of low-altitude economy standards.
+
+**(D) Strengthen International Cooperation**
+
+Strengthen cooperation and engagement with international standardization organizations in the low-altitude economy field and relevant international and regional organizations, and deeply promote international standardization exchanges and cooperation in the low-altitude economy field. Accelerate the adoption of advanced and applicable international standards, and enhance the degree of consistency between domestic and foreign standards.
+
+**Annex: Table of the Low-Altitude Economy Standards System**
+
+**Table**
+
+| Serial No. | Standard System Structure | Standard System Structure Branch | Standard Name | Standard No. / Plan No. / Under Development / Proposed for Development |
+| :--- | :--- | :--- | :--- | :--- |
+| 1 | A Low-Altitude Aircraft Standards | AAA Terminology and Definitions | Unmanned Aircraft Vehicle System Terminology | GB/T 38152-2019 |
+| 2 | A Low-Altitude Aircraft Standards | AAB Classification and Grading | Classification and Grading of Civil Unmanned Aircraft Vehicle Systems | GB/T 35018-2018 |
+| 3 | A Low-Altitude Aircraft Standards | AAC Coding and Identification | Unique Product Identification Code for Civil Unmanned Aircraft Vehicles | GB 46860-2025 |
+| 4 | A Low-Altitude Aircraft Standards | AAC Coding and Identification | Type Designation for Civil Unmanned Aircraft Vehicle Systems | GB/T 38905-2020 |
+| 5 | A Low-Altitude Aircraft Standards | AAC Coding and Identification | Product Structure Coding for Civil Unmanned Aircraft Vehicle Systems | HB 8580-2020 |
+| 6 | A Low-Altitude Aircraft Standards | AAC Coding and Identification | Requirements for Product Identification of Civil Unmanned Aircraft Vehicles | GB/T 44091-2024 |
+| 7 | A Low-Altitude Aircraft Standards | AAC Coding and Identification | General Requirements for Identity Identification of Civil Unmanned Aircraft Vehicle Systems | GB/T 43570-2023 |
+| 8 | A Low-Altitude Aircraft Standards | AAC Coding and Identification | Identity Identification for Civil Unmanned Aircraft Vehicle Systems - Three-Dimensional Spatial Location Identification - Coding | GB/T 43551-2023 |
+| 9 | A Low-Altitude Aircraft Standards | ABB Registration Management | Requirements for Real-Name Registration and Activation of Civil Unmanned Aircraft Vehicles | GB 46761-2025 |
+| 10 | A Low-Altitude Aircraft Standards | ABB Registration Management | Specification for Real-Name Registration Data Exchange Interface of Civil Unmanned Aircraft Vehicles | MH/T 3030-2023 |
+| 11 | A Low-Altitude Aircraft Standards | ABC Recall Management | Specification for Collection and Classification of Defect Information for Unmanned Aircraft Vehicles | Proposed for Development |
+| 12 | A Low-Altitude Aircraft Standards | AC Safety | Safety Requirements for Civil Unmanned Aircraft Vehicle Systems | GB 42590-2023 |
+| 13 | A Low-Altitude Aircraft Standards | AC Safety | General Safety Requirements for Civil Light and Small Unmanned Aircraft Vehicle Systems | GB/T 38931-2020 |
+| 14 | A Low-Altitude Aircraft Standards | AC Safety | Collision Safety Requirements for Civil Light and Small Unmanned Aircraft Vehicles | GB/T 44715-2024 |
+| 15 | A Low-Altitude Aircraft Standards | AC Safety | Safety Design Requirements for Civil Light and Small Unmanned Aircraft Vehicle Systems | HB 8594-2021 |
+| 16 | A Low-Altitude Aircraft Standards | AC Safety | Performance Requirements for Parachute Systems of Civil Light and Small Rotor Unmanned Aircraft Vehicles | 20242487-T-469 |
+| 17 | A Low-Altitude Aircraft Standards | AC Safety | General Safety Requirements for Tethered Balloons | GB/T 43371-2023 |
+| 18 | A Low-Altitude Aircraft Standards | AC Safety | Safety Design Requirements for Civil Large and Medium Fixed-Wing Unmanned Aircraft Vehicle Systems | 2023-1145T-HB |
+| 19 | A Low-Altitude Aircraft Standards | AC Safety | Cyberspace Security Simulation - Access Platform for Unmanned Aircraft Vehicle System Information Security Simulation | YD/T 4597-2023 |
+| 20 | A Low-Altitude Aircraft Standards | AC Safety | Safety Technical Requirements for Cellular Network-Based Networked Unmanned Aircraft Vehicle Systems | Proposed for Development |
+| 21 | A Low-Altitude Aircraft Standards | AC Safety | Requirements for Sense and Avoid of Civil Unmanned Aircraft Vehicles | Proposed for Development |
+| 22 | A Low-Altitude Aircraft Standards | AC Safety | Requirements for Data Link Network Security of Civil Unmanned Aircraft Vehicles | Proposed for Development |
+| 23 | A Low-Altitude Aircraft Standards | AC Safety | Technical Requirements for Flight Data Evidence Storage of Civil Unmanned Aircraft Vehicles Based on Blockchain | MH/T 2015-2024 |
+| 24 | A Low-Altitude Aircraft Standards | AC Safety | Requirements for Data Recording of Flight Control Systems of Civil Unmanned Aircraft Vehicles | Proposed for Development |
+| 26 | A Low-Altitude Aircraft Standards | ADAA Product | General Requirements for Civil Light and Small Fixed-Wing Unmanned Aircraft Vehicle Systems | HB 8566-2019 |
+| 34 | A Low-Altitude Aircraft Standards | ADAA Product | General Requirements for Civil Vertical Take-Off and Landing Fixed-Wing Unmanned Aircraft Vehicle Systems | HB 8736-2023 |
+| 38 | A Low-Altitude Aircraft Standards | ADAA Product | General Specification for Brushless Servo Motor Systems for Multi-Rotor Unmanned Aircraft Vehicles | GB/T 39567-2020 |
+| 39 | A Low-Altitude Aircraft Standards | ADAA Product | General Requirements for Small Oil-Electric Hybrid Power Units for Unmanned Aircraft Vehicles | Proposed for Development |
+| 40 | A Low-Altitude Aircraft Standards | ADAA Product | General Requirements for Small Piston Power Units for Unmanned Aircraft Vehicles | Proposed for Development |
+| 41 | A Low-Altitude Aircraft Standards | ADAA Product | Performance Requirements and Test Methods for Antennas of Unmanned Aircraft Vehicles | 2020-1186T-YD |
+| 42 | A Low-Altitude Aircraft Standards | ADAA Product | Communication Application Scenarios and Requirements for Civil Unmanned Aircraft Vehicles | YD/T 3585-2019 |
+| 43 | A Low-Altitude Aircraft Standards | ADAA Product | General Requirements for Portable Ground Control Units of Civil Light and Small Unmanned Aircraft Vehicle Systems | HB 8595-2021 |
+| 44 | A Low-Altitude Aircraft Standards | ADAA Product | General Requirements for Shelter-Type Ground Control Stations of Civil Light and Small Fixed-Wing Unmanned Aircraft Vehicle Systems | HB 8734-2023 |
+| 45 | A Low-Altitude Aircraft Standards | ADAA Product | Software Requirements for Ground Control Units of Civil Light and Small Multi-Rotor Unmanned Aircraft Vehicle Systems | HB 8761-2023 |
+| 46 | A Low-Altitude Aircraft Standards | ADAA Product | General Requirements for Mission Payload Interfaces of Civil Light and Small Unmanned Aircraft Vehicle Systems | HB 8740-2023 |
+| 47 | A Low-Altitude Aircraft Standards | ADAA Product | General Requirements for BeiDou Positioning Modules of Civil Light and Small Unmanned Aircraft Vehicles | Proposed for Development |
+| 48 | A Low-Altitude Aircraft Standards | ADAA Product | Radio Frequency Technical Requirements and Test Methods for Civil Unmanned Aircraft Vehicle Equipment | Proposed for Development |
+| 49 | A Low-Altitude Aircraft Standards | ADAA Product | Safety and Regulatory Requirements and Test Methods for Wireless Beacons of Civil Unmanned Aircraft Vehicles | Proposed for Development |
+| 50 | A Low-Altitude Aircraft Standards | ADAB Testing and Evaluation | Wind Resistance Requirements and Test Methods for Civil Light and Small Unmanned Aircraft Vehicle Systems | GB/T 38930-2020 |
+| 51 | A Low-Altitude Aircraft Standards | ADAB Testing and Evaluation | Ground Taxi Test Methods for Light and Small Fixed-Wing Unmanned Aircraft Vehicle Systems | - |
+| 52 | A Low-Altitude Aircraft Standards | ADAB Testing and Evaluation | Collision Safety Test Methods for Civil Light and Small Unmanned Aircraft Vehicles: Blade Cut and Puncture Test | HB 8686-2021 |
+| 53 | A Low-Altitude Aircraft Standards | ADAB Testing and Evaluation | - | HB 8685-2021 |
+| 54 | A Low-Altitude Aircraft Standards | ADAB Testing and Evaluation | Environmental Test Methods for Civil Light and Small Unmanned Aircraft Vehicle Systems - Part 1: General Principles | GB/T 38924.1-2020 |
+| 55 | A Low-Altitude Aircraft Standards | ADAB Testing and Evaluation | Environmental Test Methods for Civil Light and Small Unmanned Aircraft Vehicle Systems - Part 2: Low Temperature Test | GB/T 38924.2-2020 |
+| 56 | A Low-Altitude Aircraft Standards | ADAB Testing and Evaluation | Environmental Test Methods for Civil Light and Small Unmanned Aircraft Vehicle Systems - Part 3: High Temperature Test | GB/T 38924.3-2020 |
+| 57 | A Low-Altitude Aircraft Standards | ADAB Testing and Evaluation | Environmental Test Methods for Civil Light and Small Unmanned Aircraft Vehicle Systems - Part 4: Temperature and Altitude Test | GB/T 38924.4-2020 |
+| 58 | A Low-Altitude Aircraft Standards | ADAB Testing and Evaluation | Environmental Test Methods for Civil Light and Small Unmanned Aircraft Vehicle Systems - Part 5: Shock Test | GB/T 38924.5-2020 |
+| 59 | A Low-Altitude Aircraft Standards | ADAB Testing and Evaluation | Environmental Test Methods for Civil Light and Small Unmanned Aircraft Vehicle Systems - Part 6: Vibration Test | GB/T 38924.6-2020 |
+| 60 | A Low-Altitude Aircraft Standards | ADAB Testing and Evaluation | Environmental Test Methods for Civil Light and Small Unmanned Aircraft Vehicle Systems - Part 7: Damp Heat Test | GB/T 38924.7-2020 |
+| 61 | A Low-Altitude Aircraft Standards | ADAB Testing and Evaluation | Environmental Test Methods for Civil Light and Small Unmanned Aircraft Vehicle Systems - Part 8: Salt Spray Test | GB/T 38924.8-2020 |
+| 62 | A Low-Altitude Aircraft Standards | ADAB Testing and Evaluation | Environmental Test Methods for Civil Light and Small Unmanned Aircraft Vehicle Systems - Part 9: Waterproofness Test | GB/T 38924.9-2020 |
+| 63 | A Low-Altitude Aircraft Standards | ADAB Testing and Evaluation | Environmental Test Methods for Civil Light and Small Unmanned Aircraft Vehicle Systems - Part 10: Sand and Dust Test | GB/T 38924.10-2020 |
+| 64 | A Low-Altitude Aircraft Standards | ADAB Testing and Evaluation | Environmental Test Methods for Civil Light and Small Unmanned Aircraft Vehicle Systems - Part 11: Mold Test | GB/T 38924.11-2023 |
+| 65 | A Low-Altitude Aircraft Standards | ADAB Testing and Evaluation | Electromagnetic Compatibility Requirements and Test Methods for Civil Light and Small Unmanned Aircraft Vehicle Systems | GB/T 38909-2020 |
+| 66 | A Low-Altitude Aircraft Standards | ADAB Testing and Evaluation | Test Methods for Civil Multi-Rotor Unmanned Aircraft Vehicle Systems | GB/T 38058-2019 |
+| 67 | A Low-Altitude Aircraft Standards | ADAB Testing and Evaluation | Test Methods for Civil Light and Small Fixed-Wing Unmanned Aircraft Vehicle Systems | HB 8579-2020 |
+| 68 | A Low-Altitude Aircraft Standards | ADAB Testing and Evaluation | Flight Test Requirements for Ground Control Units of Civil Light and Small Unmanned Aircraft Vehicle Systems | Proposed for Development |
+| 69 | A Low-Altitude Aircraft Standards | ADBAA System Integration | General Requirements for Civil Large and Medium Unmanned Helicopter Systems | GB/T 43367-2023 |
+| 70 | A Low-Altitude Aircraft Standards | ADBAA System Integration | General Requirements for Civil Tethered Unmanned Aircraft Vehicle Systems | GB/T 45678-2025 |
+| 71 | A Low-Altitude Aircraft Standards | ADBAA System Integration | General Requirements for Civil Tiltrotor Unmanned Aircraft Vehicles | Proposed for Development |
+| 76 | A Low-Altitude Aircraft Standards | ADBAA System Integration | Autonomous Capability Flight Test Requirements for Civil Large and Medium Fixed-Wing Unmanned Aircraft Vehicle Systems | GB/T 43504-2023 |
+| 78 | A Low-Altitude Aircraft Standards | ADBAB Test and Flight Test | Implementation Requirements for Risk Subjects in Flight Tests of Civil Large and Medium Fixed-Wing Unmanned Aircraft Vehicle Systems | GB/T 44168-2024 |
+| 80 | A Low-Altitude Aircraft Standards | ADBAB Test and Flight Test | General Requirements for Flight Tests of Civil Large and Medium Unmanned Helicopter Systems | 2023-1148T-HB |
+| 84 | A Low-Altitude Aircraft Standards | ADBBA Airframe Platform | Design Requirements for Cargo Compartments of Civil Large and Medium Fixed-Wing Unmanned Aircraft Vehicles | Proposed for Development |
+| 87 | A Low-Altitude Aircraft Standards | ADBBA Airframe Platform | General Requirements for Flight Control Systems of Civil Large and Medium Unmanned Helicopters | HB 8737-2023 |
+| 89 | A Low-Altitude Aircraft Standards | ADBBB Data Link | General Requirements for Data Links of Civil Unmanned Aircraft Vehicle Systems | HB 8735-2023 |
+| 90 | A Low-Altitude Aircraft Standards | ADBBB Data Link | Requirements for Air-Ground Communication Data Interface Protocol for Civil Large and Medium Unmanned Aircraft Vehicles | 2023-1146T-HB |
+| 95 | A Low-Altitude Aircraft Standards | AEB Aerostat | - | HB 8731-2023 |
+| 97 | A Low-Altitude Aircraft Standards | AED Other | - | 20242477-T-469 |
+| 100 | B Low-Altitude Infrastructure Standards | BA Low-Altitude Intelligent Networked System | Terminology for Low-Altitude Intelligent Networked Systems | Proposed for Development |
+| 101 | B Low-Altitude Infrastructure Standards | BA Low-Altitude Intelligent Networked System | Classification and Grading Requirements for Low-Altitude Application Platforms | Proposed for Development |
+| 103 | B Low-Altitude Infrastructure Standards | BA Low-Altitude Intelligent Networked System | Data Interface Specification for Low-Altitude Spatiotemporal Information Platforms | Proposed for Development |
+
+107 B Low-Altitude Infrastructure Standards BA Low-Altitude Intelligent Networked Systems Technical Requirements for Extraction of Low-Altitude Flight Obstruction Information Proposed for Development 108 B Low-Altitude Infrastructure Standards BA Low-Altitude Intelligent Networked Systems Technical Specifications for Low-Altitude Navigation Spatial Datum Proposed for Development 110 B Low-Altitude Infrastructure Standards BA Low-Altitude Intelligent Networked Systems Technical Procedures for Collection and Processing of Low-Altitude Navigation Geographic Data Proposed for Development 111 B Low-Altitude Infrastructure Standards BA Low-Altitude Intelligent Networked Systems Technical Specifications for Electronic Data Forensics of Civil Unmanned Aircraft Proposed for Development 112 B Low-Altitude Infrastructure Standards BA Low-Altitude Intelligent Networked Systems Technical Requirements and Test Methods for Data Interface of Unmanned Aircraft Detection and Countermeasure Equipment Proposed for Development 114 B Low-Altitude Infrastructure Standards BA Low-Altitude Intelligent Networked Systems General Technical Requirements for Public Network Communication Service Management Platform for Civil Unmanned Aircraft YD/T 4314-2023 116 B Low-Altitude Infrastructure Standards BA Low-Altitude Intelligent Networked Systems Technical Specifications for Low-Altitude Flight Service System Part 1: General Requirements MH/T4055.1-2022 117 B Low-Altitude Infrastructure Standards BA Low-Altitude Intelligent Networked Systems Technical Specifications for Low-Altitude Flight Service System Part 2: Technical Requirements MH/T 4055.2-2022 119 B Low-Altitude Infrastructure Standards BA Low-Altitude Intelligent Networked Systems Basic Functions and Technical Requirements for Low-Altitude Navigation Application Software Proposed for Development 120 B Low-Altitude Infrastructure Standards BB Low-Altitude Takeoff and Landing Infrastructure Test Methods for Civil Light and Small Multi-Rotor Unmanned Aircraft Nest Systems 20242480-T-469 121 B Low-Altitude Infrastructure Standards BB Low-Altitude Takeoff and Landing Infrastructure Construction Specifications for Unmanned Aircraft Takeoff and Landing Sites Proposed for Development 122 B Low-Altitude Infrastructure Standards BB Low-Altitude Takeoff and Landing Infrastructure General Technical Requirements for Unmanned Aircraft Nests Proposed for Development 123 B Low-Altitude Infrastructure Standards BC Low-Altitude Flight Management Service Support Infrastructure Technical Requirements for Business Platform Functions of Cellular Network-Based Civil Unmanned Aircraft Systems YD/T 4768-2024 124 B Low-Altitude Infrastructure Standards BC Low-Altitude Flight Management Service Support Infrastructure Technical Requirements for Emergency Communication Airborne Base Stations Based on Tethered Unmanned Aircraft Proposed for Development 125 B Low-Altitude Infrastructure Standards BC Low-Altitude Flight Management Service Support Infrastructure Electromagnetic Compatibility Environment Electromagnetic Environment for Low-Frequency Conducted Disturbances and Signal Transmission in Public Power Supply Systems GB/Z 18039.5-2003 126 B Low-Altitude Infrastructure Standards BC Low-Altitude Flight Management Service Support Infrastructure General Requirements and Measurement Methods for Radio Transmitting Equipment GB/T 12572-2008 127 B Low-Altitude Infrastructure Standards BC Low-Altitude Flight Management Service Support Infrastructure Technical Requirements and Test Methods for Radio Frequency of Micro Target Detection Radar Proposed for Development 128 B Low-Altitude Infrastructure Standards BC Low-Altitude Flight Management Service Support Infrastructure Technical Requirements and Test Methods for VHF/UHF Band Radio Monitoring Receivers GB/T 32401-2015 129 B Low-Altitude Infrastructure Standards BC Low-Altitude Flight Management Service Support Infrastructure Open Area Test Parameters and Test Methods for VHF/UHF Band Radio Monitoring and Direction Finding Systems GB/T 34089-2017 130 B Low-Altitude Infrastructure Standards BC Low-Altitude Flight Management Service Support Infrastructure Technical Requirements for 3GHz-12.75GHz Band Radio Monitoring and Direction Finding Systems YD/T 3810-2020 131 B Low-Altitude Infrastructure Standards BC Low-Altitude Flight Management Service Support Infrastructure Technical Specifications for Ground Receiving Equipment for Identity Recognition of Civil Unmanned Aircraft Proposed for Development 133 B Low-Altitude Infrastructure Standards BC Low-Altitude Flight Management Service Support Infrastructure Technical Specifications for BeiDou High-Precision Low-Altitude Navigation and Positioning Proposed for Development 134 B Low-Altitude Infrastructure Standards BC Low-Altitude Flight Management Service Support Infrastructure General Specifications for Air Traffic Control Secondary Surveillance Radar GB/T 12182-2018 135 B Low-Altitude Infrastructure Standards BC Low-Altitude Flight Management Service Support Infrastructure Construction Specifications for Low-Altitude Meteorological Infrastructure Proposed for Development 136 B Low-Altitude Infrastructure Standards BC Low-Altitude Flight Management Service Support Infrastructure General Technical Requirements for Meteorological Payloads on Low-Altitude Aircraft Proposed for Development 137 B Low-Altitude Infrastructure Standards BD Low-Altitude Quality Technical Infrastructure General Requirements for Flight Noise Test Sites for Low-Altitude Aircraft Proposed for Development 138 B Low-Altitude Infrastructure Standards BD Low-Altitude Quality Technical Infrastructure Construction Specifications for Comprehensive Test Sites for Complete Low-Altitude Aircraft Proposed for Development 139 B Low-Altitude Infrastructure Standards BD Low-Altitude Quality Technical Infrastructure Safety Operation Procedures for Low-Altitude Aircraft Test Sites Proposed for Development 140 B Low-Altitude Infrastructure Standards BD Low-Altitude Quality Technical Infrastructure Electromagnetic Environment Protection Requirements and Test Methods for VHF/UHF Band Radio Monitoring Stations GB/T 25003-2010 141 B Low-Altitude Infrastructure Standards BD Low-Altitude Quality Technical Infrastructure Specification for Radio Disturbance and Immunity Measuring Apparatus and Methods Part 1-2 GB/T 6113.102-2018 149 B Low-Altitude Infrastructure Standards BD Low-Altitude Quality Technical Infrastructure Specification for Radio Disturbance and Immunity Measuring Apparatus and Methods Part 4-5: Uncertainties, Statistics and Limit Modeling Conditions for the Use of Alternative Test Methods - 150 B Low-Altitude Infrastructure Standards BD Low-Altitude Quality Technical Infrastructure Specification for Radio Disturbance and Immunity Measuring Apparatus and Methods Part 2-5: In Situ Measurement of Disturbance Emissions from Large Equipment GB/Z 6113.205-2013 151 B Low-Altitude Infrastructure Standards BD Low-Altitude Quality Technical Infrastructure Uncertainty of Standardized EMC Tests GB/Z 6113.401-2018 152 B Low-Altitude Infrastructure Standards BD Low-Altitude Quality Technical Infrastructure Technical Report on Radio Disturbance and Immunity Measurement GB/Z 6113.3-2019 153 B Low-Altitude Infrastructure Standards BD Low-Altitude Quality Technical Infrastructure Specification for Radio Disturbance and Immunity Measuring Apparatus and Methods Part 4-3: Statistical Considerations for the Determination of EMC Compliance of Mass-Produced Products GB/Z 6113.403-2020 154 B Low-Altitude Infrastructure Standards BD Low-Altitude Quality Technical Infrastructure Specification for Radio Disturbance and Immunity Measuring Apparatus and Methods Part 4-2: Uncertainty of Measuring Apparatus and Facilities GB/T 6113.402-2022 155 B Low-Altitude Infrastructure Standards BD Low-Altitude Quality Technical Infrastructure Specification for Radio Disturbance and Immunity Measuring Apparatus and Methods Part 4-4: Statistics of Complaints and a Model for the Calculation of Limits for the Protection of Radio Services GB/Z 6113.404-2023 156 B Low-Altitude Infrastructure Standards BD Low-Altitude Quality Technical Infrastructure Calibration of EMC Antennas GB/T 6113.106-2024 157 B Low-Altitude Infrastructure Standards BE Low-Altitude Safety Protection Infrastructure Series Standards for General Requirements for Unmanned Aircraft Countermeasure Equipment Proposed for Development 159 C Low-Altitude Air Traffic Management Standards CA Airspace Management Specifications for Route Planning for Light and Small Unmanned Aircraft Logistics in Urban Scenarios MH/T4054-2022 160 C Low-Altitude Air Traffic Management Standards CA Airspace Management Technical Specifications for Civil Unmanned Aircraft Geofence Data GB/T 43370-2023 161 C Low-Altitude Air Traffic Management Standards CA Airspace Management Functional Requirements for Enterprise Management Terminal Platform of Low-Altitude Electronic Fence Information System Proposed for Development 162 C Low-Altitude Air Traffic Management Standards CA Airspace Management Technical Requirements for Digitization of Airspace Information for Civil Unmanned Aircraft Part 1: Coding and Usage Rules Under Development 163 C Low-Altitude Air Traffic Management Standards CD Air Traffic Control Support Specifications for Information Interaction for Unmanned Aircraft Flight Management and Services 20243249-T-904 164 C Low-Altitude Air Traffic Management Standards CD Air Traffic Control Support Specifications for Data Transmission of BeiDou High-Precision Low-Altitude Navigation and Positioning Proposed for Development 166 C Low-Altitude Air Traffic Management Standards CD Air Traffic Control Support Specifications for Operational Identification of Civil Unmanned Aircraft Systems GB 46750-2025 167 C Low-Altitude Air Traffic Management Standards CD Air Traffic Control Support Specifications for Meteorological Data Service Interface GB/T 42877-2023 168 C Low-Altitude Air Traffic Management Standards CD Air Traffic Control Support General Requirements for Low-Altitude Flight Meteorological Information Services Proposed for Development 169 C Low-Altitude Air Traffic Management Standards CD Air Traffic Control Support General Requirements for Low-Altitude Flight Meteorological Data Format Proposed for Development 170 C Low-Altitude Air Traffic Management Standards CD Air Traffic Control Support Low-Altitude Flight Support Hazardous Weather Warning Proposed for Development 172 D Safety Supervision Standards DA Radio Management Terminology for Radio Management GB/T 13622-2012 173 D Safety Supervision Standards DA Radio Management Limits for Electromagnetic Radiation Exposure of Mobile Communication Terminals GB 21288-2022 175 D Safety Supervision Standards DA Radio Management Electromagnetic Environment Requirements for Shortwave Radio Receiving Stations (Sites) and Direction Finding Stations (Sites) GB 13614-2012 176 D Safety Supervision Standards DA Radio Management Requirements for Electromagnetic Environment Protection of Air Defense Intelligence Radar Stations GB 13618-1992 177 D Safety Supervision Standards DA Radio Management Test Specifications for Interference Effectiveness Evaluation of Unmanned Aircraft Radio Countermeasure Equipment Proposed for Development 178 D Safety Supervision Standards DA Radio Management Technical Requirements and Test Methods for Radio Anti-Interference Capability of Unmanned Aircraft Proposed for Development 179 D Safety Supervision Standards DB Personnel Management Training Guide for Operators of Large Civil Unmanned Aircraft Systems Under Development 180 D Safety Supervision Standards DC Operations and Emergency Management Technical Specifications for Operational Flight of Unmanned Aircraft Systems Proposed for Development 181 D Safety Supervision Standards DC Operations and Emergency Management Specifications for Information Filing of General Aviation Enterprises Proposed for Development 182 D Safety Supervision Standards DC Operations and Emergency Management Terminology for General Aviation MH/T 1039-2011 183 D Safety Supervision Standards DC Operations and Emergency Management Classification of Distributed Operation Levels for Civil Unmanned Aircraft Systems MH/T 2013-2022 184 D Safety Supervision Standards DC Operations and Emergency Management General Requirements for Logistics Operations of Civil Unmanned Aircraft Systems in Island Scenarios Part 1: MH/T 2014-2023 185 D Safety Supervision Standards DC Operations and Emergency Management Testing of Automation Levels for Distributed Operations of Civil Unmanned Aircraft Systems MH/T 2017-2025 186 D Safety Supervision Standards DC Operations and Emergency Management Requirements for Market Operation and Economic Supervision Data Submission of Civil Unmanned Aircraft Under Development 187 E Application Scenario Standards EA Agriculture Technical Specifications for Quality Evaluation of Plant Protection Unmanned Aircraft NY/T 3213-2023 188 E Application Scenario Standards EA Agriculture Technical Procedures for Safe Pesticide Application by Plant Protection Unmanned Aircraft NY/T 4259-2022 189 E Application Scenario Standards EA Agriculture Operation Quality of Plant Protection Unmanned Aircraft NY/T 4258-2022
+
+190	E Application Scenario Standards	EA Agriculture	Operational Procedures for Plant Protection Unmanned Aircraft in Wheat Pest and Disease Control	NY/T 4260-2022
+191	E Application Scenario Standards	EA Agriculture	Technical Specifications for Preprocessing of UAV Remote Sensing Monitoring Images in Agriculture	NY/T 4151-2022
+192	E Application Scenario Standards	EA Agriculture	Intelligent Prevention and Control Guide for Plant Protection Unmanned Aircraft in Rice Pest and Disease Control: Rice Leaf Folder	GH/T1371-2022
+211	E Application Scenario Standards	EA Agriculture	Field Test Method for Spray Drift of Plant Protection Unmanned Aircraft	Proposed for Development
+221	E Application Scenario Standards	EB Transportation	Operational Service Specifications for UAV Freight Transport, Part 1: Short-Distance Urban Delivery and Distribution	Under Preparation
+227	E Application Scenario Standards	EB Transportation	Low-Altitude Logistics Delivery: General Requirements for Stops	Proposed for Development
+228	E Application Scenario Standards	EB Transportation	Operational Service Specifications for Low-Altitude Logistics Delivery	Proposed for Development
+229	E Application Scenario Standards	EB Transportation	Technical Specifications for Traffic UAV Inspection Operations, Part 1: General Requirements	Proposed for Development
+232	E Application Scenario Standards	EB Transportation	Technical Specifications for Waterborne UAV Law Enforcement Inspection	Proposed for Development
+233	E Application Scenario Standards	EB Transportation	Technical Specifications for Traffic Flow UAV Survey	Proposed for Development
+234	E Application Scenario Standards	EB Transportation	Technical Specifications for Urban Traffic Congestion UAV Monitoring and Congestion Relief Operations	Proposed for Development
+235	E Application Scenario Standards	EB Transportation	Requirements for Low-Altitude Emergency Equipment Configuration in Highway Traffic	Proposed for Development
+236	E Application Scenario Standards	EB Transportation	Technical Specifications for Low-Altitude Survey of Highway Traffic Accidents	Proposed for Development
+237	E Application Scenario Standards	EB Transportation	Technical Specifications for Low-Altitude Emergency Transport Support	Proposed for Development
+238	E Application Scenario Standards	EB Transportation	Technical Requirements for UAV Selection for Inspection of Highway and Waterway Engineering Facilities	Proposed for Development
+239	E Application Scenario Standards	EB Transportation	Technical Requirements for UAV Selection for Waterborne Law Enforcement Patrol	Proposed for Development
+240	E Application Scenario Standards	EB Transportation	Technical Requirements for UAV Selection for Waterborne Emergency Search and Rescue	Proposed for Development
+241	E Application Scenario Standards	EB Transportation	Technical Specifications for Port Safety Emergency UAV Inspection, Part 1: Port Large Machinery	Proposed for Development
+242	E Application Scenario Standards	EB Transportation	Technical Specifications for Port Safety Emergency UAV Inspection, Part 2: Port Area Environment	Proposed for Development
+243	E Application Scenario Standards	EC Energy	Procedures for Intelligent Inspection of Photovoltaic Power Stations by UAV	20221622-T-524
+244	E Application Scenario Standards	EC Energy	Multi-Rotor UAV Inspection System for Overhead Power Lines	DL/T 1578-2021
+245	E Application Scenario Standards	EC Energy	Technical Guidelines for Intelligent Recognition of UAV Inspection Images of Overhead Transmission Lines	DL/T 2697-2023
+246	E Application Scenario Standards	EC Energy	Specifications for Classification and Grading of Defects in UAV Inspection of Overhead Transmission Lines	DL/T 2692-2023
+248	E Application Scenario Standards	EC Energy	Technical Specifications for Data Processing of UAV Inspection of Overhead Transmission Lines	Proposed for Development
+249	E Application Scenario Standards	EC Energy	Technical Specifications for Monitoring Systems of UAV Inspection of Overhead Transmission Lines	Proposed for Development
+250	E Application Scenario Standards	EC Energy	Guidelines for Configuration of UAV Inspection Systems for Overhead Power Lines	DL/T 2236-2021
+252	E Application Scenario Standards	EC Energy	Technical Guidelines for UAV-Assisted Maintenance Operations on Overhead Transmission Lines	Proposed for Development
+253	E Application Scenario Standards	EC Energy	Requirements for Application and Management Systems for UAV Channel Tree Obstacle Inspection of Overhead Transmission Lines	Proposed for Development
+254	E Application Scenario Standards	EC Energy	Guidelines for UAV Inspection Operations in Substations	Proposed for Development
+255	E Application Scenario Standards	EC Energy	Technical Procedures for Multi-Aircraft Collaborative Inspection Operations of Power Grid Equipment	Proposed for Development
+256	E Application Scenario Standards	EC Energy	Technical Procedures for Multi-Aircraft Collaborative Disaster Relief Operations of Power Grid Equipment	Proposed for Development
+257	E Application Scenario Standards	EC Energy	Technical Guidelines for Information Security of UAV Inspection of Power Grid Equipment	Proposed for Development
+258	E Application Scenario Standards	EC Energy	Technical Specifications for UAV Inspection Operations in Wind Farms	NB/T 10594-2021
+260	E Application Scenario Standards	EC Energy	Technical Specifications for Safety Inspection of Wind Farm Collector Lines by UAV	NB/T 10593-2021
+261	E Application Scenario Standards	EC Energy	Safety Regulations for Helicopter Power Operations, Part 4: Live Working	MH/T 1064.6-2017
+266	E Application Scenario Standards	EC Energy	Safety Regulations for Helicopter Power Operations, Part 7: Pilot Line Laying Operations	MH/T 1064.7-2017
+269	E Application Scenario Standards	EC Energy	Technical Specifications for UAV Inspection of Oil and Gas Pipelines	SY/T 7344-2016
+271	E Application Scenario Standards	EC Energy	Technical Specifications for Multi-Aircraft Collaborative Inspection Operations of Oil and Gas Pipeline Networks	Proposed for Development
+272	E Application Scenario Standards	EC Energy	Technical Specifications for Data Processing of UAV Inspection Systems for Oil and Gas Pipeline Networks	Proposed for Development
+273	E Application Scenario Standards	EC Energy	Technical Specifications for Monitoring Systems of UAV Inspection of Oil and Gas Pipeline Networks	Proposed for Development
+274	E Application Scenario Standards	ED Surveying and Mapping	Basic Safety Requirements for UAV Aerial Photography Operations	CH/Z 3001-2010
+275	E Application Scenario Standards	ED Surveying and Mapping	Technical Requirements for UAV Aerial Photography Systems	CH/Z 3002-2010
+276	E Application Scenario Standards	ED Surveying and Mapping	Quality Inspection and Acceptance of UAV Aerial Photography Results	CH/T 1054-2022
+277	E Application Scenario Standards	ED Surveying and Mapping	Technical Specifications for Multi-Sensor Consistency Detection of UAV Low-Altitude Remote Sensing Monitoring	GB/T 41450-2022
+278	E Application Scenario Standards	ED Surveying and Mapping	Specifications for Low-Altitude Digital Aerial Photography and Data Processing	GB/T 39612-2020
+279	E Application Scenario Standards	ED Surveying and Mapping	Specifications for Encoding of Video Stream and Spatiotemporal Information Fusion	GB/T 40768-2021
+280	E Application Scenario Standards	ED Surveying and Mapping	Technical Procedures for UAV Video Surveying and Mapping	20231725-T-466
+281	E Application Scenario Standards	ED Surveying and Mapping	Specifications for UAV Remote Sensing Surveying and Mapping Registration	GB/T 45522-2025
+282	E Application Scenario Standards	ED Surveying and Mapping	Information Requirements for UAV Remote Sensing Surveying and Mapping Flight Management	GB/T 45631-2025
+283	E Application Scenario Standards	ED Surveying and Mapping	Technical Procedures for Low-Altitude Digital Map Surveying and Mapping	Proposed for Development
+284	E Application Scenario Standards	ED Surveying and Mapping	Technical Specifications for UAV Emergency Surveying and Mapping	Proposed for Development
+285	E Application Scenario Standards	ED Surveying and Mapping	Technical Procedures for Low-Altitude Airspace Surveying and Mapping	Proposed for Development
+286	E Application Scenario Standards	ED Surveying and Mapping	Specifications for Aerial Photography Technical Design	20233133-T-417
+287	E Application Scenario Standards	EE Culture and Tourism	Operational Procedures for UAV Passenger Sightseeing	Proposed for Development
+288	E Application Scenario Standards	EE Culture and Tourism	Operational Service Specifications for Civil Unmanned Aircraft Formation Performance Flights	Under Preparation
+289	E Application Scenario Standards	EE Culture and Tourism	Service Specifications for General Aviation Skydiving Flights	Under Preparation
+290	E Application Scenario Standards	EG Medical Rescue	Guidelines for Aviation Medical Rescue Service Support for Large-Scale Events	Proposed for Development
+291	E Application Scenario Standards	EG Medical Rescue	Guidelines for General Aviation Medical Rescue Services	MH/T 1080-2025
+292	E Application Scenario Standards	EH Meteorology	Technical Requirements for Airborne Meteorological Detection Systems on Micro Fixed-Wing UAVs	QX/T 466-2018
+293	E Application Scenario Standards	EH Meteorology	Technical Requirements for Airborne Meteorological Detection Systems on Multi-Rotor UAVs	QX/T 614-2021
+294	E Application Scenario Standards	EH Meteorology	Safety Specifications for Aircraft Precipitation Enhancement Operations	MH/T 1075-2020
+295	E Application Scenario Standards	EH Meteorology	Test Methods for Multi-Rotor UAV Meteorological Detection Systems: Conventional Meteorological Elements	B-2023-002
+296	E Application Scenario Standards	EH Meteorology	General Technical Requirements for Weather Modification UAVs	B-2025-033
+297	E Application Scenario Standards	EK Others	Technical Specifications for UAV Patrol of Forest and Grassland Fire Prevention	20240345-T-432
+298	E Application Scenario Standards	EK Others	General Technical Requirements for Autonomous Patrol of Forests and Grasslands by Multi-Rotor UAVs	Proposed for Development
+299	E Application Scenario Standards	EK Others	Technical Requirements for Intelligent Maintenance of Communication Networks, Part 6: Intelligent Inspection of Communication Networks Based on UAVs	YD/T 3888.6-2024
+300	E Application Scenario Standards	EK Others	Technical Specifications for Remote Sensing Interpretation by UAV for Investigation and Remediation of Discharge Outlets into Rivers (Seas)	HJ 1234-2021
+301	E Application Scenario Standards	EK Others	Technical Specifications for Aerial Remote Sensing Survey by UAV for Investigation and Remediation of Discharge Outlets into Rivers (Seas)	HJ1233-2021
+302	E Application Scenario Standards	EK Others	Technical Specifications for Forest Aviation Firefighting	MH/T 1033-2011
+303	E Application Scenario Standards	EK Others	Technical Requirements for Aerial Seeding of Pasture Grass	MH/T 1012-2001
+304	E Application Scenario Standards	EK Others	Service Specifications for UAV Exterior Wall Cleaning of Buildings	Proposed for Development
+305	E Application Scenario Standards	EK Others	Service Specifications for UAV Food Delivery	Proposed for Development
+306	E Application Scenario Standards	EK Others	Service Specifications for UAV Cleaning of Photovoltaic Panels	Proposed for Development
+307	E Application Scenario Standards	EK Others	Requirements for Consumer Privacy Protection in Low-Altitude Economy Operational Services	Proposed for Development
+308	E Application Scenario Standards	EK Others	Guidelines for Quality Evaluation of Low-Altitude Economy Operational Services	Proposed for Development
+309	E Application Scenario Standards	EK Others	General Requirements for Civil Unmanned Aircraft Patrol Flight Operations	Proposed for Development
+310	E Application Scenario Standards	EK Others	General Technical Requirements for Unmanned Aircraft Used for Maintenance	Proposed for Development
+311	E Application Scenario Standards	EK Others	Requirements for Equipment Configuration for General Aviation Firefighting Operations	Proposed for Development
+312	E Application Scenario Standards	EK Others	Technical Requirements for UAV Selection for Urban Cleaning	Proposed for Development
+313	E Application Scenario Standards	EK Others	Technical Requirements for UAV Selection for Urban Food Delivery	Proposed for Development
+
+Issuance Instructions
+
+Distribution: Market Regulation Bureaus (Departments, Commissions), Development and Reform Commissions, Competent Departments of Industry and Information Technology, Competent Departments of Natural Resources, Departments (Bureaus, Commissions) of Transport, Departments (Bureaus, Commissions) of Agriculture and Rural Affairs, Meteorological Bureaus, Energy Industry Administrative Departments of all provinces, autonomous regions, municipalities directly under the Central Government, and the Xinjiang Production and Construction Corps; Offices of the Airspace Control Coordination Committees of all regions; all regional administrations of the Civil Aviation Administration; relevant national professional standardization technical committees.
+
+Issued by the General Office of the State Administration for Market Regulation on December 23, 2025

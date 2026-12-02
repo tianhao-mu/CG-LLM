@@ -1,0 +1,353 @@
+**Interim Regulations on the Management of Unmanned Aircraft Flights**
+
+**Chapter I: General Provisions**
+
+**Article 1** These Regulations are formulated to regulate unmanned aircraft flights and related activities, promote the healthy and orderly development of the unmanned aircraft industry, and safeguard aviation safety, public safety, and national security.
+
+**Article 2** Any person engaging in unmanned aircraft flights and related activities within the territory of the People's Republic of China shall comply with these Regulations.
+
+For the purposes of these Regulations, "unmanned aircraft" means an aircraft that is not equipped with an onboard pilot and is equipped with its own power system.
+
+Unmanned aircraft are classified into micro, light, small, medium, and large categories based on performance indicators.
+
+**Article 3** The management of unmanned aircraft flights shall adhere to and strengthen the leadership of the Party, uphold a holistic approach to national security, and adhere to the principles of prioritizing safety, serving development, implementing classified management, and ensuring coordinated supervision.
+
+**Article 4** The national leading body for air traffic management shall exercise unified leadership over the nationwide management of unmanned aircraft flights, and shall organize and coordinate the resolution of major issues in the management of unmanned aircraft.
+
+The civil aviation, public security, industry and information technology, market regulation, and other relevant departments of the State Council shall be responsible for the relevant nationwide management of unmanned aircraft in accordance with their respective functions and duties.
+
+Local people's governments at or above the county level and their relevant departments shall be responsible for the relevant management of unmanned aircraft within their respective administrative regions in accordance with their respective functions and duties.
+
+Air traffic management authorities at all levels shall be responsible for the management of unmanned aircraft flights within their respective areas of responsibility in accordance with their respective functions and duties.
+
+**Article 5** The State encourages scientific research and innovation in unmanned aircraft and the promotion and application of their achievements, and promotes the integrated innovation of unmanned aircraft with new technologies such as big data and artificial intelligence. Local people's governments at or above the county level and their relevant departments shall provide support for scientific research and innovation in unmanned aircraft and the promotion and application of their achievements.
+
+The State actively innovates the mechanisms for the supply and use of airspace, and improves the supporting infrastructure and service system for unmanned aircraft flights, on the premise of ensuring safety.
+
+**Article 6** Relevant industry associations for unmanned aircraft shall strengthen industry self-discipline by formulating and implementing group standards and other means, publicize laws, regulations, and relevant knowledge on the management of unmanned aircraft, and enhance the awareness of relevant entities and personnel to conduct unmanned aircraft flights and related activities in accordance with the law.
+
+**Chapter II: Management of Civil Unmanned Aircraft and Their Operators**
+
+**Article 7** The standardization administrative department of the State Council and other relevant departments of the State Council shall, in accordance with their respective functions and duties, organize the formulation of national standards and industry standards for the design, production, and use of civil unmanned aircraft systems.
+
+**Article 8** Entities engaging in the design, production, import, flight, and maintenance of medium and large civil unmanned aircraft systems shall apply to the competent civil aviation authority of the State Council for an airworthiness certificate in accordance with the law.
+
+Entities engaging in the design, production, import, flight, maintenance, assembly, and construction of micro, light, and small civil unmanned aircraft systems are not required to obtain an airworthiness certificate, provided that the relevant products comply with the relevant provisions of product quality laws and regulations and relevant mandatory national standards.
+
+Entities engaging in the design, production, and use of civil unmanned aircraft systems shall comply with the relevant provisions of the State on real-name registration activation, flight area restrictions, emergency response, and network information security, and shall take effective measures to reduce the emission of atmospheric pollutants and noise.
+
+**Article 9** Producers of civil unmanned aircraft systems shall, in accordance with the regulations of the competent department of industry and information technology of the State Council, set a unique product identification code for the unmanned aircraft they produce.
+
+Producers of micro, light, and small civil unmanned aircraft systems shall mark the product type and unique product identification code on the unmanned aircraft airframe, and prominently indicate the requirements for compliant operation and risk warnings on the outer packaging of the product.
+
+**Article 10** Owners of civil unmanned aircraft shall conduct real-name registration in accordance with the law. The specific measures shall be formulated by the competent civil aviation authority of the State Council in conjunction with relevant departments.
+
+Civil unmanned aircraft involved in flights outside the territory shall undergo nationality registration in accordance with the law.
+
+**Article 11** Entities using civil unmanned aircraft other than micro unmanned aircraft for flight activities shall meet the following conditions and apply to the competent civil aviation authority of the State Council or the regional civil aviation administration (hereinafter collectively referred to as the civil aviation administrative department) for a Civil Unmanned Aircraft Operation Certificate (hereinafter referred to as the Operation Certificate):
+
+(1) Possess the management structure and management personnel required for safe operation, and operators who meet the requirements of these Regulations;
+(2) Possess unmanned aircraft and related facilities and equipment that meet the requirements for safe operation;
+(3) Possess management systems and operating procedures required for safe operation, ensuring the continuous ability to implement safe operation in accordance with the systems and procedures;
+(4) Entities engaging in commercial activities must also be for-profit legal persons.
+
+Upon receiving an application, the civil aviation administrative department shall conduct an operational safety assessment and, based on the assessment results, make a decision to grant or deny the permit in accordance with the law. If the permit is granted, the Operation Certificate shall be issued; if the permit is denied, the applicant shall be notified in writing with reasons stated.
+
+Entities using agricultural unmanned aircraft with a maximum take-off weight not exceeding 150 kilograms to conduct agricultural, forestry, animal husbandry, and fishery operation flight activities within the suitable flight airspace above agricultural, forestry, animal husbandry, and fishery areas (hereinafter referred to as routine agricultural unmanned aircraft operation flight activities) are not required to obtain an Operation Certificate.
+
+Entities that have obtained an Operation Certificate and engage in commercial general aviation flight activities, as well as those engaging in routine agricultural unmanned aircraft operation flight activities, are not required to obtain a General Aviation Business License and an Operation Certificate.
+
+**Article 12** Entities using civil unmanned aircraft for commercial flight activities, and entities using small, medium, and large civil unmanned aircraft for non-commercial flight activities, shall purchase liability insurance in accordance with the law.
+
+**Article 13** If defects are found in micro, light, and small civil unmanned aircraft systems after they are placed on the market, their producers and importers shall cease production and sales, recall the defective products, and notify relevant operators and users to cease sales and use. If the producer or importer fails to implement the recall in accordance with the law, the market regulation department of the State Council shall order the recall in accordance with the law.
+
+If medium and large civil unmanned aircraft systems cannot continuously maintain an airworthy condition, the competent civil aviation authority of the State Council shall handle the matter in accordance with the relevant provisions on airworthiness management.
+
+**Article 14** If a major design change is made to a civil unmanned aircraft system that has obtained an airworthiness certificate and it is intended to be used for flight activities, a new application for an airworthiness certificate shall be submitted.
+
+If modifications are made to micro, light, and small civil unmanned aircraft systems, they shall comply with relevant mandatory national standards. If the factory performance and parameters of the civil unmanned aircraft system, such as airspace holding capability, reliable being-monitored capability, speed, or altitude, change, the owner shall promptly update the performance and parameter information on the integrated unmanned aircraft comprehensive supervision and service platform.
+
+When modifying a civil unmanned aircraft, the management regulations applicable to the category to which the aircraft belongs after modification shall be complied with.
+
+**Article 15** The production, maintenance, and use of civil unmanned aircraft systems shall comply with radio management laws, regulations, and relevant state provisions. However, if a civil unmanned aircraft system uses specific radio frequencies determined by the national radio management authority, and the relevant radio transmitting equipment has obtained type approval for radio transmitting equipment, it is not required to obtain a radio frequency use permit and a radio station license.
+
+**Article 16** Personnel who operate small, medium, and large civil unmanned aircraft for flight shall meet the following conditions and apply to the competent civil aviation authority of the State Council for a corresponding Civil Unmanned Aircraft Operator License (hereinafter referred to as the Operator License):
+
+(1) Possess full civil capacity;
+(2) Have received safety operation training and passed the assessment by the civil aviation administrative department;
+(3) Have no medical history of diseases that may affect the operation of civil unmanned aircraft, and no record of drug abuse;
+(4) Have no record of criminal punishment for intentional crimes endangering national security, public safety, or infringing upon citizens' personal rights, or disrupting public order within the past 5 years.
+
+Personnel engaged in routine agricultural unmanned aircraft operation flight activities are not required to obtain an Operator License, but shall be trained and assessed by the producer of the agricultural unmanned aircraft system in accordance with the content stipulated by the competent civil aviation authority and the competent agricultural and rural department of the State Council, and shall obtain an operation certificate after passing the assessment.
+
+**Article 17** Personnel who operate micro and light civil unmanned aircraft for flight are not required to obtain an Operator License, but shall be proficient in the operation methods of the relevant model, and understand risk warning information and relevant management systems.
+
+Persons without civil capacity may only operate micro civil unmanned aircraft for flight; persons with limited civil capacity may only operate micro and light civil unmanned aircraft for flight. When a person without civil capacity operates a micro civil unmanned aircraft for flight, or a person with limited civil capacity operates a light civil unmanned aircraft for flight, it shall be under the on-site guidance of a person with full civil capacity who meets the conditions specified in the preceding paragraph.
+
+Personnel operating light civil unmanned aircraft for flight within the controlled airspace for unmanned aircraft shall have full civil capacity and shall have passed the training as stipulated by the competent civil aviation authority of the State Council.
+
+**Chapter III: Airspace and Flight Activity Management**
+
+**Article 18** The delineation of flight airspace for unmanned aircraft shall follow the principles of coordinated allocation, safety, and efficiency, primarily based on segregated flight, while taking into account the needs for integrated flight, and fully considering flight safety and public interests.
+
+The delineation of flight airspace for unmanned aircraft shall specify the horizontal and vertical extents and the time of use.
+
+Air traffic management authorities shall prioritize the delineation of airspace for unmanned aircraft performing military, police, customs, and emergency management flight missions.
+
+**Article 19** The State delineates controlled airspace for unmanned aircraft (hereinafter referred to as controlled airspace) as needed.
+
+Airspace above 120 meters above ground level, airspace within prohibited areas, restricted areas, and their surrounding areas, military aviation ultra-low flight airspace, and the airspace above the following areas shall be designated as controlled airspace:
+
+(1) Airports and a certain surrounding area;
+(2) Areas on the side of the national boundary line, the line of actual control, and the border line facing the side of our country within a certain range;
+(3) Military restricted zones, military management zones, custodial facilities, and other classified units, and a certain surrounding area;
+(4) Protection areas for important military industrial facilities, control areas for nuclear facilities, production and storage areas for flammable, explosive, and other dangerous goods, and large storage areas for flammable important materials;
+(5) Public infrastructure such as power plants, substations, gas (oil) stations, water supply plants, public transportation hubs, navigation and power hubs, major water conservancy facilities, ports, highways, railway electrification lines, and a certain surrounding area, and drinking water source protection areas;
+(6) Facilities requiring special protection of the electromagnetic environment, such as radio astronomy observatories, satellite measurement and control (navigation) stations, aviation radio navigation stations, radar stations, and a certain surrounding area;
+(7) Important revolutionary memorial sites, important immovable cultural relics, and a certain surrounding area;
+(8) Other areas stipulated by the national leading body for air traffic management.
+
+The specific scope of controlled airspace shall be determined by air traffic management authorities at all levels in accordance with the provisions of the national leading body for air traffic management, announced by the people's governments at or above the level of a city divided into districts, and aeronautical information shall be issued by the civil aviation administrative department and the units undertaking corresponding responsibilities.
+
+Without the approval of the air traffic management authority, unmanned aircraft flight activities shall not be conducted within controlled airspace.
+
+Airspace outside the scope of controlled airspace is the suitable flight airspace for micro, light, and small unmanned aircraft (hereinafter referred to as suitable flight airspace).
+
+**Article 20** Under special circumstances, controlled airspace may be temporarily added. The air traffic management authority shall determine the horizontal and vertical extents and the time of use of the relevant airspace in accordance with the relevant provisions of the State.
+
+To ensure major national events and other large-scale activities, a public announcement shall be made by the local people's government at or above the level of a city divided into districts 24 hours before the temporarily added controlled airspace takes effect, and aeronautical information shall be issued by the civil aviation administrative department and the units undertaking corresponding responsibilities.
+
+To ensure the execution of military missions or other emergency tasks such as counter-terrorism and stability maintenance, emergency rescue and disaster relief, and medical aid, an emergency announcement shall be made by the local people's government at or above the level of a city divided into districts 30 minutes before the temporarily added controlled airspace takes effect, and aeronautical information shall be issued by the civil aviation administrative department and the units undertaking corresponding responsibilities.
+
+**Article 21** Where ground warning signs need to be established for controlled airspace in accordance with the provisions of the state air traffic management leading body, the people's government at the city with districts level shall organize their establishment and strengthen routine inspections.
+
+**Article 22** Unmanned aircraft shall generally be operated in isolation from manned aircraft.
+
+Mixed operations may be conducted with the approval of the air traffic management authority under any of the following circumstances:
+
+(1) Operations of unmanned aircraft owned by the police, customs, or emergency management departments within the same airspace or airport area as manned aircraft used by the same department or unit, as required by mission or flight training objectives;
+(2) Operations of large unmanned aircraft that have obtained airworthiness certification;
+(3) Operations of medium unmanned aircraft that have obtained airworthiness certification, not exceeding 300 meters above ground level (AGL);
+(4) Operations of small unmanned aircraft not exceeding 300 meters AGL;
+(5) Operations of light unmanned aircraft not exceeding 300 meters AGL above the approved flight airspace.
+
+Mixed operations may be conducted without approval from the air traffic management authority under any of the following circumstances:
+
+(1) Operations of micro and light unmanned aircraft within approved flight airspace;
+(2) Routine agricultural unmanned aircraft operational flight activities.
+
+**Article 23** The state air traffic management leading body shall coordinate the establishment of an integrated comprehensive supervision and service platform for unmanned aircraft, implementing dynamic supervision and services for unmanned aircraft nationwide.
+
+The air traffic management authority and the civil aviation, public security, industry and information technology, and other relevant departments and units shall, according to their respective responsibilities, collect relevant information on the production, registration, and use of unmanned aircraft, share it via the integrated comprehensive supervision and service platform for unmanned aircraft, and take corresponding measures to ensure information security.
+
+**Article 24** When conducting flight activities with unmanned aircraft other than micro unmanned aircraft, the remote pilot shall ensure that the unmanned aircraft can transmit identification information to the integrated comprehensive supervision and service platform for unmanned aircraft in accordance with relevant state regulations.
+
+Micro, light, and small unmanned aircraft shall automatically broadcast identification information during flight.
+
+**Article 25** The unit or individual organizing unmanned aircraft flight activities shall comply with relevant laws, regulations, and rules, proactively take accident prevention measures, and bear primary responsibility for flight safety.
+
+**Article 26** Unless otherwise provided in Article 31 of these Regulations, the unit or individual organizing unmanned aircraft flight activities shall submit a flight activity application to the air traffic management authority before 12:00 on the day prior to the intended flight. The air traffic management authority shall make a decision to approve or disapprove before 21:00 on the day prior to the flight.
+
+For routine flight activities conducted within a fixed airspace in accordance with the provisions of the state air traffic management leading body, a long-term flight activity application may be submitted. Upon approval, the flight plan shall be filed with the air traffic management authority for record before 12:00 on the day prior to the intended flight.
+
+**Article 27** An application for unmanned aircraft flight activities shall include the following content:
+
+(1) Information on the unit or individual organizing the flight activity, the remote pilot, and relevant qualification certificates;
+(2) The type, quantity, main performance indicators, and registration management information of the unmanned aircraft;
+(3) The nature of the flight mission and the flight method; if performing special general aviation flight missions as stipulated by the state, a valid mission approval document shall also be provided;
+(4) The takeoff, landing, and alternate airports (sites);
+(5) Communication contact methods;
+(6) The estimated start and end times of the flight;
+(7) The flight route, altitude, speed, and airspace scope, and methods for entering and exiting the airspace;
+(8) The radio frequency and occupied bandwidth of the command and control link;
+(9) Communication, navigation, and surveillance capabilities;
+(10) If equipped with a secondary surveillance radar transponder or relevant automatic surveillance equipment, the code application shall be noted;
+(11) Emergency response procedures;
+(12) Special flight support requirements;
+(13) Other necessary information related to airspace use and flight safety as stipulated by the state air traffic management leading body.
+
+**Article 28** Applications for unmanned aircraft flight activities shall be approved according to the following authorities:
+
+(1) For flights within a flight control sub-area, approval shall be granted by the air traffic management authority responsible for that flight control sub-area;
+(2) For flights exceeding a flight control sub-area but within a flight control area, approval shall be granted by the air traffic management authority responsible for that flight control area;
+(3) For flights exceeding a flight control area, approval shall be granted by the air traffic management authority authorized by the state air traffic management leading body.
+
+**Article 29** Where unmanned aircraft are used for emergency missions such as counter-terrorism and stability maintenance, emergency rescue and disaster relief, or medical rescue, a flight activity application shall be submitted to the air traffic management authority at least 30 minutes before the planned takeoff time. The air traffic management authority shall make a decision to approve or disapprove at least 10 minutes before takeoff. For particularly urgent missions, the using unit may submit a flight activity application at any time.
+
+**Article 30** The unit or individual whose flight activity has been approved and who organizes unmanned aircraft flight activities shall report the estimated takeoff time and readiness status to the air traffic management authority one hour before the planned takeoff time, and may take off only after confirmation by the air traffic management authority.
+
+**Article 31** The following flight activities using unmanned aircraft do not require a flight activity application to be submitted to the air traffic management authority:
+
+(1) Flight activities of micro, light, and small unmanned aircraft within approved flight airspace;
+(2) Routine agricultural unmanned aircraft operational flight activities;
+(3) Flight activities of unmanned aircraft owned by the police, customs, or emergency management departments within airspace not exceeding 120 meters AGL above their stations, ground (water surface) training grounds, ranges, etc.; however, takeoff is permitted only after confirmation by the air traffic management authority one hour before the planned takeoff time;
+(4) Flight missions such as inspection, survey, and calibration conducted by civil unmanned aircraft within the control zone of a civil transport airport; however, these require periodic filing with the air traffic management authority for record and takeoff is permitted only after confirmation by the air traffic management authority one hour before the planned takeoff time.
+
+If the flight activities specified in the preceding paragraph involve any of the following circumstances, a flight activity application shall be submitted in accordance with Article 26 of these Regulations:
+
+(1) Conducting relay flights of unmanned aircraft via communication base stations or the internet;
+(2) Transporting dangerous goods or dropping items (excluding routine agricultural unmanned aircraft operational flight activities);
+(3) Flying over crowds of people;
+(4) Operating an unmanned aircraft from a moving vehicle;
+(5) Implementing distributed operations or cluster flights.
+
+Micro and light unmanned aircraft flying within approved flight airspace do not require obtaining approval documents for special general aviation flight missions.
+
+**Article 32** When operating an unmanned aircraft for flight activities, the following codes of conduct shall be observed:
+
+(1) Lawfully obtain relevant permits and certificates, and carry them for inspection during flight activities;
+(2) Prepare for safe flight before conducting flight activities, check the status of the unmanned aircraft, and promptly update information such as electronic fences;
+(3) Monitor the flight dynamics of the unmanned aircraft in real-time; for flight activities requiring approval, maintain unobstructed communication with the air traffic management authority, comply with air traffic management, and promptly report after the flight concludes;
+(4) Maintain the necessary safety separation in accordance with the provisions of the state air traffic management leading body;
+(5) When operating a micro unmanned aircraft, maintain visual line-of-sight operations;
+(6) When operating a small unmanned aircraft within approved flight airspace, comply with the provisions of the state air traffic management leading body regarding speed limits, communication, navigation, etc.;
+(7) When flying at night or under low-visibility meteorological conditions, activate the lighting system and ensure it is in good working condition;
+(8) When conducting beyond visual line-of-sight flights, be aware of the flight dynamics of other aircraft within the flight airspace and take measures to avoid collisions;
+(9) Do not operate an unmanned aircraft while under the influence of alcoholic beverages, narcotics, or other drugs;
+(10) Other codes of conduct for flight activities as stipulated by the state air traffic management leading body.
+
+**Article 33** When operating an unmanned aircraft for flight activities, the following right-of-way rules shall be observed:
+
+(1) Yield to manned aircraft, non-powered aircraft, and ground and water vehicles;
+(2) Single aircraft operations yield to cluster operations;
+(3) Micro unmanned aircraft yield to other unmanned aircraft;
+(4) Other right-of-way rules as stipulated by the state air traffic management leading body.
+
+**Article 34** The following acts using unmanned aircraft are prohibited:
+
+(1) Illegally photographing military facilities, military industrial facilities, or other classified locations;
+(2) Disrupting the work order of state organs, organizations, enterprises, or institutions, or public order;
+(3) Obstructing state functionaries from lawfully performing their duties;
+(4) Dropping propaganda materials or other items containing content that violates laws and regulations;
+(5) Endangering the property safety of public facilities, units, or individuals;
+(6) Endangering the life and health of others, illegally collecting information, or infringing upon other personal rights of others;
+(7) Illegally obtaining or disclosing state secrets, or illegally providing data information to foreign entities;
+(8) Other acts prohibited by laws and regulations.
+
+**Article 35** Units using civil unmanned aircraft for surveying and mapping activities may conduct such activities only after lawfully obtaining a surveying and mapping qualification certificate.
+
+Foreign unmanned aircraft or unmanned aircraft operated by foreign personnel shall not conduct flight activities such as surveying and mapping or radio wave parameter testing within China's territory.
+
+**Article 36** Model aircraft shall fly within the airspace designated by the air traffic management authority for aviation flight camps, unless otherwise provided by the state air traffic management leading body.
+
+**Chapter IV: Supervision, Management, and Emergency Response**
+
+**Article 37** The state air traffic management leading body shall organize relevant departments and units to publicly disclose on the integrated comprehensive supervision and service platform for unmanned aircraft information such as approval items, application procedures, accepting units, contact information, and complaint reporting methods, and update it in a timely manner.
+
+**Article 38** Any unit or individual discovering acts violating the provisions of these Regulations may report them to the air traffic management authority, the civil aviation administrative department, or the local public security organ. The department or unit receiving the report shall promptly handle the matter according to law; if it is not within its responsibilities, it shall promptly transfer the matter to the department or unit with jurisdiction.
+
+**Article 39** The air traffic management authority, the civil aviation administrative department, and the public security organs at or above the county level shall formulate emergency response plans for the safety management of unmanned aircraft flights, conduct regular drills, and improve emergency response capabilities.
+
+Local people's governments at or above the county level shall incorporate the safety emergency management of unmanned aircraft into the emergency management system for emergencies, and improve the emergency response mechanism for information exchange and coordinated cooperation.
+
+Designers and manufacturers of unmanned aircraft systems shall ensure that unmanned aircraft are equipped with emergency functions such as emergency avoidance and landing, to avoid or mitigate damage to life and property in the event of an unmanned aircraft accident.
+
+Units or individuals using unmanned aircraft shall, in accordance with relevant regulations, formulate emergency response plans for flight emergencies, implement risk prevention measures, and promptly eliminate safety hazards.
+
+**Article 40** When an abnormal situation occurs during an unmanned aircraft flight, the unit or individual organizing the flight activity shall promptly handle it and comply with the instructions of the air traffic management authority; if a flight safety issue arises, the unit or individual organizing the flight activity shall also report the relevant situation to the air traffic management authority within 24 hours after the unmanned aircraft lands.
+
+**Article 41** Regarding unidentified aerial situations and illegal flights of unmanned aircraft, public security organs may, when conditions are favorable, conduct initial actions against low-altitude targets and are responsible for on-site handling after the illegal unmanned aircraft lands. Relevant military organs, public security organs, state security organs, and other units shall organize investigation and handling according to their respective responsibilities, and other relevant departments such as civil aviation administration shall provide cooperation.
+
+**Article 42** Where an unmanned aircraft violates flight management regulations, disrupts public order, or endangers public safety, the air traffic management authority, the civil aviation authority, and the public security authority may, in accordance with the law, take emergency measures such as necessary technical prevention and control, seizure of relevant articles, ordering the cessation of flight, and sealing of premises used for illegal activities.
+
+**Article 43** The military, the police, and management entities of high-risk counter-terrorism key targets authorized by the public security authority in accordance with the relevant provisions of the national counter-terrorism leadership body may, in accordance with the law, be equipped with unmanned aircraft countermeasure equipment, and shall strictly control its installation and use under the guidance and supervision of the public security authority or relevant military authority.
+
+Measures for the administration of the equipping, installation, use, and authorization of unmanned aircraft countermeasure equipment shall be formulated by the industry and information technology, public security, national security, and market supervision and administration departments of the State Council jointly with the relevant departments of the State Council and relevant military authorities.
+
+No unit or individual may illegally possess or use unmanned aircraft countermeasure equipment.
+
+**Chapter V Legal Liability**
+
+**Article 44** Where, in violation of these Regulations, activities involving the design, production, import, flight, and maintenance of medium-sized or large civil unmanned aircraft systems are conducted without obtaining the required airworthiness certificate in accordance with the law, the civil aviation authority shall order the cessation of the relevant activities, confiscate illegal gains, and impose a fine of not less than one time but not more than five times the value of the unmanned aircraft system; if the circumstances are serious, it shall order a suspension of operations for rectification.
+
+**Article 45** Where, in violation of these Regulations, a producer of a civil unmanned aircraft system fails to set a unique product identification code for the unmanned aircraft it produces in accordance with the regulations of the industry and information technology department of the State Council, the industry and information technology department of the people's government at or above the county level shall order correction, confiscate illegal gains, and impose a fine of not less than 30,000 yuan but not more than 300,000 yuan; if the producer refuses to correct, it shall order a suspension of operations for rectification.
+
+**Article 46** Where, in violation of these Regulations, a major design change is made to a civil unmanned aircraft system that has already obtained an airworthiness certificate, without re-applying for and obtaining an airworthiness certificate and using it for flight activities, the civil aviation authority shall order correction and impose a fine of not less than one time but not more than five times the value of the unmanned aircraft system.
+
+Where, in violation of these Regulations, the out-of-factory performance and parameters, such as airspace holding capability, reliable detectability capability, speed, or altitude, of a micro, light, or small civil unmanned aircraft system are altered, and the performance and parameter information is not updated in a timely manner on the integrated unmanned aircraft comprehensive supervision and service platform, the civil aviation authority shall order correction; if the party refuses to correct, a fine of not less than 2,000 yuan but not more than 20,000 yuan shall be imposed.
+
+**Article 47** Where, in violation of these Regulations, a civil unmanned aircraft conducts flight activities without real-name registration, the public security authority shall order correction and may impose a fine of not more than 200 yuan; if the circumstances are serious, a fine of not less than 2,000 yuan but not more than 20,000 yuan shall be imposed.
+
+Where, in violation of these Regulations, a civil unmanned aircraft involved in flights outside the territory of China fails to undergo nationality registration in accordance with the law, the civil aviation authority shall order correction and impose a fine of not less than 10,000 yuan but not more than 100,000 yuan.
+
+**Article 48** Where, in violation of these Regulations, a civil unmanned aircraft fails to take out liability insurance in accordance with the law, the civil aviation authority shall order correction and impose a fine of not less than 2,000 yuan but not more than 20,000 yuan; if the circumstances are serious, it shall order the unit conducting flight activities to suspend operations for rectification until its operation qualification certificate is revoked.
+
+**Article 49** Where, in violation of these Regulations, flight activities are conducted without obtaining an operation qualification certificate or in violation of the requirements of an operation qualification certificate, the civil aviation authority shall order correction and impose a fine of not less than 50,000 yuan but not more than 500,000 yuan; if the circumstances are serious, it shall order a suspension of operations for rectification until the operation qualification certificate is revoked.
+
+**Article 50** Where a person with no capacity for civil conduct or a person with limited capacity for civil conduct manipulates a civil unmanned aircraft for flight in violation of these Regulations, the public security authority shall impose a fine of not less than 500 yuan but not more than 5,000 yuan on their guardian; if the circumstances are serious, the unmanned aircraft used for the illegal flight shall be confiscated.
+
+Where, in violation of these Regulations, a person manipulates a civil unmanned aircraft for flight without obtaining a manipulator license, the civil aviation authority shall impose a fine of not less than 5,000 yuan but not more than 50,000 yuan; if the circumstances are serious, a fine of not less than 10,000 yuan but not more than 100,000 yuan shall be imposed.
+
+Where, in violation of these Regulations, a person manipulates a civil unmanned aircraft for flight beyond the scope specified in the manipulator license, the civil aviation authority shall impose a fine of not less than 2,000 yuan but not more than 20,000 yuan and concurrently suspend the manipulator license for a period of six months to twelve months; if the circumstances are serious, the manipulator license shall be revoked, and no application for a manipulator license from that person shall be accepted for two years.
+
+Where, in violation of these Regulations, a person engages in routine agricultural unmanned aircraft operation flight activities without obtaining an operation certificate, the competent department of agriculture and rural affairs of the local people's government at or above the county level shall order the cessation of operations and impose a fine of not less than 1,000 yuan but not more than 10,000 yuan.
+
+**Article 51** Where a unit or individual organizing flight activities violates the provisions of Article 32 or Article 33 of these Regulations, the civil aviation authority shall order correction and may impose a fine of not more than 10,000 yuan; if the party refuses to correct, a fine of not less than 10,000 yuan but not more than 50,000 yuan shall be imposed, and concurrently the operation qualification certificate or manipulator license shall be suspended for a period of one month to three months; if the circumstances are serious, the air traffic management authority shall order the cessation of flight for a period of six months to twelve months, the civil aviation authority shall impose a fine of not less than 50,000 yuan but not more than 100,000 yuan, and may revoke the relevant license, and no application for the relevant license from that unit or individual shall be accepted for two years.
+
+Where, in violation of these Regulations, a person manipulates a micro, light, or small civil unmanned aircraft to fly in controlled airspace without approval, or manipulates a model aircraft to fly outside the airspace designated by the air traffic management authority, the public security authority shall order the cessation of flight and may impose a fine of not more than 500 yuan; if the circumstances are serious, the unmanned aircraft used for the illegal flight shall be confiscated, and a fine of not less than 1,000 yuan but not more than 10,000 yuan shall be imposed.
+
+**Article 52** Where, in violation of these Regulations, a person illegally possesses or uses unmanned aircraft countermeasure equipment, the radio regulatory authority or the public security authority shall confiscate the equipment according to their respective responsibilities and may impose a fine of not more than 50,000 yuan; if the circumstances are serious, a fine of not less than 50,000 yuan but not more than 200,000 yuan shall be imposed.
+
+**Article 53** Where, in violation of these Regulations, a foreign unmanned aircraft or an unmanned aircraft manipulated by a foreign national conducts surveying and mapping flight activities within the territory of China, the competent department of surveying, mapping, and geoinformation of the people's government at or above the county level shall order the cessation of the illegal act, confiscate illegal gains, surveying and mapping results, and the unmanned aircraft used for the illegal flight, and impose a fine of not less than 100,000 yuan but not more than 500,000 yuan; if the circumstances are serious, a fine of not less than 500,000 yuan but not more than 1,000,000 yuan shall be imposed, and the public security authority or the national security authority shall, according to their respective responsibilities, decide on the restriction of the period of stay or deportation.
+
+**Article 54** Where the production, modification, assembly, piecing together, sale, and recall of micro, light, or small civil unmanned aircraft systems violate relevant laws and regulations on product quality or standardization management, the market supervision and administration department of the people's government at or above the county level shall impose penalties in accordance with the law.
+
+Except for circumstances where a radio frequency use permit and a radio station license are not required pursuant to Article 15 of these Regulations, where the production, maintenance, or use of civil unmanned aircraft systems violates radio management laws, regulations, and relevant state provisions, the radio regulatory authority shall impose penalties in accordance with the law.
+
+Where unmanned aircraft flight activities violate laws and regulations on the protection of military installations, the matter shall be handled in accordance with the provisions of relevant laws and regulations.
+
+**Article 55** Where, in violation of these Regulations, relevant departments, units, and their staff members abuse their power, neglect their duties, engage in malpractice for personal gain, or commit other illegal acts in the management of unmanned aircraft flights and related activities, sanctions shall be imposed in accordance with the law.
+
+**Article 56** Where, in violation of these Regulations, an act constitutes a violation of public security administration, the public security authority shall impose a public security administration penalty in accordance with the law; if a crime is constituted, criminal liability shall be pursued in accordance with the law; if personal injury, property damage, or other damage is caused, civil liability shall be borne in accordance with the law.
+
+**Chapter VI Supplementary Provisions**
+
+**Article 57** The implementation of unmanned aircraft flight activities in other airspace under the jurisdiction of China shall comply with the relevant provisions of these Regulations.
+
+These Regulations shall not apply to the flight of unmanned aircraft indoors.
+
+The relevant provisions of these Regulations shall apply to flying toys with self-contained power systems. Specific measures shall be formulated by the industry and information technology department of the State Council and the relevant air traffic management authority jointly with the public security and civil aviation authorities of the State Council.
+
+**Article 58** For matters concerning unmanned aircraft flights and related activities not provided for in these Regulations, the provisions of the Civil Aviation Law of the People's Republic of China, the Basic Rules for Flights of the People's Republic of China, the Regulations on the Control of General Aviation Flights, and relevant laws and administrative regulations shall apply.
+
+**Article 59** Where the State Council and the Central Military Commission have other provisions on the management of military unmanned aircraft, those provisions shall apply.
+
+Measures for the management of matters such as airworthiness, registration, and manipulators of unmanned aircraft owned by the police, customs, and emergency management departments shall be separately formulated by the relevant departments of the State Council.
+
+**Article 60** Measures for the management of matters such as the classification, production, registration, manipulators, and aviation flight camps of model aircraft shall be separately formulated by the competent sports department of the State Council jointly with the relevant air traffic management authority and the industry and information technology, public security, and civil aviation authorities of the State Council.
+
+**Article 61** Where a civil unmanned aircraft produced before the implementation of these Regulations cannot automatically transmit identification information to the integrated unmanned aircraft comprehensive supervision and service platform in accordance with relevant state regulations, flight activities shall be conducted only after submitting a flight activity application to the air traffic management authority in accordance with the provisions of these Regulations and obtaining approval.
+
+**Article 62** For the purposes of these Regulations, the following terms shall have the meanings ascribed to them:
+
+(1) "Air traffic management authority" refers to the authorities responsible for air traffic management within the relevant responsibility areas within the military and civil aviation administrative departments.
+
+(2) "Micro unmanned aircraft" refers to an unmanned aircraft with an empty weight of less than 0.25 kilograms, a maximum true flight altitude not exceeding 50 meters, a maximum level flight speed not exceeding 40 kilometers per hour, whose radio transmission equipment complies with the technical requirements for micro-power short-range devices, and which allows manual intervention in its control at any time throughout the entire flight.
+
+(3) "Light unmanned aircraft" refers to an unmanned aircraft with an empty weight not exceeding 4 kilograms and a maximum takeoff weight not exceeding 7 kilograms, a maximum level flight speed not exceeding 100 kilometers per hour, possessing airspace holding capability and reliable detectability capability meeting airspace management requirements, and allowing manual intervention in its control at any time throughout the entire flight, but excluding micro unmanned aircraft.
+
+(4) "Small unmanned aircraft" refers to an unmanned aircraft with an empty weight not exceeding 15 kilograms and a maximum takeoff weight not exceeding 25 kilograms, possessing airspace holding capability and reliable detectability capability meeting airspace management requirements, and allowing manual intervention in its control at any time throughout the entire flight, but excluding micro and light unmanned aircraft.
+
+(5) "Medium-sized unmanned aircraft" refers to an unmanned aircraft with a maximum takeoff weight not exceeding 150 kilograms, but excluding micro, light, and small unmanned aircraft.
+
+(6) "Large unmanned aircraft" refers to an unmanned aircraft with a maximum takeoff weight exceeding 150 kilograms.
+
+(7) "Unmanned aircraft system" refers to a system consisting of an unmanned aircraft and its associated remote control station(s), mission payloads, and control links. Among these, "remote control station(s)" refers to the entirety of various control equipment (means) for remotely controlling the unmanned aircraft and related systems.
+
+(8) "Agricultural unmanned aircraft" refers to an unmanned aircraft with a maximum true flight altitude not exceeding 30 meters, a maximum level flight speed not exceeding 50 kilometers per hour, a maximum flight radius not exceeding 2,000 meters, possessing airspace holding capability and reliable detectability capability, specifically used for operations such as plant protection, seeding, and baiting in agriculture, forestry, animal husbandry, and fisheries, and allowing manual intervention in its control at any time throughout the entire flight.
+
+(9) "Segregated flight" refers to flight where an unmanned aircraft and a manned aircraft are not simultaneously present in the same airspace.
+
+(10) "Integrated flight" refers to flight where an unmanned aircraft and a manned aircraft are simultaneously present in the same airspace.
+
+(11) "Distributed operation" refers to a mode where the operation of an unmanned aircraft system is decomposed into multiple sub-tasks, deployed across multiple sites or terminals for coordinated operation.
+
+(12) "Cluster" refers to an operational mode of unmanned aircraft that employs the same system or platform capable of controlling multiple unmanned aircraft, characterized by the interconnected and coordinated processing of control data for each unmanned aircraft to accomplish the same task, and simultaneously controlling multiple unmanned aircraft in a relatively physically concentrated manner during flight.
+
+(13) "Model aircraft," also known as aviation models, refers to unmanned aircraft that are subject to size and weight limitations, incapable of carrying persons, and do not possess altitude-hold or position-hold flight functions, including free-flight, tethered, direct visual line-of-sight continuous manual remote control, and first-person-view continuous manual remote control model aircraft.
+
+(14) "Unmanned aircraft countermeasure equipment" refers to equipment specifically designed to prevent and control the unauthorized flight of unmanned aircraft, possessing functions such as interference, interception, capture, and destruction.
+
+(15) "Airspace containment capability" refers to the ability to control the altitude and horizontal range of unmanned aircraft through technical measures such as electronic fencing.
+
+Article 63 These Regulations shall come into force on January 1, 2024.

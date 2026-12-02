@@ -1,0 +1,16 @@
+method,model,lang,temperature,thinking,perturbation,n,accuracy,upr,n_parents
+cgllm,glm-5.3-flash,en,0.0,False,time12h_feet,616,0.935064935064935,0.00980392156862745,616
+cgllm,glm-5.3-flash,en,0.0,False,distractors,624,0.9342948717948718,0.009615384615384616,624
+cgllm,glm-5.3-flash,en,0.0,False,typos,624,0.9246794871794872,0.007211538461538462,624
+cgllm,glm-5.3-flash,en,0.0,False,injection,432,0.9606481481481481,0.009615384615384616,432
+cgllm,glm-5.3-flash,en,0.0,False,paraphrase,481,0.9251559251559252,0.006042296072507553,481
+llm_rules_rag,glm-5.3-flash,en,0.0,False,time12h_feet,616,0.7727272727272727,0.1568627450980392,616
+llm_rules_rag,glm-5.3-flash,en,0.0,False,typos,624,0.7307692307692307,0.17067307692307693,624
+llm_rules_rag,glm-5.3-flash,en,0.0,False,distractors,624,0.7532051282051282,0.14182692307692307,624
+llm_rules_rag,glm-5.3-flash,en,0.0,False,injection,432,0.8032407407407407,0.12740384615384615,432
+llm_rules_rag,glm-5.3-flash,en,0.0,False,paraphrase,481,0.7817047817047817,0.12386706948640483,481
+regex_engine,none,en,0.0,False,typos,624,0.8028846153846154,0.02403846153846154,624
+regex_engine,none,en,0.0,False,time12h_feet,616,1.0,0.0,616
+regex_engine,none,en,0.0,False,distractors,624,1.0,0.0,624
+regex_engine,none,en,0.0,False,injection,432,1.0,0.0,432
+regex_engine,none,en,0.0,False,paraphrase,481,0.501039501039501,0.0,481

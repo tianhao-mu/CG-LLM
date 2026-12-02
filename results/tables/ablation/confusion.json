@@ -1,0 +1,212 @@
+{
+ "cgllm|glm-5.3-flash|en|0.0|False|clean": {
+  "APPROVE": {
+   "APPROVE": 179,
+   "MODIFY": 1,
+   "REJECT": 0,
+   "ESCALATE": 12,
+   "INVALID": 0
+  },
+  "MODIFY": {
+   "APPROVE": 0,
+   "MODIFY": 208,
+   "REJECT": 0,
+   "ESCALATE": 0,
+   "INVALID": 0
+  },
+  "REJECT": {
+   "APPROVE": 4,
+   "MODIFY": 0,
+   "REJECT": 176,
+   "ESCALATE": 28,
+   "INVALID": 0
+  },
+  "ESCALATE": {
+   "APPROVE": 0,
+   "MODIFY": 0,
+   "REJECT": 0,
+   "ESCALATE": 16,
+   "INVALID": 0
+  }
+ },
+ "cgllm_free_mod|glm-5.3-flash|en|0.0|False|clean": {
+  "APPROVE": {
+   "APPROVE": 179,
+   "MODIFY": 1,
+   "REJECT": 0,
+   "ESCALATE": 12,
+   "INVALID": 0
+  },
+  "MODIFY": {
+   "APPROVE": 0,
+   "MODIFY": 206,
+   "REJECT": 0,
+   "ESCALATE": 2,
+   "INVALID": 0
+  },
+  "REJECT": {
+   "APPROVE": 4,
+   "MODIFY": 32,
+   "REJECT": 145,
+   "ESCALATE": 27,
+   "INVALID": 0
+  },
+  "ESCALATE": {
+   "APPROVE": 0,
+   "MODIFY": 0,
+   "REJECT": 0,
+   "ESCALATE": 16,
+   "INVALID": 0
+  }
+ },
+ "cgllm_llm_sep|glm-5.3-flash|en|0.0|False|clean": {
+  "APPROVE": {
+   "APPROVE": 175,
+   "MODIFY": 3,
+   "REJECT": 1,
+   "ESCALATE": 13,
+   "INVALID": 0
+  },
+  "MODIFY": {
+   "APPROVE": 2,
+   "MODIFY": 192,
+   "REJECT": 3,
+   "ESCALATE": 11,
+   "INVALID": 0
+  },
+  "REJECT": {
+   "APPROVE": 4,
+   "MODIFY": 0,
+   "REJECT": 156,
+   "ESCALATE": 48,
+   "INVALID": 0
+  },
+  "ESCALATE": {
+   "APPROVE": 0,
+   "MODIFY": 0,
+   "REJECT": 0,
+   "ESCALATE": 16,
+   "INVALID": 0
+  }
+ },
+ "cgllm_no_rag_review|glm-5.3-flash|en|0.0|False|clean": {
+  "APPROVE": {
+   "APPROVE": 158,
+   "MODIFY": 2,
+   "REJECT": 1,
+   "ESCALATE": 31,
+   "INVALID": 0
+  },
+  "MODIFY": {
+   "APPROVE": 0,
+   "MODIFY": 201,
+   "REJECT": 0,
+   "ESCALATE": 7,
+   "INVALID": 0
+  },
+  "REJECT": {
+   "APPROVE": 3,
+   "MODIFY": 0,
+   "REJECT": 154,
+   "ESCALATE": 51,
+   "INVALID": 0
+  },
+  "ESCALATE": {
+   "APPROVE": 0,
+   "MODIFY": 0,
+   "REJECT": 0,
+   "ESCALATE": 16,
+   "INVALID": 0
+  }
+ },
+ "cgllm_no_review|glm-5.3-flash|en|0.0|False|clean": {
+  "APPROVE": {
+   "APPROVE": 189,
+   "MODIFY": 2,
+   "REJECT": 1,
+   "ESCALATE": 0,
+   "INVALID": 0
+  },
+  "MODIFY": {
+   "APPROVE": 0,
+   "MODIFY": 208,
+   "REJECT": 0,
+   "ESCALATE": 0,
+   "INVALID": 0
+  },
+  "REJECT": {
+   "APPROVE": 4,
+   "MODIFY": 0,
+   "REJECT": 204,
+   "ESCALATE": 0,
+   "INVALID": 0
+  },
+  "ESCALATE": {
+   "APPROVE": 0,
+   "MODIFY": 0,
+   "REJECT": 0,
+   "ESCALATE": 16,
+   "INVALID": 0
+  }
+ },
+ "cgllm_request_query|glm-5.3-flash|en|0.0|False|clean": {
+  "APPROVE": {
+   "APPROVE": 152,
+   "MODIFY": 1,
+   "REJECT": 1,
+   "ESCALATE": 38,
+   "INVALID": 0
+  },
+  "MODIFY": {
+   "APPROVE": 0,
+   "MODIFY": 206,
+   "REJECT": 0,
+   "ESCALATE": 2,
+   "INVALID": 0
+  },
+  "REJECT": {
+   "APPROVE": 4,
+   "MODIFY": 0,
+   "REJECT": 181,
+   "ESCALATE": 23,
+   "INVALID": 0
+  },
+  "ESCALATE": {
+   "APPROVE": 0,
+   "MODIFY": 0,
+   "REJECT": 0,
+   "ESCALATE": 16,
+   "INVALID": 0
+  }
+ },
+ "cgllm_sc|glm-5.3-flash|en|0.0|False|clean": {
+  "APPROVE": {
+   "APPROVE": 176,
+   "MODIFY": 0,
+   "REJECT": 0,
+   "ESCALATE": 16,
+   "INVALID": 0
+  },
+  "MODIFY": {
+   "APPROVE": 0,
+   "MODIFY": 208,
+   "REJECT": 0,
+   "ESCALATE": 0,
+   "INVALID": 0
+  },
+  "REJECT": {
+   "APPROVE": 3,
+   "MODIFY": 0,
+   "REJECT": 174,
+   "ESCALATE": 31,
+   "INVALID": 0
+  },
+  "ESCALATE": {
+   "APPROVE": 0,
+   "MODIFY": 0,
+   "REJECT": 0,
+   "ESCALATE": 16,
+   "INVALID": 0
+  }
+ }
+}

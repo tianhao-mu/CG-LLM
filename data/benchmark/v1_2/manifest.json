@@ -1,0 +1,25 @@
+{
+  "version": "v1.2 audit-corrected synthetic benchmark",
+  "independent_validation": false,
+  "validated_n": 3557,
+  "all_decisions_and_triggers_preserved": true,
+  "flight_numbers_and_geometry_preserved": true,
+  "source": "v1.1 plus source-confirmed relocated-area name repairs",
+  "files": [
+    {
+      "file": "cases",
+      "n": 780,
+      "sha256": "c2755c5a1f11f5b166b914b7746eab5d5f77138c5434a22960d6db1ec705a297"
+    },
+    {
+      "file": "paraphrased",
+      "n": 481,
+      "sha256": "cd5eaba6adee720f27b9964b068465186884e55fca7f2cf05fefd11b800ab8c6"
+    },
+    {
+      "file": "perturbed",
+      "n": 2296,
+      "sha256": "700e16b1d452095a8149163659eeeefd3ef0e01b64fb41fc388d8e562dd31259"
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+**Regulations of the Shenzhen Special Economic Zone on the Promotion of the Low-Altitude Economy Industry**
+
+**Date of Issuance:** January 3, 2024
+
+**Standing Committee of the Seventh Shenzhen Municipal People's Congress**
+
+**Announcement**
+
+**No. 128**
+
+The "Regulations of the Shenzhen Special Economic Zone on the Promotion of the Low-Altitude Economy Industry" were adopted at the 23rd Session of the Standing Committee of the Seventh Shenzhen Municipal People's Congress on December 29, 2023. They are hereby promulgated and shall come into effect on February 1, 2024.
+
+Standing Committee of the Shenzhen Municipal People's Congress
+
+January 3, 2024
+
+---
+
+**Regulations of the Shenzhen Special Economic Zone on the Promotion of the Low-Altitude Economy Industry**
+
+(Adopted at the 23rd Session of the Standing Committee of the Seventh Shenzhen Municipal People's Congress on December 29, 2023)
+
+**Table of Contents**
+
+Chapter I General Provisions
+Chapter II Infrastructure
+Chapter III Flight Services
+Chapter IV Industrial Applications
+Chapter V Industrial Support
+Chapter VI Technological Innovation
+Chapter VII Safety Management
+Chapter VIII Legal Liability
+Chapter IX Supplementary Provisions
+
+**Chapter I General Provisions**
+
+**Article 1** These Regulations are formulated in accordance with the basic principles of relevant laws and administrative regulations, and in light of the actual conditions of the Shenzhen Special Economic Zone, for the purposes of optimizing the development environment for the low-altitude economy industry and promoting its high-quality development.
+
+**Article 2** These Regulations apply to activities related to the promotion of the development of the low-altitude economy industry within the Shenzhen Special Economic Zone.
+
+For the purposes of these Regulations, "low-altitude economy" refers to a comprehensive economic form driven by low-altitude flight activities of manned and unmanned civil aircraft, which radiates and drives the integrated development of industries in areas such as aircraft research and development, production, sales, as well as the construction and operation of infrastructure related to low-altitude flight activities, flight support, and derivative comprehensive services.
+
+**Article 3** The development of the low-altitude economy industry shall adhere to the principles of safety first, innovation-driven development, classified management, coordinated operation, and inclusiveness with prudence.
+
+**Article 4** The Municipal People's Government shall strengthen leadership over the development of the low-altitude economy industry, incorporate the development of this industry into the city's national economic and social development plan, establish a coordination mechanism for the development of the low-altitude economy industry, coordinate its overall development, and facilitate the resolution of major issues in its advancement.
+
+**Article 5** The Municipal Industry and Information Technology Department, in conjunction with the Municipal Transportation Department, shall undertake the daily work of operating the coordination mechanism for the development of the low-altitude economy industry. The Municipal Industry and Information Technology Department is responsible for formulating policies to promote the low-altitude economy industry and advancing the development of the industry related to aircraft research, development, and production. The Municipal Transportation Department is responsible for promoting the cultivation and expansion of low-altitude flight application scenarios and advancing the development of the industry related to low-altitude flight activities.
+
+The Municipal Development and Reform, Science and Technology Innovation, Public Security, Planning and Natural Resources, Housing and Construction, Commerce, Culture, Radio, Television, Tourism and Sports, Emergency Management, Market Regulation, Government Services and Data Management departments, as well as the people's governments of each district, shall be responsible for the relevant management and service work related to the development of the low-altitude economy industry according to their respective duties.
+
+**Article 6** The Municipal People's Government shall establish a collaborative management mechanism for low-altitude flights with air traffic management authorities and civil aviation administrative departments, to coordinate and resolve major issues in the field of low-altitude flights within the city, such as airspace delineation and flight activity supervision, establish a low-altitude flight service platform, and improve the city's low-altitude flight service guarantee system.
+
+**Article 7** The Municipal Transportation Department shall undertake the daily work of operating the city's collaborative management mechanism for low-altitude flights, and collaborate with air traffic management authorities, civil aviation administrative departments, and other relevant departments of the Municipal People's Government to advance work on low-altitude airspace management, infrastructure construction, flight rule formulation, and flight service guarantees.
+
+**Article 8** The Municipal People's Government shall leverage the research and advisory role of professional institutions and experts on policy, legal, technical, and safety issues related to the low-altitude economy industry, and establish a Low-Altitude Economy Expert Committee composed of relevant experts to provide consulting services for the development of the industry.
+
+**Article 9** The city encourages and supports enterprises, institutions of higher education, scientific research institutes, academic societies, industry associations, industrial alliances, foundations, new-type think tanks, and other organizations, as well as individuals, to participate in activities related to the development of the low-altitude economy industry.
+
+**Article 10** The city encourages the establishment of industry associations, industrial alliances, and other organizations in the low-altitude economy field to participate in work such as industrial development planning, promotion of technological innovation, formulation of standards and specifications, and expansion of application scenarios, thereby promoting the orderly development of the low-altitude economy industry.
+
+Industry associations, industrial alliances, and other organizations in the low-altitude economy field shall strengthen industry self-discipline, establish and improve industry self-regulatory norms and governance mechanisms, publicize laws, regulations, and relevant knowledge concerning low-altitude flight management, publish information related to industrial development, and provide services such as information exchange, technical training, and consultation guidance.
+
+**Chapter II Infrastructure**
+
+**Article 11** The Municipal People's Government shall coordinate the planning, construction, operation, and management of the city's low-altitude flight infrastructure, and collaborate with air traffic management authorities and civil aviation administrative departments to formulate standards for the construction and operation of the city's low-altitude flight infrastructure.
+
+The Municipal People's Government supports social capital in participating in the construction and operation of low-altitude flight infrastructure in accordance with the law, and encourages low-altitude flight infrastructure constructed with social capital to be opened and shared with the public.
+
+**Article 12** The Municipal People's Government shall coordinate the advancement of the construction of the following low-altitude flight infrastructure:
+
+(1) Physical infrastructure such as low-altitude flight takeoff and landing sites, transfer points, cargo loading/unloading areas, passenger waiting areas, aircraft charging/battery swapping stations, battery storage facilities, and flight testing areas;
+(2) Information infrastructure such as low-altitude flight communication, navigation, surveillance, and meteorological monitoring systems;
+(3) Digital management service systems for low-altitude flights;
+(4) Other low-altitude flight infrastructure.
+
+**Article 13** The Municipal Transportation Department, in conjunction with the Municipal Planning and Natural Resources Department, shall formulate the city's low-altitude flight infrastructure construction plan and promote the intelligent construction of low-altitude flight infrastructure.
+
+The formulation of the city's low-altitude flight infrastructure construction plan shall adhere to the principles of green development, economy, and intensification, ensuring coordination and connection with other infrastructure construction plans.
+
+**Article 14** The planning, construction, operation, and management of low-altitude flight physical infrastructure shall take into account conditions such as land, environment, and meteorology, and comprehensively consider factors such as economy, safety, population density, flight demand, and sustainable development.
+
+The deployment of low-altitude flight physical infrastructure is encouraged in suitable locations such as islands, hospitals, schools, stadiums, central business districts, high-rise buildings, transportation hub stations, and tourist attractions.
+
+The Municipal Public Security Bureau and Emergency Management Department may, based on actual needs, establish temporary takeoff and landing sites for police activities and emergency rescue.
+
+**Article 15** Relevant departments of the Municipal People's Government shall collaborate with air traffic management authorities and civil aviation administrative departments to advance the planning, construction, operation, and management of information infrastructure such as low-altitude flight communication, navigation, surveillance, and meteorological monitoring.
+
+The Municipal Industry and Information Technology Department, the Communications Administration, and other departments shall promote the coverage of communication networks over low-altitude airspace and support the appropriate expansion of radio frequency bands used for low-altitude operations.
+
+**Article 16** The Municipal People's Government shall organize the construction of a digital management service system for low-altitude flights, which shall interface with the platform systems of air traffic management authorities and civil aviation administrative departments to provide services for low-altitude flight activities.
+
+The digital management service system for low-altitude flights shall possess the following functions:
+
+(1) Flight plan processing;
+(2) Aeronautical information services;
+(3) Aeronautical meteorological information services;
+(4) Low-altitude digital airspace charts;
+(5) Navigation;
+(6) Surveillance;
+(7) Alerting;
+(8) Assistance in search and rescue;
+(9) Other low-altitude flight service functions.
+
+**Article 17** The Municipal Transportation, Planning and Natural Resources, and Government Services and Data Management departments shall collaborate with air traffic management authorities and civil aviation administrative departments to organize the compilation of the city's low-altitude digital airspace charts and promote their open sharing in accordance with regulations.
+
+The low-altitude digital airspace charts shall contain the following information:
+
+(1) Urban buildings;
+(2) Natural mountain bodies;
+(3) Sea areas, rivers, and lakes;
+(4) Important protected areas;
+(5) Other major natural and man-made obstacles within the low-altitude range;
+(6) Low-altitude flight airspace for different types of aircraft;
+(7) Electronic fences;
+(8) Other information related to low-altitude flights.
+
+**Chapter III Flight Services**
+
+**Article 18** The Municipal People's Government shall organize the formulation of a low-altitude airspace plan based on the development needs of the low-altitude economy industry, and shall fulfill the approval procedures in accordance with relevant national regulations. Information on the delineation of low-altitude airspace shall be published in accordance with relevant national regulations.
+
+**Article 19** The Municipal Transportation Department is responsible for coordinating the low-altitude airspace resource usage needs of units and individuals conducting low-altitude flight activities within the city. It shall collaborate with air traffic management authorities to formulate a low-altitude airspace usage plan, based on full consideration of aviation safety, public safety, and national security, adhering to the principles of coordinated allocation, safety, and efficiency, and scientifically distinguishing the characteristics of different types of aircraft.
+
+The low-altitude airspace usage plan shall adapt to the development needs of transitioning from segregated flight to integrated flight and shall be continuously adjusted and improved based on actual conditions.
+
+**Article 20** The Municipal People's Government shall collaborate with air traffic management authorities and civil aviation administrative departments to implement management and service measures appropriate for the low-altitude flights of different types of aircraft, guided by operational safety, and based on factors such as the technological development level of aircraft low-altitude flight, regulatory standards, infrastructure construction status, social impact assessment, and other relevant factors.
+
+**Article 21** The Municipal People's Government shall organize the construction of a low-altitude flight service platform. Under the coordination of the collaborative management mechanism for low-altitude flights, and relying on the digital management service system for low-altitude flights, this platform shall provide low-altitude flight services and coordinated operation services, such as flight declaration, flight information, flight alerting, and information dissemination, to units or individuals conducting low-altitude flight activities. It shall continuously expand its service functions to meet the management and service needs of large-scale low-altitude flights.
+
+The low-altitude flight service platform shall, in conjunction with the needs of flight activities, promote the upgrade and iteration of the digital management service system for low-altitude flights, enhancing the digital and intelligent level of low-altitude management services.
+
+**Article 22** Units and individuals conducting low-altitude flight activities, who are required by law to submit an application for low-altitude flight activities, shall submit the application to the competent authority in accordance with regulations.
+
+For routine flight activities conducted within a fixed airspace, an application for long-term flight activities may be submitted. Upon approval, the activities may be conducted, and the flight plan shall be filed with the competent authority for recordation in accordance with regulations prior to the intended flight.
+
+For flight plans executing urgent or special general aviation tasks such as emergency rescue, disaster relief, medical aid, and police activities, immediate declaration shall be made in accordance with relevant national regulations.
+
+**Chapter IV Industrial Applications**
+
+**Article 23** The Municipal and District People's Governments and their relevant departments shall strengthen the application of low-altitude flights in the field of urban management to enhance urban management service capabilities.
+
+Social organizations, enterprises, and individuals are encouraged to explore the application of low-altitude flights in various fields, provided safety is ensured.
+
+**Article 24** The Municipal Emergency Management, Health, and other departments, as well as fire rescue organizations, shall accelerate the construction of a rapid emergency rescue system using low-altitude flights, explore the establishment of an information sharing and joint rescue mechanism among government departments, medical institutions, general aviation enterprises, etc., and strengthen the application of low-altitude flights in areas such as emergency response, medical rescue, and fire rescue.
+
+**Article 25** The Municipal Public Security, Planning and Natural Resources, Ecology and Environment, Transportation, and Meteorological departments shall promote the application of low-altitude flights in areas such as land resource survey, engineering surveying, agricultural and forestry plant protection, environmental monitoring, police activities, traffic guidance, and meteorological monitoring.
+
+**Article 26** The Municipal Transportation Department shall develop low-altitude flight services such as business flights and corporate aviation, promote the opening of intra-city, inter-city, and cross-border low-altitude passenger and cargo routes, and develop new forms of urban air mobility such as air commuting and inter-city flights.
+
+**Article 27** The Municipal Transportation Department and other relevant departments shall support the exploration of low-altitude flight intermodal connection applications at airports, railway hubs, port hubs, central business districts, tourist attractions, etc., and expand innovative scenarios such as passenger intermodal connections and multimodal freight transport.
+
+Article 28 The municipal transportation department shall coordinate the development of low-altitude logistics, and strengthen the application of unmanned aerial vehicles in logistics and distribution service fields such as express delivery and instant delivery.
+
+Article 29 The municipal departments of culture, radio, television, tourism, sports, commerce, and others shall promote the construction of low-altitude cultural parks, low-altitude consumption towns, low-altitude flight camps, and other facilities, and encourage activities such as aerial photography and filming, flight training, low-altitude competitions, low-altitude sports, low-altitude tourism, low-altitude exhibitions, low-altitude flight performances and promotions, and low-altitude cultural exchanges.
+
+Article 30 The municipal people's government shall, in coordination with air traffic management authorities and civil aviation management departments, establish low-altitude integrated flight test zones in eligible areas, organize and conduct low-altitude integrated flight activities, and establish integrated flight standards for urban scenarios.
+
+Chapter V Industrial Support
+
+Article 31 The municipal and district people's governments and their relevant departments shall, based on the development characteristics and needs of the low-altitude economy industry in this city, provide support and services in finance, taxation, talent, intellectual property, land supply, and other aspects to promote the development of the low-altitude economy industry.
+
+Article 32 The municipal and district people's governments and their relevant departments shall adhere to the guidance of application scenarios, and encourage enterprises, institutions of higher education, scientific research institutions, and others to carry out innovation activities across the entire industrial chain of the low-altitude economy in this city.
+
+The municipal people's government shall support and guide the standardized development of the platform economy in the low-altitude economy sector.
+
+Article 33 The municipal people's government shall coordinate the planning and construction of low-altitude economy industrial parks, and, in conjunction with the industrial development characteristics and resource endowment conditions of each district, promote the construction of characteristic low-altitude economy industrial clusters, and improve supporting infrastructure and comprehensive services to enhance industrial scale and efficiency.
+
+Article 34 The municipal and district people's governments shall leverage the guiding role of fiscal funds to drive social capital participation in low-altitude economy industrial investment, assist in cultivating low-altitude economy enterprises, expanding low-altitude flight application scenarios, and carrying out technological innovation in the low-altitude economy, thereby building a sound ecosystem for the low-altitude economy industry.
+
+Social capital is encouraged to participate in low-altitude economy industrial investment through various means such as direct investment and financial leasing.
+
+Article 35 The municipal departments of industry and information technology, transportation, development and reform, finance, and local financial supervision shall improve the investment and financing service system, broaden investment and financing channels, encourage financial institutions to increase support for the low-altitude economy industry, provide diversified financial products, optimize financial services, and reduce enterprise financing costs.
+
+Insurance institutions are encouraged to develop insurance products that are compatible with the development of the low-altitude economy industry.
+
+Article 36 The municipal departments of transportation, industry and information technology, science, technology and innovation, and development and reform shall strive to establish a comprehensive application test base for unmanned aerial vehicles in this city, in coordination with air traffic management authorities and civil aviation management departments, set up test flight platforms for different types of unmanned aerial vehicles and different operating environments, and provide services such as research testing and third-party inspection and testing for the safety, reliability, and compliance of unmanned aerial vehicles, as well as operational risk assessment, suitability flight testing, type certification, mission payload verification, data link testing, and operator training for unmanned aerial vehicles.
+
+Article 37 The municipal people's government shall strive to establish a type certification research institution in this city, under the national civil aviation management department, to conduct research on type certification regulations, procedures, and standards, and to provide type certification consultation and other services to relevant enterprises.
+
+Article 38 The municipal departments of education, science, technology and innovation, and others shall support municipal institutions of higher education and vocational schools in establishing relevant supporting disciplines and majors for the low-altitude economy, and cultivate professional talents in flight, aircraft and component manufacturing, flight services and support, and other fields.
+
+Article 39 This city supports industry associations, industrial alliances, enterprises, and others in organizing low-altitude economy industry summits, exhibitions, competitions, and other events, and in building platforms for the display, trading, exchange, and cooperation of the low-altitude economy industry.
+
+Chapter VI Technological Innovation
+
+Article 40 The municipal and district people's governments shall increase support for technological innovation and intellectual property protection in the low-altitude economy industry, encourage enterprises, institutions of higher education, scientific research institutions, and others to enhance their independent innovation capabilities, improve and perfect relevant rules, standards, and evaluation systems, strengthen technical cooperation with other regions, and promote the transformation of scientific and technological achievements related to the low-altitude economy industry.
+
+Article 41 The municipal and district people's governments and their departments of science, technology and innovation, industry and information technology, development and reform, and others shall, in collaboration with enterprises, institutions of higher education, scientific research institutions, and others, carry out technological breakthroughs in core components and core technology areas such as flight control, intelligent obstacle avoidance, countermeasures, and anti-interference, promote the integrated innovation of aircraft with new technologies such as big data and artificial intelligence, and facilitate the research and development, system integration, and engineering application of key common technologies.
+
+Article 42 The municipal and district people's governments and their relevant departments shall promote international cooperation in the low-altitude economy field, and encourage enterprises, institutions of higher education, scientific research institutions, industry associations, and industrial alliances to conduct international exchanges and cooperation in areas such as technical cooperation, transformation of scientific and technological achievements, talent exchange, innovation and entrepreneurship, and incubation of application formats.
+
+Article 43 The municipal and district people's governments support the construction and development of relevant standard systems and test verification platforms in the low-altitude economy field, and encourage enterprises, scientific research institutions, industry associations, industrial alliances, and others in this city to participate in the formulation of international standards, national standards, industry standards, and local standards in the low-altitude economy field, and to independently formulate group standards and enterprise standards.
+
+Chapter VII Safety Management
+
+Article 44 Those engaged in low-altitude flight activities shall comply with relevant national laws and administrative regulations on airspace management, flight management, and other matters, as well as relevant regulations of air traffic management authorities, civil aviation management departments, and the municipal people's government.
+
+The municipal and district people's governments shall adopt various forms to strengthen safety education for units and individuals carrying out activities related to the low-altitude economy.
+
+Article 45 Activities such as aircraft production and maintenance, commercial flight operations, and flight training shall be conducted with the relevant operating permits obtained in accordance with national regulations.
+
+Units and individuals engaged in aircraft production, maintenance, operation, and flight training activities shall obtain relevant qualifications in accordance with national regulations.
+
+Aircraft products shall comply with relevant national mandatory standards; where type certification is required, an application for type certification shall be submitted to the civil aviation management department in accordance with national regulations.
+
+Article 46 Aircraft and their owners shall be registered in accordance with the law.
+
+Relevant information on the production, registration, and use of unmanned aerial vehicles shall be connected to the national integrated comprehensive supervision and service platform for unmanned aerial vehicles in accordance with national regulations; relevant information on unmanned aerial vehicles operating in this city shall also be connected to the low-altitude flight service platform.
+
+Article 47 Those using unmanned aerial vehicles for commercial general aviation flight activities shall obtain a civil unmanned aerial vehicle operation certificate in accordance with the law, except where laws and administrative regulations stipulate that such a certificate is not required.
+
+Those using manned aircraft for commercial general aviation flight activities shall obtain a general aviation business license; where an operating permit is required, an operating certificate shall also be obtained.
+
+Those engaged in commercial general aviation flight activities involving passenger transport shall also comply with relevant requirements for general aviation passenger transport.
+
+Article 48 Those engaged in non-commercial general aviation flight activities shall file a record with the civil aviation management department.
+
+Article 49 The construction and operation entities of various low-altitude flight infrastructure bear the primary responsibility for the safety of low-altitude flight infrastructure.
+
+Relevant departments of the municipal people's government shall, in coordination with air traffic management authorities and civil aviation management departments, conduct safety supervision of low-altitude flight infrastructure.
+
+Article 50 Units or individuals engaged in low-altitude flight activities shall comply with relevant laws, regulations, and rules, proactively take accident prevention measures, and bear primary responsibility for flight safety.
+
+Where low-altitude flight activities require approval or filing in accordance with the law, they shall be conducted within the approved or filed airspace scope and flight time.
+
+Low-altitude flight activities shall not affect the operation of public transport aviation.
+
+Article 51 Units and individuals engaged in low-altitude flight and related activities shall, in accordance with the law, take measures to prevent data leakage, loss, damage, theft, or tampering, and maintain the integrity, security, confidentiality, and availability of data.
+
+Article 52 Units and individuals engaged in low-altitude flight and related activities shall not illegally collect, process, or use personal privacy data, and shall not collect data involving national security.
+
+In the event of or potential occurrence of leakage, loss, or damage of national security data and personal privacy data, remedial measures shall be taken immediately, and the obligation to inform shall be fulfilled in a timely manner in accordance with regulations, and a report shall be made to the relevant competent authorities.
+
+Article 53 Objective information on aircraft operating status and the surrounding environment recorded by onboard equipment, communication equipment, low-altitude flight service platforms, and other devices shall serve as an important basis for determining accident liability.
+
+Article 54 The municipal people's government and its relevant departments shall, in coordination with air traffic management authorities and civil aviation management departments, establish a joint supervision system for low-altitude flights, formulate emergency plans for flight safety management, jointly investigate and deal with low-altitude flight violations, and conduct joint handling of low-altitude flight accidents.
+
+In the event of abnormal flight conditions, the unit or individual organizing the low-altitude flight activity shall promptly handle the situation and comply with the instructions of the air traffic management authority; if the situation leads to a flight safety issue, the unit or individual organizing the low-altitude flight activity shall immediately report to the public security authority and report the relevant circumstances to the air traffic management authority and the civil aviation management department within the prescribed time.
+
+For unidentified aerial situations and illegal flights of unmanned aerial vehicles, the public security authority may, under favorable conditions, carry out initial disposal of low-altitude targets, and shall be responsible for on-site disposal after the illegal flight of the unmanned aerial vehicle lands.
+
+Article 55 Where an unmanned aerial vehicle violates flight management regulations, disrupts public order, or endangers public safety, the air traffic management authority, the civil aviation management department, and the public security authority may, in accordance with the law, take necessary emergency measures such as technical prevention and control, seizure of relevant items, order to cease flight, and sealing of premises for illegal activities.
+
+Article 56 Those conducting low-altitude flight activities shall take out liability insurance in accordance with the provisions of relevant laws and administrative regulations.
+
+Where laws and administrative regulations do not provide for such insurance, units and individuals conducting low-altitude flight activities are encouraged to take out liability insurance and other commercial insurance.
+
+Article 57 No unit or individual may illegally possess or use aircraft countermeasure equipment.
+
+Chapter VIII Legal Liability
+
+Article 58 Staff members of the municipal and district people's governments, relevant departments, and units who fail to perform their relevant work duties in accordance with the provisions of these Regulations shall be given sanctions in accordance with the law; if the act constitutes a crime, criminal liability shall be pursued in accordance with the law.
+
+Article 59 Anyone who, in violation of Article 57 of these Regulations, illegally possesses or uses aircraft countermeasure equipment shall be dealt with by the radio regulatory authority or the public security authority in accordance with the provisions of relevant laws and administrative regulations; if the act constitutes a crime, criminal liability shall be pursued in accordance with the law.
+
+Article 60 Any violation of the provisions of these Regulations involving matters under the supervision of air traffic management authorities or civil aviation management departments shall be dealt with by the air traffic management authority or the civil aviation management department in accordance with the provisions of laws and administrative regulations such as the Civil Aviation Law of the People's Republic of China and the Interim Regulations on the Flight Management of Unmanned Aerial Vehicles; matters under the supervision of other departments shall be dealt with in accordance with the provisions of relevant laws and administrative regulations.
+
+Chapter IX Supplementary Provisions
+
+Article 61 These Regulations shall come into effect on February 1, 2024.
+
+Interpretation of the Regulations of the Shenzhen Special Economic Zone on the Promotion of the Low-Altitude Economy Industry
+
+The Regulations of the Shenzhen Special Economic Zone on the Promotion of the Low-Altitude Economy Industry (hereinafter referred to as the "Regulations") were adopted at the 23rd Session of the Standing Committee of the Seventh People's Congress of Shenzhen on December 29, 2023, and shall come into effect on February 1, 2024. The relevant interpretation is as follows.
+
+I. Necessity of Legislation
+
+**Formulating the Regulations is necessary to implement the decisions and deployments of the Central Committee of the Communist Party of China and the State Council regarding the development of general aviation and the low-altitude economy.** At the Central Economic Work Conference in 2023, General Secretary Xi Jinping made a series of deployments on developing new quality productive forces, emphasizing the need to create several strategic emerging industries such as biomedicine, commercial aerospace, and the low-altitude economy, and to open up new tracks for future industries like quantum and life sciences. In recent years, the state has promulgated a series of policies and measures to support the development of the low-altitude economy industry. In May 2016, the General Office of the State Council issued the "Guiding Opinions on Promoting the Development of the General Aviation Industry," providing an overall plan and systematic deployment for the integrated development of the general aviation industry and the economy. In February 2021, the Central Committee of the Communist Party of China and the State Council issued the "National Comprehensive Three-dimensional Transportation Network Planning Outline," proposing to "develop transportation platform economy, hub economy, corridor economy, and low-altitude economy." In January 2022, the National Development and Reform Commission and the Ministry of Commerce issued the "Opinions on Several Special Measures to Relax Market Access for Shenzhen's Construction of a Pilot Demonstration Zone of Socialism with Chinese Characteristics," which explicitly proposed a series of special measures to relax market access. For the development of the low-altitude economy, it proposed building a full-space (land, sea, air) unmanned system access standard and open application platform, comprehensively supporting Shenzhen in taking the lead in piloting and experimenting with building underlying data systems, exploring the industrial application of intelligent connected unmanned systems, and carrying out multi-scenario operation pilots. In August 2022, Shenzhen, having previously been designated as a National General Aviation Industry Comprehensive Demonstration Zone and a National Pilot for General Aviation Classified Management Reform, was again designated as a Civil Unmanned Aerial Vehicle Test Zone, with the target orientation of testing and exploring urban scenarios and comprehensive application expansion. To implement the decisions and deployments of the Central Committee of the Communist Party of China and the State Council on developing the low-altitude economy, and to implement and refine the reform tasks entrusted to Shenzhen by the state in the low-altitude economy field, it is necessary for Shenzhen to take the lead in piloting legislation for the low-altitude economy industry.
+
+**Formulating the Regulations is necessary to ensure the healthy development of Shenzhen's low-altitude economy industry.** The Municipal Party Committee and Municipal Government attach great importance to the development of the low-altitude economy. The Sixth Plenary Session of the Seventh Municipal Party Committee explicitly proposed "building a low-altitude economy center, cultivating and developing new growth points such as low-altitude manufacturing, low-altitude support, low-altitude flight, and comprehensive services, building a Shenzhen General Aviation Industry Comprehensive Demonstration Zone, and actively creating a number of leading enterprises serving the national and global low-altitude economy development." On November 20, 2023, the Municipal Party Committee held a special meeting to study and deploy the development work of our city's low-altitude economy. The meeting pointed out the need to actively seize the current strategic opportunity period and golden window of intensive innovation and high-speed development in the low-altitude economy industry, leverage first-mover advantages, seize development opportunities, solidly do a good job in the major task of low-altitude economy development, accelerate the formation of new quality productive forces, and continuously shape new momentum and new advantages for development. Currently, Shenzhen already has a relatively good industrial foundation for the low-altitude economy, possesses multiple leading enterprises in the low-altitude economy, and has formed a relatively complete industrial ecological chain, achieving a series of development results, especially in the fields of drone manufacturing and application. In 2022, Shenzhen's drone output value was nearly 75 billion yuan, accounting for 70% of the national total, with consumer-grade drones occupying 70% of the global market share. The scale of low-altitude flight operations has also maintained rapid growth. In 2022, the total flight volume of traditional general aviation in Shenzhen was approximately 18,000 hours, and drone (including consumer-grade drones) flights exceeded 3.8 million sorties. The role of innovative development of the low-altitude economy in promoting economic and social development and ensuring people's livelihoods is increasingly prominent. Therefore, formulating the Regulations for Promoting the Low-Altitude Economy Industry is of great significance for ensuring the healthy development of Shenzhen's low-altitude economy industry, creating an important growth pole for future economic development, and promoting the high-quality economic and social development of Shenzhen.
+
+**Formulating the Regulations is necessary to solve the pain points and difficult problems in the development of Shenzhen's low-altitude economy industry.** In recent years, Shenzhen has vigorously promoted the development of the low-altitude economy industry, and the industrial scale effect has gradually emerged. However, in promoting high-quality industrial development, there are still deep-seated problems and institutional mechanism obstacles, such as the lack of high-level overall coordination and leadership mechanisms and efficient and convenient management service mechanisms. The development of the low-altitude economy industry faces problems such as unclear responsibilities of government departments, insufficient flight service support capabilities, lagging infrastructure construction, insufficiently rich application scenarios, and imperfect safety supervision systems. Since the low-altitude economy involves airspace management, aircraft access, flight control, safety management, etc., which all involve national authority, our city can only participate to a limited extent within the scope of local authority. To effectively solve the problems faced by the development of the low-altitude economy industry, on the one hand, it is necessary to obtain authorization and support from relevant national departments; on the other hand, it is also necessary, through legislation of the Special Economic Zone, to clarify the coordination mechanism for the development of the low-altitude economy industry and the collaborative management mechanism for low-altitude flights within the scope of local authority, and to regulate aspects such as low-altitude flight infrastructure construction, collaborative management of low-altitude airspace, low-altitude flight services, industrial support, technological innovation, and safety management, thereby providing legal guarantees for the healthy and orderly development of the low-altitude economy industry.
+
+**II. Main Content and Institutional Innovations**
+
+The "Regulations" follow the "Civil Aviation Law of the People's Republic of China," the "Regulations on the Control of General Aviation Flights," the "Interim Regulations on the Flight Management of Unmanned Aerial Vehicles," and other laws, administrative regulations, and national policy measures concerning the low-altitude economy. Combining the actual needs of the development of Shenzhen's low-altitude economy industry, a series of institutional designs are made to provide legal guarantees for promoting the high-quality development of our city's low-altitude economy industry. The "Regulations" consist of nine chapters and sixty-one articles, including General Provisions, Infrastructure, Flight Services, Industrial Applications, Industrial Support, Technological Innovation, Safety Management, Legal Liability, and Supplementary Provisions. The main contents are as follows:
+
+**(1) Establishing an Industrial Development Coordination Working Mechanism**
+
+To promote the development of the low-altitude economy industry, on the one hand, it is necessary for the Municipal Government to establish a coordination mechanism for the development of the low-altitude economy industry, clarify the division of responsibilities among various departments, strengthen industrial policy support and guidance, and promote the healthy and orderly development of the industry; on the other hand, it is necessary for the military, local government, and civil aviation authorities to jointly establish a collaborative management mechanism for low-altitude flights, optimize the management services for low-altitude flight activities, and improve the efficiency of flight management services. Therefore, the "Regulations" stipulate mechanisms for promoting the development of the low-altitude economy industry from the above two aspects: First, it requires the Municipal Government to establish a coordination mechanism for the development of the low-altitude economy industry, clarify the division of responsibilities for the development of the low-altitude economy industry, stipulate that the Municipal Industry and Information Technology Department, together with the Municipal Transportation Department, shall undertake the daily work of operating the coordination mechanism for the development of the low-altitude economy industry, and establish a work system for promoting the low-altitude economy industry that has clear functions, is efficient and convenient, involves collaborative cooperation, and adapts to development. Second, it requires the Municipal Government to establish a collaborative management mechanism for low-altitude flights with air traffic management agencies and civil aviation management departments, coordinate to solve major issues such as airspace delineation and flight activity supervision in the city's low-altitude flight field, establish a low-altitude flight service platform, improve the low-altitude flight service guarantee system, and explicitly stipulate that the Municipal Transportation Department shall undertake the daily work of operating the collaborative management mechanism for low-altitude flights, and collaborate with relevant departments to advance work such as low-altitude airspace management, infrastructure construction, flight rule formulation, and flight service guarantees.
+
+**(2) Coordinating Infrastructure Construction and Operation Management**
+
+Low-altitude flight infrastructure is an important foundational support for the development of the low-altitude economy. Due to the high construction costs of various types of low-altitude flight infrastructure and the need for approval or support from multiple departments, to efficiently promote the construction of low-altitude flight infrastructure, the "Regulations" stipulate the following: First, it clarifies that the Municipal Government shall coordinate the planning, construction, and operation management of the city's low-altitude flight infrastructure, while simultaneously supporting social capital to participate in the construction and operation of low-altitude flight infrastructure in accordance with the law, and encouraging low-altitude flight infrastructure constructed by social capital to be opened and shared with the public. Second, it requires proper planning for low-altitude infrastructure construction, clarifying that the preparation of low-altitude flight infrastructure construction plans shall adhere to the principles of green development, conservation, and intensification, and ensure coordination and connection with other infrastructure construction plans. Third, it promotes the coordinated advancement of various types of infrastructure construction, stipulating that the planning, construction, and operation management of low-altitude flight physical infrastructure shall comprehensively consider various factors; relevant departments of the Municipal Government shall collaborate with air traffic management agencies and civil aviation management departments to advance the planning, construction, and operation of low-altitude flight communication, navigation, surveillance, meteorological monitoring, and other infrastructure; the Municipal Government shall organize the construction of a low-altitude flight digital management service system and connect it with the platform systems of air traffic management agencies and civil aviation management departments.
+
+**(3) Building a Low-Altitude Flight Service Platform**
+
+To enhance the efficiency of management services for low-altitude flight activities, the "Regulations" stipulate provisions regarding the delineation and coordinated use of low-altitude airspace resources, low-altitude flight service management, and low-altitude flight activity applications: First, it clarifies that the Municipal Government shall organize the preparation of low-altitude airspace plans based on the development needs of the low-altitude economy industry, fulfill approval procedures and publish low-altitude airspace delineation information in accordance with relevant national regulations; it clarifies that the Municipal Transportation Department is responsible for coordinating the demand for the use of low-altitude airspace resources within the city's scope and collaborating with air traffic management agencies to formulate low-altitude airspace usage plans. Second, it clarifies that the Municipal Government shall organize the construction of a low-altitude flight service platform, which, under the coordination of the low-altitude flight collaborative management mechanism and relying on the low-altitude flight digital management service system, provides low-altitude flight services such as flight declaration, flight information, flight alerts, and information release, as well as collaborative operation services, to units or individuals conducting low-altitude flight activities. Third, in accordance with the relevant provisions of the "Interim Regulations on the Flight Management of Unmanned Aerial Vehicles," it clarifies that units and individuals conducting low-altitude flight activities, who need to apply for low-altitude flight activities according to law, shall submit applications to the competent authority as stipulated; those conducting routine flight activities within a fixed airspace may apply for long-term flight activities; flight plans for emergency, special general aviation tasks such as emergency rescue, disaster relief, medical aid, and police activities shall be reported immediately in accordance with relevant national regulations.
+
+**(4) Expanding Industrial Application Fields**
+
+To expand low-altitude flight application scenarios and enhance the scale effect of low-altitude flights, the "Regulations" stipulate provisions from the following aspects: First, it clarifies that the Municipal Government, District Governments, and their relevant departments shall strengthen the application of low-altitude flights in the field of urban management, and encourage social organizations, enterprises, and individuals to explore the application of low-altitude flights in various fields under the premise of ensuring safety. Second, in terms of emergency rescue, it promotes the construction of a rapid low-altitude flight emergency rescue system, strengthening the application of low-altitude flights in fields such as emergency response, medical aid, and fire rescue. Third, in terms of urban management services, it promotes the application of low-altitude flights in fields such as land and resource survey, engineering surveying and mapping, agricultural and forestry plant protection, environmental monitoring, police activities, traffic guidance, and meteorological monitoring. Fourth, in terms of transportation, it promotes the opening of intra-city, intercity, cross-border, and other low-altitude passenger and cargo routes, and supports exploring the application of low-altitude flight intermodal connections at airports, railway hubs, port hubs, core business districts, etc. Fifth, in terms of logistics and distribution, it strengthens the application of unmanned aerial vehicles in logistics and distribution service fields such as express delivery and instant delivery. Sixth, in terms of culture, sports, and tourism, it promotes the construction of low-altitude cultural parks, low-altitude consumption towns, low-altitude flight camps, etc., and encourages activities such as low-altitude sports and low-altitude tourism.
+
+**(5) Strengthening Industrial Support and Technological Innovation**
+
+To further support the development and innovation of the low-altitude economy industry, the "Regulations" stipulate the following: First, the Municipal Government, District Governments, and relevant departments shall, based on the development characteristics and needs of the low-altitude economy industry, provide relevant support and services to promote industrial development and upgrading; in combination with the industrial development characteristics and resource endowment conditions of each district, promote the construction of characteristic industrial clusters for the low-altitude economy, enhancing industrial scale and efficiency. Second, leverage the guiding role of fiscal funds to drive social capital participation in low-altitude economy industry investment; improve the investment and financing service system, encourage financial institutions to increase support for the low-altitude economy industry, and encourage insurance institutions to develop insurance products suitable for the development of the low-altitude economy industry. Third, strive for relevant national departments to establish comprehensive application testing bases for unmanned aerial vehicles and airworthiness certification research institutions in this city to provide related services for low-altitude flights. Fourth, increase support for technological innovation and intellectual property protection in the low-altitude economy industry field, carry out technological breakthroughs in core components and core technology areas, and promote the research and development, system integration, and engineering application of key generic technologies. Fifth, deepen international cooperation in the low-altitude economy field, and support the construction and development of relevant standard systems and test verification platforms in the low-altitude economy field.
+
+**(6) Strengthening Safety Supervision and Management**
+
+To strengthen the mechanism for preventing low-altitude flight risks and ensure the safe development of the low-altitude economy industry, these Regulations establish provisions in the areas of standardizing industry management, enhancing operational safety, and strengthening coordinated oversight. Specifically: First, it is stipulated that entities conducting low-altitude flight activities shall comply with relevant national laws and administrative regulations on airspace management and flight management, as well as relevant provisions of air traffic management agencies, civil aviation administrative departments, and the Municipal Government, and shall lawfully obtain relevant qualifications and meet relevant management requirements. Second, entities and individuals engaged in low-altitude flight and related activities shall, in accordance with the law, take measures to prevent data leakage, loss, destruction, theft, or tampering; it is prohibited to illegally collect, process, or utilize personal privacy data or collect data involving national security; in the event of or potential occurrence of data leakage, loss, or destruction, immediate remedial measures shall be taken and reports shall be made to relevant departments. Third, it is clarified that the Municipal Government and its relevant departments shall, in coordination with air traffic management agencies and civil aviation administrative departments, establish a joint supervision system for low-altitude flights, as well as the methods by which air traffic management agencies, civil aviation administrative departments, and public security organs may take emergency response measures. Fourth, it is stipulated that entities conducting low-altitude flight activities shall, in accordance with relevant laws and administrative regulations, purchase liability insurance. Fifth, it is clarified that no entity or individual may illegally possess or use aircraft countermeasure equipment.

@@ -1,0 +1,185 @@
+**Regulations on the Administration of Low-Altitude Airspace Use (Trial)**
+**(Draft for Comments)**
+
+**Chapter I: General Provisions**
+
+**Article 1 [Basis for Formulation]** To further promote the reform of low-altitude airspace management in China, standardize the administration of low-altitude airspace, enhance the utilization rate of airspace resources, and ensure the safety, smoothness, and efficiency of low-altitude flights, these Regulations are formulated in accordance with the *Civil Aviation Law of the People's Republic of China*, the *Basic Rules for Flights of the People's Republic of China*, the *Regulations on the Control of General Aviation Flights*, and other relevant laws and regulations, closely integrating the national conditions, military conditions, and the actual development of general aviation.
+
+**Article 2 [Principles of Use and Administration]** Low-altitude airspace is a vital national strategic resource. Its use and administration shall adhere to the principles of adapting to development, overall planning, simplifying procedures, flexibility and efficiency, clear responsibilities and authorities, and ensuring safety.
+
+**Article 3 [Subject of Use and Administration]** The Air Traffic Control Commission of the State Council and the Central Military Commission (hereinafter referred to as the National Air Traffic Control Commission) provides unified leadership over the national low-altitude airspace use and administration. The Office of the National Air Traffic Control Commission is responsible for guiding and inspecting the implementation of work. Under the current air traffic control operation system, military and civil aviation air traffic control departments provide air traffic control services according to their respective responsibilities and division of labor.
+
+**Article 4 [Scope of Application]** These Regulations constitute the fundamental basis for organizing and implementing the use and administration of low-altitude airspace within the territory of the People's Republic of China (excluding the Hong Kong Special Administrative Region, the Macao Special Administrative Region, and the Taiwan Region), and apply to aviation administrative departments and users of low-altitude airspace.
+
+**Article 5 [Supervision and Evaluation System]** The Office of the National Air Traffic Control Commission shall establish a supervision and evaluation system, periodically evaluate the use and administration of low-altitude airspace, and supervise the performance of air traffic control operations and the fulfillment of duties by functional management departments, ensuring the orderly and standardized management and operation of low-altitude airspace.
+
+**Chapter II: Airspace Classification and Delineation**
+
+**Article 6 [Definition]** Low-altitude airspace refers, in principle, to the area below 1,000 meters (inclusive) above ground level (AGL) nationwide. In mountainous and plateau regions, the altitude range may be appropriately adjusted upon approval based on actual needs.
+
+**Article 7 [Classification]** Low-altitude airspace is classified into Controlled Airspace, Surveillance Airspace, Advisory Airspace, and Visual Flight Routes (VFR Routes).
+
+*   **Controlled Airspace** refers to airspace where air traffic control service, flight information service, aeronautical meteorological service, aeronautical information service, and alerting service are provided for flight activities.
+*   **Surveillance Airspace** refers to airspace where flight information service, aeronautical meteorological service, aeronautical information service, and alerting service are provided for flight activities.
+*   **Advisory Airspace** refers to airspace where aeronautical meteorological service and alerting service are provided for flight activities, and aeronautical information service is provided based on user requirements.
+*   **Visual Flight Routes (VFR Routes)** are routes designed to ensure that airspace users can fly to predetermined airspace, and that flight personnel conduct flights under visual meteorological conditions.
+
+**Article 8 [Principles of Delineation]** The delineation of low-altitude airspace shall comprehensively consider factors such as national security, flight demand, support capability, airport layout, environmental protection, and terrain characteristics, scientifically delineating the scope of Controlled Airspace, Surveillance Airspace, Advisory Airspace, and Visual Flight Routes.
+
+**Article 9 [Requirements for Delineation]** Low-altitude airspace shall be delineated in corresponding areas based on factors such as the airspace usage requirements of different categories and the characteristics of aircraft activities.
+
+*   **Controlled Airspace.** In principle, it can only be delineated in the following areas:
+    1.  Prohibited areas and danger areas in the air;
+    2.  Within 10 kilometers of our side of the border zone;
+    3.  National key air defense target areas and the area within 5 kilometers of the periphery of key air defense targets;
+    4.  Terminal (approach) control areas;
+    5.  Control zones of military and civil transport airports (for military airports undertaking flight support tasks without a delineated airport control zone, the area centered on the airport runway center point, extending 25 kilometers along the runway centerline direction at both ends, and 10 kilometers on each side);
+    6.  Other areas requiring key protection.
+
+*   **Advisory Airspace.** In principle, it can only be delineated in the following areas:
+    1.  Within 10 kilometers of general aviation airports and temporary landing sites;
+    2.  Within a radius of 5 kilometers above the area where activities such as culture, sports, tourism, sightseeing, and aerial advertising are conducted using general aviation equipment like powered paragliders, paragliders, powered parachutes, and hot air balloons, without relying on general aviation airports or temporary landing sites;
+    3.  General aviation flight areas where operations are relatively fixed, time is relatively concentrated, and there is no impact on military or civil transport aviation flights.
+    Advisory Airspace shall not be delineated within 20 kilometers of the outer edge of a Prohibited Area, nor within 10 kilometers of the outer edge of national key air defense target areas or key air defense targets.
+
+*   **Surveillance Airspace.** Airspace other than Controlled Airspace and Advisory Airspace is delineated as Surveillance Airspace.
+
+*   **Visual Flight Routes (VFR Routes).** Delineated according to the standards for Surveillance Airspace or Advisory Airspace. When delineating VFR Routes within Controlled Airspace, entry and exit channels must be clearly defined.
+
+If there is an overlap between delineated Controlled Airspace and Surveillance or Advisory Airspace, the overlapping area shall be managed as Controlled Airspace.
+
+**Article 10 [Airspace Elements]** Airspace delineation shall specify elements such as airspace name, horizontal limits, vertical limits, entry/exit methods, service providing unit, and specific contact information. Visual Flight Routes shall specify elements such as flight number, route alignment, and flight altitude.
+
+**Article 11 [Authority for Delineation]** The delineation of low-altitude airspace shall be led by the competent authority of the Flight Control Sub-Division, in conjunction with the civil aviation air traffic control department of the region, based on fully soliciting opinions from local governments and airspace users. It shall be submitted to the competent authority of the Flight Control Division for approval. For airspace spanning multiple Flight Control Sub-Divisions within a single Flight Control Division, it shall be delineated by the competent authority of the Flight Control Division in conjunction with the Regional Air Traffic Management Bureau of the Civil Aviation Administration. For airspace spanning multiple Flight Control Divisions, it shall be delineated by the Air Force Air Traffic Control Department in conjunction with the Civil Aviation Administration.
+
+**Article 12 [Reporting and Publication]** The delineation and adjustment plans for low-altitude airspace shall be consolidated by the Air Force Air Traffic Control Department and reported to the Office of the National Air Traffic Control Commission for filing, and notified to the civil aviation administrative department. They shall be published to the public by the civil aviation flight information service department.
+
+**Chapter III: Airspace Access and Use**
+
+**Article 13 [Access to Controlled Airspace]** Airspace users must simultaneously meet the following conditions to use Controlled Airspace:
+1.  Flight plan has been approved;
+2.  Aircraft is equipped with VHF communication equipment, a high-precision altimeter, a secondary surveillance radar transponder, and Automatic Dependent Surveillance-Broadcast (ADS-B) equipment;
+3.  Radio communication remains continuously two-way unobstructed;
+4.  Civil aircraft pilots conducting visual flight must hold at least a Private Pilot License, a Sport Pilot License, or a Student Pilot License; those conducting instrument flight must hold at least a Private Pilot License.
+
+**Article 14 [Access to Surveillance Airspace]** Airspace users must simultaneously meet the following conditions to use Surveillance Airspace:
+1.  Flight plan has been filed;
+2.  Aircraft is equipped with VHF communication equipment and ADS-B equipment;
+3.  Radio communication remains continuously two-way unobstructed;
+4.  Civil aircraft pilots must hold at least a Sport Pilot License or a Student Pilot License;
+5.  Within the airspace, aircraft airspeed shall not exceed 450 km/h.
+
+**Article 15 [Access to Advisory Airspace]** Airspace users must simultaneously meet the following conditions to use Advisory Airspace:
+1.  Flight plan has been filed;
+2.  Civil aircraft pilots must hold at least a Sport Pilot License or a Student Pilot License;
+3.  Within the airspace, aircraft airspeed shall not exceed 450 km/h.
+
+**Article 16 [Access to Multiple Airspace Categories]** If an aviation activity involves multiple categories of low-altitude airspace, the highest access condition standard shall apply.
+
+**Article 17 [Flight Methods]** Instrument flight and visual flight are permitted within Controlled Airspace. Only visual flight is permitted within Surveillance Airspace, Advisory Airspace, and on Visual Flight Routes.
+
+**Article 18 [Adjustment of Airspace Type]** Low-altitude airspace shall be dynamically managed and flexibly used. When the military requires low-altitude airspace for combat readiness training or emergency missions, Surveillance or Advisory Airspace may be adjusted to temporary Controlled Airspace. In cases of emergencies, major events organized by local governments, or when there is no flight activity at military airports, the type of low-altitude airspace may be temporarily adjusted, and usage permissions may be appropriately relaxed.
+
+**Article 19 [Department Responsible for Airspace Adjustment]** Adjustments to airspace type shall be the responsibility of the competent authority of the Flight Control Sub-Division, reported to the competent authority of the Flight Control Division for filing, and published to the public by the civil aviation regional flight information service department. If a long-term adjustment to the airspace type is required, it shall be applied for and approved according to the authority for airspace delineation.
+
+**Article 20 [Time Limits for Airspace Adjustment]** The activation of temporary Controlled Airspace requires a 4-hour advance notice. Adjustments from Controlled Airspace to temporary Surveillance or temporary Advisory Airspace require a 2-hour advance notice. Adjustments between Surveillance Airspace and Advisory Airspace require a 1-hour advance notice for confirmation and publication. The usage duration for temporary airspace shall generally not exceed 24 hours.
+
+**Article 21 [Authority for Temporary Closure]** Surveillance Airspace, Advisory Airspace, and Visual Flight Routes shall generally not be closed. If temporary closure is genuinely necessary, the unit that delineated the airspace shall promptly submit a request to the higher-level department for approval, notify the relevant military and civil aviation air traffic control departments, and have the corresponding civil aviation flight information service department publish the information to the public.
+
+**Chapter IV: Flight Plan Approval and Filing**
+
+**Article 22 [Flight Plan Application]** Flight plans primarily refer to general aviation flight plans within low-altitude airspace. The application content includes: name of the airspace user, nature of the mission, aircraft type, number of aircraft, name of the pilot-in-command, aircraft call sign, communication contact methods, departure/arrival airport (landing site), alternate airport, airspace (route) to be used, flight altitude, estimated flight start and end times, execution date, etc.
+
+**Article 23 [Acceptance of Flight Plans]** General aviation flights shall submit flight plans to only one unit. In areas with established Flight Service Stations, flight plans are accepted through the Flight Service Station. In areas without established Flight Service Stations, for flights relying on military or civil transport airports, the air traffic control department of the respective airport accepts the flight plan. For flights not relying on airports, the competent authority of the local Flight Control Sub-Division directly accepts the flight plan or designates the air traffic control department of a relevant military or civil airport to accept it.
+
+**Article 24 [Approval of Cross-Country Flight Plans]**
+
+*   For flight plans between civil airports (including general aviation airports and temporary landing sites), the airport shall submit the plan level by level according to the areas involved in the flight plan and the current civil aviation application procedures. The civil aviation air traffic control department is responsible for approval and shall promptly notify the relevant military and civil aviation air traffic control departments of the approval status.
+*   For flight plans between civil airports (including general aviation airports and temporary landing sites) and military airports, the airport (when a general aviation aircraft departs from a military airport, the military airport entrusts a nearby civil airport) shall submit the plan level by level according to the areas involved in the flight plan and the current civil aviation application procedures. The civil aviation air traffic control department shall approve the plan after consulting with the relevant competent authority of the Flight Control Division or the Air Force Air Traffic Control Department, and shall promptly notify the relevant military and civil aviation air traffic control departments of the approval status.
+*   For flight plans between military airports, the procedures shall follow the areas involved in the flight plan and the current military aviation application procedures. The relevant competent authority of the Flight Control Division or the Air Force Air Traffic Control Department is responsible for approval and shall promptly notify the relevant military and civil aviation air traffic control departments.
+
+**Article 25 [Approval of Local and Cross-Country Flight Plans]**
+
+General aviation users submit flight plan applications to the Flight Service Station, military airport, or civil transport airport (flight activities within the civil airport area are approved by that airport). The unit accepting the flight plan application consolidates and reports it to the competent authority of the Flight Control Sub-Division. If the area involved in the flight plan is within the Flight Control Sub-Division, that authority approves it. If it exceeds the Flight Control Sub-Division but is within the Flight Control Division, the authority reports it to the competent authority of the Flight Control Division for approval. For flight plans spanning multiple Flight Control Divisions, the competent authority of the Flight Control Division reports it to the Air Force Air Traffic Control Department for approval. If only civil aviation air traffic control services are required, the civil aviation authority approves it at the corresponding level and files it with the corresponding military aviation air traffic control department. After the flight plan is approved, the relevant military and civil aviation air traffic control departments shall be promptly notified.
+
+**Article 26 [Time Limits for Flight Plan Approval]**
+
+*   Applications for flight plans within a Flight Control Sub-Division shall be submitted 4 hours before departure; the approving unit shall respond 2 hours before departure.
+*   Applications for flight plans exceeding the Flight Control Sub-Division but within the Flight Control Division shall be submitted 8 hours before departure; the approving unit shall respond 6 hours before departure.
+*   Applications for flight plans exceeding the Flight Control Division shall be submitted before 15:00 on the day before departure; the approving unit shall respond before 18:00 on the day before departure.
+*   For flights executing emergency missions, applications may be submitted 30 minutes before departure or submitted simultaneously with departure; the approving unit shall respond within 10 minutes before departure or immediately.
+
+**Article 27 [Time Limits for Filing Flight Plans]**
+
+*   For flight plans in Surveillance Airspace, general aviation users shall file with the flight plan acceptance unit 2 hours before departure; the flight plan acceptance unit shall complete the filing 1 hour before departure.
+*   For flight plans in Advisory Airspace, general aviation users shall file with the flight plan acceptance unit 1 hour before departure; the flight plan acceptance unit shall complete the filing 30 minutes before departure.
+*   The department receiving the filing shall, in principle, consider it as consent. If it does not consent, it must notify the flight plan acceptance unit 15 minutes before departure.
+
+Article 28 [Implementation of Flight Plans] Military and civil aviation air traffic control departments shall strictly organize the application and implementation of flight plans in accordance with the approval opinions on flight plans. Where conflicts arise with other flight plans, the corresponding military and civil aviation air traffic control departments shall implement control coordination in accordance with the current air traffic control operational system. The Air Force and the Civil Aviation Administration of China shall compile and summarize the approval, application, and implementation status of general aviation flight plans and report them to the Office of the National Air Traffic Control Commission on a quarterly basis.
+
+Chapter V Related Service Guarantees
+
+Article 29 [Information Support System] The information support system includes communications, navigation, surveillance, meteorology, and other elements. The construction of this system shall be under the unified planning of the National Air Traffic Control Commission, with national investment, and shall be constructed separately by the civil aviation authorities and local governments. Among these, civil aviation authorities shall be responsible for the construction and subsequent operational maintenance guarantees in areas near civil airports (general airports) and air routes; in other areas, the military aviation authorities shall provide guidance, and local governments shall be responsible for construction and subsequent operational maintenance guarantees.
+
+Article 30 [Low-Altitude Flight Service Stations] Flight service stations serve as a supplement to the existing military and civil aviation air traffic control service guarantee system, providing services for general aviation flights, including flight plans, aeronautical information, aviation meteorology, flight information, alerting, and assistance in search and rescue.
+
+The national layout plan for flight service stations shall be researched and proposed by the Civil Aviation Administration of China based on the needs of local governments and submitted to the National Air Traffic Control Commission for approval. Their construction shall involve appropriate national investment, with local governments taking the lead in construction. Local governments may entrust industry associations or operating companies with leadership and management, while the Civil Aviation Administration of China shall be responsible for industry supervision.
+
+The competent departments of flight control zones responsible for general aviation service guarantees, as well as military and civil airports, shall expand facilities and equipment and increase service functions in accordance with civil aviation industry standards.
+
+Article 31 [Training of Flight Service Station Personnel] Personnel of flight service stations shall be assigned by local governments or entrusted industry associations or operating companies based on functions and responsibilities. The Civil Aviation Administration of China or entrusted industry associations shall be responsible for compiling training materials, conducting capability assessments, issuing qualification certificates, and providing subsequent on-the-job education for flight service station personnel. To enhance the authority of certificate management, certificates and licenses shall be uniformly produced by the National Air Traffic Control Commission and issued by the Civil Aviation Administration of China or its entrusted industry associations.
+
+Chapter VI Industry Supervision and Investigation of Illegal and Non-Compliant Flights
+
+Article 32 [Basis for Supervision and Investigation] Penalties for illegal and non-compliant flights shall be implemented in accordance with the relevant provisions of the Civil Aviation Law of the People's Republic of China, the Public Security Administration Punishments Law of the People's Republic of China, the Basic Rules for Flights of the People's Republic of China, and the Regulations on the Control of General Aviation Flights.
+
+Article 33 [Illegal and Non-Compliant Flights] Units or individuals engaged in general aviation flight activities shall be deemed to have committed illegal or non-compliant acts if any of the following circumstances exist:
+(1) The airborne equipment of the aircraft does not meet the conditions for airspace access;
+(2) Failure to submit a flight plan application;
+(3) Flying without authorization without approval;
+(4) Failure to report or omission of reporting flight dynamics in a timely manner;
+(5) Failure to fly in accordance with the plan;
+(6) Failure to comply with control command instructions;
+(7) Failure to execute visual flight route flight methods within controlled airspace;
+(8) Unauthorized changes to navigation parameters within controlled airspace.
+
+Article 34 [Penalties for Illegal and Non-Compliant Flights]
+(1) Where the circumstances are relatively minor and no serious consequences have resulted, a fine of not less than 100,000 yuan but not more than 300,000 yuan shall be imposed on the general aviation enterprise or individual, the operating license shall be suspended for a period of not less than half a month but not more than three months, the flight personnel shall be ordered to cease flying for a period of not less than three months but not more than six months, the flight license shall be suspended, and the relevant regional air traffic control coordination committee shall issue a notification;
+(2) Where the circumstances are serious and have caused serious consequences, a fine of not less than 300,000 yuan but not more than 500,000 yuan shall be imposed on the general aviation enterprise or individual, the operating license shall be suspended for a period of not less than three months but not more than six months, the aircraft shall be sealed, the involved flight personnel shall be ordered to cease flying for a period of not less than six months but not more than twelve months, up to revocation of the flight license, and the National Air Traffic Control Commission shall issue a notification;
+(3) Where a major accident has been caused or the consequences are extremely serious, the involved general aviation enterprise and individual shall be prohibited from engaging in any general aviation flight activities, and the public security department shall conduct investigation and evidence collection, pursuing criminal liability in accordance with current laws and legal procedures.
+
+Article 35 [Joint Supervision and Punishment Mechanism] Civil aviation, public security, customs, industry and commerce, sports, and military departments shall actively cooperate, work in concert, and form a joint force to severely punish illegal and non-compliant flights of general aviation aircraft.
+
+Article 36 [Responsibilities of Civil Aviation Departments] The civil aviation department shall take the lead in ground-based evidence collection and punishment, make specific punishment decisions in accordance with Article 34 of these Provisions, and notify and coordinate with relevant departments for implementation. It shall supervise the design, production, maintenance, and flight of general aviation aircraft (including imported general aviation aircraft) and components in accordance with the law, and conduct licensing and registration management of general aviation aircraft and enterprises and individuals engaged in general aviation activities; cooperate with the military in implementing airspace supervision and emergency verification and disposal of unidentified situations in the air; be responsible for ground-based investigation and punishment of illegal and non-compliant general aviation flights; be responsible for establishing a system for notification and registration, whereby any enterprise or individual penalized under these Provisions shall have their records entered into user files by the competent civil aviation authority.
+
+Article 37 [Responsibilities of Public Security Departments] The public security department shall cooperate with relevant departments in managing general aviation aircraft in accordance with the law, be responsible for order and on-site disposal after the landing of illegal and non-compliant general aviation aircraft, cooperate in investigating and punishing units or individuals engaged in illegal and non-compliant flights; undertake the coordination of ground-based prevention and control measures for general aviation aircraft during major events; assist the military in verifying airspace violations.
+
+Article 38 [Responsibilities of Customs Departments] The customs department shall be responsible for handling customs procedures for the entry of general aviation aircraft and strengthening supervision.
+
+Article 39 [Responsibilities of Industry and Commerce Departments] The industry and commerce department shall be responsible for the registration management of enterprises producing and selling general aviation aircraft, and investigate and punish illegal and non-compliant acts of unauthorized production and sales.
+
+Article 40 [Responsibilities of Sports Departments] The sports department shall be responsible for the review, registration, and management of units, personnel, and general aviation aircraft engaged in aviation sports activities, and shall notify the public security, civil aviation departments, and the military of the specific circumstances.
+
+Article 41 [Responsibilities of Meteorological Departments] The meteorological department shall be responsible for the review, registration, and management of units and personnel qualified to release balloons, as well as the approval of balloon release operations, and shall participate in the investigation and punishment of illegal balloon release activities.
+
+Article 42 [Responsibilities of the Military] The military shall take the lead in organizing airspace supervision, verifying unidentified situations in the air, promptly notifying the public security, civil aviation, and other departments, and providing the verification information in its possession.
+
+Article 43 [Accountability] Adhering to the principle of "whoever violates the rules bears responsibility," where low-altitude illegal or non-compliant flights cause serious consequences, primary responsibility shall be attributed to the involved general aviation unit or individual; if supervisory departments are involved in inaction or failure to perform duties, the leadership and management responsibilities of the relevant departments shall also be pursued; the military shall only bear joint liability for failing to timely detect and handle situations that were visible to ground-based warning and surveillance systems.
+
+Article 44 [Supervision of Responsibilities] A supervision and inspection mechanism shall be established by means such as setting up supervision hotlines, WeChat accounts for air traffic control, and reporting on air traffic control websites to supervise the performance of duties by supervisory departments.
+
+Chapter VII Supplementary Provisions
+
+Article 45 [Management of Foreign General Aviation Aircraft and Personnel] Flight missions for foreign general aviation aircraft or foreign personnel piloting Chinese general aviation aircraft in low-altitude airspace shall be approved in accordance with current regulations. General aviation aircraft and personnel from the Hong Kong Special Administrative Region, the Macao Special Administrative Region, and the Taiwan region flying in the mainland shall be managed in accordance with the regulations for foreign general aviation aircraft and personnel.
+
+Article 46 [Management of Unmanned Aircraft and Personnel] The review, registration, and management of civil unmanned aircraft and their operators flying in low-altitude airspace shall be the responsibility of the Civil Aviation Administration of China. Flight plans for unmanned aircraft shall be applied for in accordance with relevant regulations for controlled airspace, and generally, flights shall not be organized in the same airspace as manned aircraft.
+
+Article 47 [Production and Management of Visual Flight Charts] Visual flight charts shall be uniformly managed by the Office of the National Air Traffic Control Commission, and their production and distribution shall be the responsibility of a specialized agency designated by the Office of the National Air Traffic Control Commission. The collection, verification, updating, and other related matters of data for visual flight charts shall be specifically stipulated separately by the Office of the National Air Traffic Control Commission.
+
+Article 48 [Explanation of Provisions] Where these Provisions conflict with other regulations, these Provisions shall prevail; matters not specified in these Provisions shall be implemented in accordance with current regulations.
+
+Where low-altitude airspace is delineated within airspace prohibited areas, airspace danger areas, or national border (frontier) zones, their use and management shall still be implemented in accordance with current regulations.
+
+For matters concerning the airworthiness, personnel management, and flight plan approval of state aircraft, the competent authorities shall formulate specific implementation measures by reference to these Provisions.
+
+Article 49 [Effective Date] These Provisions shall take effect from the date of promulgation. (Note: Currently a draft for comments). Source: WeChat public account "Civilian UAV Market Development"

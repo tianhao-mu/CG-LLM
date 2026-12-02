@@ -1,0 +1,6 @@
+# RQ2: contribution of each CG-LLM component.
+extends: main.yaml
+name: ablation
+methods: [cgllm, cgllm_no_review, cgllm_no_rag_review, cgllm_request_query, cgllm_free_mod, cgllm_llm_sep, cgllm_sc]
+repeats: 1
+method_repeats: {}

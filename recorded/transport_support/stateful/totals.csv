@@ -1,0 +1,6 @@
+mode,requests,arranged_n,proposed_arranged_n,modified_n,repair_eligible_n,successful_repair_n,independent_invalid_proposal_n,task_invalid_proposal_n
+altitude_only,16800,5545,5545,627,10444,627,0,0
+joint,16800,7434,7434,3275,10871,3275,0,0
+legacy_unbounded,16800,6319,11916,8206,11272,2609,5597,5597
+no_adjust,16800,5020,5020,0,10346,0,0,0
+time_only,16800,6749,6749,2591,10848,2591,0,0

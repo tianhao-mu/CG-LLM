@@ -1,0 +1,139 @@
+**Civil Aviation Administration of China**
+**Department of Airworthiness Certification**
+**Management Procedure**
+**Number: AP-45-AA-2017-03**
+**Date of Issuance: May 16, 2017**
+
+**Regulations on the Real-Name Registration Management of Civil Unmanned Aircraft**
+
+**Table of Contents**
+
+1. General Provisions................................................................................................................... 1
+   1.1 Purpose.......................................................................................................... 1
+   1.2 Scope of Application.................................................................................................. 1
+   1.3 Registration Requirements.................................................................................................. 1
+   1.4 Definitions.......................................................................................................... 1
+       1.4.1 Civil Unmanned Aircraft.................................................................................... 1
+       1.4.2 Owner of a Civil Unmanned Aircraft........................................................................ 1
+       1.4.3 Maximum Takeoff Weight of a Civil Unmanned Aircraft............................................................ 2
+       1.4.4 Empty Weight of a Civil Unmanned Aircraft.................................................................... 2
+2. Responsibilities................................................................................................................... 2
+   2.1 Department of Airworthiness Certification, Civil Aviation Administration of China...................................................... 2
+   2.2 Manufacturers of Civil Unmanned Aircraft.................................................................................. 2
+   2.3 Owners of Civil Unmanned Aircraft.................................................................................. 2
+3. Requirements for Real-Name Registration of Civil Unmanned Aircraft............................................................................... 3
+   3.1 Procedure for Real-Name Registration...................................................................................... 3
+   3.2 Information Content of Real-Name Registration.............................................................................. 3
+       3.2.1 Information Submitted by Manufacturers of Civil Unmanned Aircraft....................................................... 3
+       3.2.2 Registration Information for Individual Owners of Civil Unmanned Aircraft............................................... 3
+       3.2.3 Registration Information for Entity Owners of Civil Unmanned Aircraft............................................... 4
+   3.3 Registration Markings for Civil Unmanned Aircraft.......................................................................... 4
+   3.4 Identification Requirements for Civil Unmanned Aircraft.......................................................................... 4
+   3.5 Updating Registration Information...................................................................................... 5
+4. Supplementary Provisions................................................................................................................... 5
+
+**Regulations on the Real-Name Registration Management of Civil Unmanned Aircraft**
+
+**1. General Provisions**
+
+**1.1 Purpose**
+To strengthen the management of civil unmanned aircraft (hereinafter referred to as civil UAVs) and implement real-name registration for owners of civil UAVs, these regulations are hereby established.
+
+**1.2 Scope of Application**
+These regulations apply to civil UAVs with a maximum takeoff weight of 250 grams or more (including 250 grams) within the territory of the People's Republic of China.
+
+**1.3 Registration Requirements**
+From June 1, 2017, owners of civil UAVs must conduct real-name registration in accordance with the requirements of these regulations.
+After August 31, 2017, if an owner of a civil UAV fails to conduct real-name registration and affix the registration marking in accordance with these regulations, such conduct shall be deemed an illegal act in violation of regulations, the use of their UAV will be affected, and the competent regulatory authority will impose penalties in accordance with relevant provisions.
+
+**1.4 Definitions**
+
+**1.4.1 Civil Unmanned Aircraft**
+Civil unmanned aircraft refers to aircraft that are operated without an onboard pilot, are equipped with an autonomous flight control system, and are used for non-military, non-police, and non-customs flight missions. It does not include model aircraft, unmanned free balloons, or tethered balloons.
+
+**1.4.2 Owner of a Civil Unmanned Aircraft**
+Owner of a civil unmanned aircraft refers to the person or entity holding title to the civil UAV, including individuals, enterprise legal persons/ institutional legal persons/ governmental legal persons established in accordance with the laws of the People's Republic of China, and other organizations.
+
+**1.4.3 Maximum Takeoff Weight of a Civil Unmanned Aircraft**
+Maximum takeoff weight of a civil unmanned aircraft refers to the maximum weight permissible for the UAV to take off, as determined by the UAV's design or operational limitations.
+
+**1.4.4 Empty Weight of a Civil Unmanned Aircraft**
+Empty weight of a civil unmanned aircraft refers to the basic weight of the UAV as specified by the manufacturer. This is the total weight of the UAV ready for flight operations, excluding payload, including the weight of the standard battery and maximum fuel weight.
+
+**2. Responsibilities**
+
+**2.1 Department of Airworthiness Certification, Civil Aviation Administration of China**
+(1) Formulate policies for the real-name registration of civil UAVs;
+(2) Manage the "Civil Aviation Administration of China Civil Unmanned Aircraft Real-Name Registration Information System" (hereinafter referred to as the UAV Real-Name Registration System).
+
+**2.2 Manufacturers of Civil Unmanned Aircraft**
+(1) Submit information in the "UAV Real-Name Registration System" including the product name, model, maximum takeoff weight, empty weight, product type, and the name and mobile phone number of the UAV purchaser;
+(2) On the prominent location of the product's outer packaging and in the product manual, remind owners to conduct real-name registration in the "UAV Real-Name Registration System" and warn of the hazards of unauthorized flight without real-name registration;
+(3) Provide adhesive label paper with the product for owners to print the "UAV Registration Marking."
+
+**2.3 Owners of Civil Unmanned Aircraft**
+(1) Conduct real-name registration in the "UAV Real-Name Registration System" in accordance with the requirements of Section 3.2 of these regulations;
+(2) Affix the registration marking on the UAV they own in accordance with the requirements of Section 3.4 of these regulations;
+(3) When circumstances described in Section 3.5 of these regulations occur, update the UAV's information in the "UAV Real-Name Registration System."
+
+**3. Requirements for Real-Name Registration of Civil Unmanned Aircraft**
+
+**3.1 Procedure for Real-Name Registration**
+(1) Manufacturers of civil UAVs and owners of civil UAVs apply for an account on the "UAV Real-Name Registration System" (https://uas.caac.gov.cn);
+(2) Manufacturers of civil UAVs submit information on all their products in the system;
+(3) Owners of civil UAVs register the information of the products they own in the system and affix the registration marking provided by the system onto the UAV.
+
+**3.2 Information Content of Real-Name Registration**
+
+**3.2.1 Information Submitted by Manufacturers of Civil Unmanned Aircraft**
+Information submitted by manufacturers of civil UAVs in the "UAV Real-Name Registration System" includes:
+(1) Manufacturer name, registered address, and contact information;
+(2) Product name and model;
+(3) Empty weight and maximum takeoff weight;
+(4) Product category;
+(5) Name and mobile phone number of the UAV purchaser.
+
+**3.2.2 Registration Information for Individual Owners of Civil Unmanned Aircraft**
+Information registered by individual owners of civil UAVs in the "UAV Real-Name Registration System" includes:
+(1) Owner's name;
+(2) Valid identification document number (e.g., ID card number, passport number, etc.);
+(3) Mobile phone number and email address;
+(4) Product model, product serial number;
+(5) Purpose of use.
+
+**3.2.3 Registration Information for Entity Owners of Civil Unmanned Aircraft**
+Information registered by entity owners of civil UAVs in the "UAV Real-Name Registration System" includes:
+(1) Entity name;
+(2) Unified Social Credit Code or Organization Code, etc.;
+(3) Mobile phone number and email address;
+(4) Product model, product serial number;
+(5) Purpose of use.
+
+**3.3 Registration Markings for Civil Unmanned Aircraft**
+(1) The registration marking for a civil UAV includes a registration number and a registration QR code. After the owner of a civil UAV completes the information submission in the "UAV Real-Name Registration System," the system automatically generates a registration marking image containing the registration number and QR code and sends it to the registered email address.
+
+(2) The civil unmanned aircraft registration number is a unique identifier assigned to distinguish civil unmanned aircraft. For civil unmanned aircraft with different serial numbers (S/N), the registration numbers shall differ. The civil unmanned aircraft registration number consists of 11 characters, divided into two parts: the first three characters are the letters "UAS," and the following eight characters are Arabic numerals in sequential serial number format, ranging from 00000001 to 99999999. For example, registration number UAS00000003.
+
+(3) The civil unmanned aircraft registration QR code shall include information such as the unmanned aircraft manufacturer, product model, product name, product serial number, registration time, name of the owner or entity name, and contact information.
+
+3.4 Identification Requirements for Civil Unmanned Aircraft
+
+(1) After receiving the registration mark image containing the registration number and QR code issued by the system, the civil unmanned aircraft owner shall print it as a self-adhesive sticker of at least 2 centimeters by 2 centimeters.
+
+(2) The civil unmanned aircraft owner shall affix the registration mark image to a part of the unmanned aircraft that is not easily damaged, using a durable method, ensuring it remains clear and legible at all times and is convenient for inspection. "Convenient for inspection" means that the registration mark is attached to a component that can be inspected without the use of any tools.
+
+(3) The civil unmanned aircraft owner must ensure that the registration mark remains affixed to the unmanned aircraft during each operation.
+
+(4) The civil unmanned aircraft registration number and QR code information shall not be altered, forged, or transferred.
+
+3.5 Update of Registration Information
+
+(1) In the event of sale, transfer, damage, scrapping, loss, or theft of a civil unmanned aircraft, the civil unmanned aircraft owner shall promptly cancel the information of that unmanned aircraft through the "Unmanned Aircraft Real-Name Registration System."
+
+(2) After the ownership of a civil unmanned aircraft is transferred, the new owner must register the information of that civil unmanned aircraft under real-name requirements in accordance with the provisions of these management regulations.
+
+4. Supplementary Provisions
+
+4.1 These management regulations shall be interpreted by the Aircraft Airworthiness Certification Department of the Civil Aviation Administration of China.
+
+4.2 These management regulations shall take effect as of May 16, 2017.

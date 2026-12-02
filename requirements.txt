@@ -1,0 +1,31 @@
+# Journal-extension experiment stack (src/geo, src/policy, src/benchmark, src/pipelines, src/eval, experiments/)
+openai>=1.30.0          # OpenAI-compatible client for Zhipu / SiliconFlow / DashScope / DeepSeek / Ollama
+shapely>=2.0.0
+pyproj>=3.6
+numpy>=1.24.0
+pandas>=2.0
+scipy>=1.10
+matplotlib>=3.7
+pydantic>=2.0.0
+pyyaml>=6.0
+python-dotenv>=1.0.0
+rank-bm25>=0.2.2
+jieba>=0.42
+tqdm>=4.66
+tabulate>=0.9           # markdown tables
+jinja2>=3.1             # LaTeX tables
+openpyxl>=3.1           # annotation / user-study sheets
+pytest>=8.0.0
+
+# Optional: dense retrieval + reranking (hybrid mode). Without these the retriever runs BM25-only.
+# sentence-transformers>=3.0.0
+
+# Legacy conference-version code only
+# chromadb>=0.5.0
+# FlagEmbedding>=1.2.0
+# langchain>=0.3.0
+# langchain-community>=0.3.0
+# sqlalchemy>=2.0.0
+# pydantic-settings>=2.0.0
+# click>=8.1.0
+# rich>=13.0.0

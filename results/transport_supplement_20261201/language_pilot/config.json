@@ -1,0 +1,39 @@
+{
+  "design": "four paired method-comparison streams; one seed per layout/flexibility stratum",
+  "model": "glm-5.3-flash",
+  "n_requests": 240,
+  "seeds": [
+    900,
+    901,
+    902,
+    903
+  ],
+  "wording": "three prespecified machine-authored styles, balanced in each stream",
+  "claim": "LLM extraction + deterministic bounded joint scheduling; no explanation/review stage",
+  "gold": "synthetic design fields; no expert ground truth or real applications",
+  "task_bounds": "supplied in structured form equally to all schedulers, not extracted by the LLM",
+  "admission": "predicted-fact decisions commit without oracle filtering; validation scores outcomes",
+  "timing": "uncached extraction latency separately from scheduler; no complete-authorization-service timing",
+  "temperature": 0,
+  "thinking": false,
+  "workers": 3,
+  "critical_fields": [
+    "operator_type",
+    "commercial",
+    "purpose",
+    "mtow_kg",
+    "real_name_registered",
+    "operation_certificate",
+    "pilot_license",
+    "liability_insurance",
+    "survey_qualification",
+    "altitude_min_m",
+    "altitude_max_m",
+    "time_start",
+    "time_end",
+    "bvlos",
+    "lighting"
+  ],
+  "uncertainty": "descriptive pilot; no inferential intervals from four heterogeneous streams",
+  "input_sha256": "f1d3b43c606d8c0fa0e3666acb1f5c2538b2865cbcabfdb61c47c79c908593de"
+}

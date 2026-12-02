@@ -1,0 +1,9 @@
+# Effect of raising GLM-5.3-Flash from reasoning effort "low" to "high".
+extends: main.yaml
+name: thinking
+models: [glm-5.3-flash]
+methods: [cgllm, llm_rules_rag]
+thinking: [true]
+repeats: 1
+method_repeats: {}
+subsample_stride: 8

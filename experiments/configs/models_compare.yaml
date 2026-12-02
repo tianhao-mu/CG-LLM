@@ -1,0 +1,7 @@
+# RQ3: does grounding close the gap between small free models?
+extends: main.yaml
+name: models_compare
+models: [glm-5.3-flash, glm-4.7-flash, glm-4-flash, glm-4-flashx, qwen3-8b, glm-4-9b, qwen3.5-4b, qwen-flash]
+methods: [llm_rules, llm_rules_rag, cgllm]
+repeats: 1
+workers: 4

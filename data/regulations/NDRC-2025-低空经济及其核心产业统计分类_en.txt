@@ -1,0 +1,261 @@
+**Statistical Classification of the Low-Altitude Economy and Its Core Industries (Trial Implementation)**
+
+**I. Purpose of Classification**
+
+To implement the major decisions and deployments of the Central Committee of the Communist Party of China and the State Council regarding the development of the low-altitude economy, to define the statistical scope of the low-altitude economy and its core industries, to measure the development scale, speed, and structure of the low-altitude economy, and to meet the statistical needs of Party committees, governments, and all sectors of society concerning the low-altitude economy, this classification is formulated.
+
+**II. Compilation Principles**
+
+(1) Based on the decisions and deployments of the Central Committee of the Communist Party of China and the State Council. This classification is guided by Xi Jinping Thought on Socialism with Chinese Characteristics for a New Era, implements the strategic intent of the Central Committee to develop the low-altitude economy, and determines the basic scope of the low-altitude economy based on relevant policy documents.
+(2) Referencing relevant domestic and international statistical classification standards. This classification fully draws upon relevant domestic and international statistical classification methods, references statistical classification standards such as the *Statistical Classification of the Digital Economy and Its Core Industries (2021)* and the *Statistical Classification of Modern Service Industries (2023)*, and reflects, to the greatest extent possible, the various basic activities closely related to low-altitude aviation activities.
+(3) Based on the *Industrial Classification for National Economic Activities*. Based on the principle of homogeneity, this classification reclassifies relevant industry category activities within the basic scope of the low-altitude economy as defined in the *Industrial Classification for National Economic Activities* (GB/T 4754—2017) to ensure the accuracy and operability of the classification.
+(4) Aiming to meet the statistical monitoring needs of the low-altitude economy. This classification is grounded in the current practical work of statistics, focuses on the statistical accounting requirements of the low-altitude economy, fully considers the operability of the classification and the availability of data, and strives to comprehensively and accurately reflect the development status of the low-altitude economy and its core industries.
+
+**III. Concept Definition and Classification Scope**
+
+The low-altitude economy is a comprehensive economic form formed by relying on low-altitude aviation activities to drive related industrial innovation and scenario application. This classification defines the scope of the low-altitude economy as comprising four major categories: 01 Low-Altitude Manufacturing, 02 Low-Altitude Operations, 03 Low-Altitude Infrastructure and Information Services, and 04 Low-Altitude Ancillary Services.
+The core industries of the low-altitude economy refer to various economic activities that provide products, infrastructure, and service guarantees for low-altitude flight activities, as well as those that provide services to the public by relying on low-altitude flights. In this classification, 10 medium categories within major categories 01–03 are designated as core industries of the low-altitude economy.
+
+**IV. Structure and Coding**
+
+This classification adopts a linear classification method and a hierarchical coding method, dividing the low-altitude economy and its core industrial activities into three levels, each represented by Arabic numeral codes. The first level is the major category, represented by 2 digits, comprising 4 major categories. The second level is the medium category, represented by 4 digits, comprising 23 medium categories. The third level is the minor category, represented by 6 digits, comprising 65 minor categories. The core industries include 10 medium categories and 36 minor categories.
+Code structure for this classification: Two-digit major category code + Two-digit medium category sequence code (combined to form a 4-digit medium category code) + Two-digit minor category sequence code (combined to form a 6-digit minor category code)
+
+**V. Relevant Explanations**
+
+(1) The specific scope and explanations of the Industrial Classification for National Economic Activities involved in this classification are consistent with the *Annotations for the Industrial Classification for National Economic Activities (2017)*, and a correspondence relationship has been established.
+(2) Where only part of the activities in the Industrial Classification for National Economic Activities belong to the low-altitude economy or its core industries, the industry code is marked with "*".
+(3) Core industries of the low-altitude economy are marked with "★".
+(4) In the description column of this classification, explanations are provided for specific industry content.
+
+**VI. Statistical Classification of the Low-Altitude Economy and Its Core Industries**
+
+**01 Low-Altitude Manufacturing**
+**Medium Category 0102 Manufacturing of Supporting Parts and Specialized Equipment for Low-Altitude Aircraft**
+010205 Manufacturing of Specialized Instruments and Equipment for Low-Altitude Flight Management Service Support Networks, etc.
+Description: Manufacturing of specialized instruments such as meteorological instruments, including radio communication equipment, aircraft internal communication equipment, low-altitude navigation instruments, navigation radar equipment, weather radar, etc.
+Corresponding National Industry: 4023* Manufacturing of Navigation, Surveying, Meteorological and Oceanographic Special Instruments; 3940* Manufacturing of Radar and Supporting Equipment; 3972* Manufacturing of Semiconductor Discrete Devices; 3973* Manufacturing of Integrated Circuits
+
+010206 Manufacturing of Blades and Parts
+Description: Refers to the manufacturing of various blades required for low-altitude aircraft, including propellers, rotors, tail rotors, and parts.
+Corresponding National Industry: 3741* Aircraft Manufacturing
+
+010207 Manufacturing of Low-Altitude Cameras and Equipment
+Description: Refers to the manufacturing of cameras and equipment used for low-altitude aircraft, including cameras for low-altitude use, etc.
+Corresponding National Industry: 3473* Manufacturing of Cameras and Equipment
+
+010208 Manufacturing of Rubber Products for Low-Altitude Aircraft
+Description: Refers to the manufacturing of rubber products used for low-altitude aircraft.
+Corresponding National Industry: 2652* Manufacturing of Synthetic Rubber
+
+**Medium Category 0103 Manufacturing of Specialized New Materials for Low-Altitude Aircraft**
+010301 Manufacturing of Low-Altitude Composite Materials
+Description: Refers to the manufacturing of composite materials used for low-altitude aircraft, including low-altitude silicon carbide fibers and their fabrics, phenolic resin-based composite materials, epoxy resin-based composite materials, bismaleimide resin-based composite materials, etc.
+Corresponding National Industry: 3062* Manufacturing of Glass Fiber Reinforced Plastic Products
+
+010302 Manufacturing of Other Low-Altitude Synthetic Fibers
+Description: Refers to the manufacturing of other synthetic materials used for low-altitude aircraft, including low-altitude ultra-high molecular weight polyethylene fibers, etc.
+Corresponding National Industry: 2829* Manufacturing of Other Synthetic Fibers
+
+010303 Manufacturing of Low-Altitude Graphite and Carbon Products
+Description: Refers to the manufacturing of graphite and carbon products used for low-altitude aircraft, including low-altitude carbon fiber fabric preforms, carbon fiber preforms, carbon fibers, high-performance fiber preforms, etc.
+Corresponding National Industry: 3091* Manufacturing of Graphite and Carbon Products
+
+010304 Manufacturing of Low-Altitude Non-Ferrous Metal Castings and Alloys
+Description: Includes low-altitude complex aluminum alloy castings, titanium and titanium alloy precision castings, magnesium alloy castings, as well as titanium alloy powder, aluminum alloy powder, etc.
+Corresponding National Industry: 3250* Smelting of Non-Ferrous Metals; 3262* Rolling Processing of Aluminum; 3264* Rolling Processing of Titanium; 3266* Rolling Processing of Magnesium; 3391* Manufacturing of Non-Ferrous Metal Castings
+
+010305 Smelting and Processing of Iron and Steel for Low-Altitude Aircraft
+Description: Includes various low-altitude ferroalloy materials, non-alloy structural steel, low-altitude extra-thick steel plates, thick steel plates, high-strength and high-toughness stainless steel powder, etc.
+Corresponding National Industry: 3120* Steelmaking; 3130* Steel Rolling Processing; 3140* Smelting of Ferroalloys
+
+010306 Manufacturing of Low-Altitude Forgings and Powder Metallurgy Products
+Description: Refers to the manufacturing of forgings and powder metallurgy products used for low-altitude aircraft, including low-altitude stamping (sheet metal) parts, high-strength aluminum alloy forgings, magnesium alloy forgings, new aviation magnesium alloy materials, titanium and titanium alloy forgings, etc.
+Corresponding National Industry: 3393* Manufacturing of Forgings and Powder Metallurgy Products
+
+010307 Manufacturing of Low-Altitude Metal Structures and Their Products
+Description: Includes low-altitude high-performance stainless steel products, special steel wires, etc.
+Corresponding National Industry: 3311* Manufacturing of Metal Structures; 3340* Manufacturing of Metal Wire and Cable and Their Products
+
+**Medium Category 0104 Manufacturing of Maintenance Equipment for Low-Altitude Aircraft and Related Equipment ★ (Core Industry)**
+010401 Manufacturing of Maintenance Equipment for Low-Altitude Aircraft and Related Equipment
+Description: Refers to the equipment maintenance of various low-altitude aircraft, infrastructure equipment, etc., including aircraft structural maintenance, aircraft upgrades and modifications, communication and navigation equipment maintenance, etc.
+Corresponding National Industry: 4320* Repair of General Equipment; 4330* Repair of Specialized Equipment; 4343* Repair of Aerospace Vehicles; 4349* Repair of Other Transportation Equipment
+
+**Medium Category 0105 Manufacturing of Specialized Low-Altitude Facilities and Equipment ★ (Core Industry)**
+010501 Manufacturing of Low-Altitude Takeoff and Landing Facilities and Equipment
+Description: Refers to the manufacturing of facilities and supporting equipment used for the takeoff and landing of low-altitude aircraft in low-altitude aviation activities, including low-altitude takeoff and landing facilities, mobile landing pads, fixed or mobile nests, offshore airports, charging piles, etc.
+Corresponding National Industry: 3737* Manufacturing of Offshore Engineering Equipment; 3812* Manufacturing of Electric Motors; 3829* Manufacturing of Other Power Transmission and Distribution and Control Equipment
+
+010502 Manufacturing of Low-Altitude Flight Management Service Support Facilities and Equipment
+Description: Refers to the manufacturing of facilities and equipment used for low-altitude flight management service support, including low-altitude communication, navigation, surveillance, and meteorological facilities and equipment, etc.
+Corresponding National Industry: 3596* Manufacturing of Traffic Safety, Control and Similar Specialized Equipment; 3940* Manufacturing of Radar and Supporting Equipment
+
+010503 Manufacturing of Low-Altitude Safety Protection Facilities and Equipment
+Description: Refers to the manufacturing of facilities and equipment used for low-altitude safety protection, including facilities and supporting equipment related to low-altitude detection, identification, early warning, countermeasures, jamming, interception, disposal, etc.
+Corresponding National Industry: 3891* Manufacturing of Electrical Signal Equipment Devices; 3922* Manufacturing of Communication Terminal Equipment
+
+**02 Low-Altitude Operations (All marked with ★, Core Industries)**
+**★0201 Low-Altitude Production Operations**
+020101 Low-Altitude Agricultural and Forestry Production Services
+Description: Refers to flight services provided for agricultural and forestry production operations using low-altitude aircraft, including seedling growth monitoring, fertilization and irrigation, afforestation and grass planting, forest and grass vegetation monitoring, agricultural and forestry pest monitoring, seeding and fertilization, pollination, baiting, agricultural and forestry resource patrol, etc., covering agricultural condition monitoring, plant protection, forest and grass ecological restoration, etc.
+Corresponding National Industry: 5621* General Aviation Production Services; 5629* Other General Aviation Services
+
+020102 Low-Altitude Operational Services
+Description: Refers to diverse operational services provided using low-altitude aircraft in fields such as engineering construction management, factory production, mineral exploration, ecological environment supervision, infrastructure inspection, and traffic operation status monitoring, including hoisting and transportation, surveying and mapping exploration, river and lake reservoir monitoring, safety inspection of transportation, energy, and water conservancy facilities, etc.
+Corresponding National Industry: 5621* General Aviation Production Services; 5629* Other General Aviation Services
+
+**★0202 Low-Altitude Public Services**
+020201 Low-Altitude Urban Governance
+Description: Refers to services provided for social governance using low-altitude aircraft, including police work, urban law enforcement, fishery administration law enforcement, traffic law enforcement, etc.
+Corresponding National Industry: 5621* General Aviation Production Services; 5629* Other General Aviation Services
+
+020202 Low-Altitude Medical Rescue
+Description: Refers to flight services providing rapid response and efficient transportation for medical rescue using low-altitude aircraft, including medical material transportation, patient transfer, on-site first aid, etc.
+Corresponding National Industry: 5621* General Aviation Production Services; 5629* Other General Aviation Services
+
+020203 Low-Altitude Emergency Rescue
+Description: Refers to rescue support services provided for various sudden emergency events using low-altitude aircraft, including fire rescue, on-site reconnaissance, command communication, material delivery, search and rescue, maritime rescue, etc.
+Corresponding National Industry: 5621* General Aviation Production Services; 5629* Other General Aviation Services
+
+020204 Low-Altitude Meteorological Services
+Description: Refers to meteorological services carried out using low-altitude aircraft, including meteorological detection, weather modification, etc.
+Corresponding National Industry: 5621* General Aviation Production Services; 5629* Other General Aviation Services
+
+**★0203 Low-Altitude Transportation**
+020301 Low-Altitude Cargo Transport
+Description: Refers to cargo transportation services provided according to customer needs using low-altitude aircraft, including low-altitude cargo transport in mountainous areas, low-altitude cargo transport to islands, end-of-line logistics distribution, etc.
+Corresponding National Industry: 5621* General Aviation Production Services; 5629* Other General Aviation Services
+
+020302 Low-Altitude Passenger Transport
+Description: Refers to point-to-point air transportation services provided for passengers using low-altitude aircraft, including short-distance transportation, charter flights, etc.
+Corresponding National Industry: 5621* General Aviation Production Services; 5629* Other General Aviation Services
+
+**★0204 Low-Altitude Consumption**
+020401 Low-Altitude Tourism
+Description: Refers to tourism flight services provided for tourists using low-altitude aircraft, including sightseeing tours, etc.
+Corresponding National Industry: 5622 Sightseeing Aviation Services
+
+020402 Low-Altitude Cultural Entertainment
+Description: Refers to diversified cultural entertainment services provided for consumers using low-altitude aircraft, including flight performances, drone shows, aerial photography, aerial advertising, etc.
+Corresponding National Industry: 5621* General Aviation Production Services; 5629* Other General Aviation Services
+
+020403 Low-Altitude Sports
+Description: Refers to sports services provided for sports enthusiasts and athletes using low-altitude aircraft, including flight sports experiences, flight competitions, aeromodeling sports, simulated flight, etc.
+Corresponding National Industry: 5623 Sports Aviation Services; 5629* Other General Aviation Services
+
+**★0205 Other Low-Altitude Operation Services**
+
+**020501 Other Low-Altitude Operation Services**
+Description: Refers to other low-altitude aviation services not listed elsewhere that utilize low-altitude aircraft, including the transportation of low-altitude dangerous goods, biochemical substances, and other operation services.
+Corresponding National Industry: 5629* Other General Aviation Services
+
+**03 Low-Altitude Infrastructure and Information Services (Categories marked with ★ are core industries)**
+
+**★0301 Low-Altitude Infrastructure Construction**
+
+**030101 Construction of Low-Altitude Vertical Take-off and Landing Facilities**
+Description: Refers to the construction of facilities used for the vertical take-off and landing of aircraft in low-altitude aviation activities, including Level 1, Level 2, and Level 3 vertical take-off and landing facilities.
+Corresponding National Industry: 4819* Construction of Other Roads, Tunnels, and Bridges
+
+**030102 Construction of Low-Altitude Flight Management Service Support Facilities**
+Description: Refers to the construction of related flight management service support infrastructure serving low-altitude activities, including communication, navigation, surveillance, and meteorological facilities and equipment for low-altitude use.
+Corresponding National Industry: 4851* Construction of Line Erection and Equipment Engineering; 4910* Electrical Installation
+
+**030103 Construction of Low-Altitude Safety Protection Facilities and Equipment**
+Description: Refers to the construction of facilities and equipment used for low-altitude safety protection, including facilities and supporting equipment for low-altitude detection, identification, jamming, and interception.
+Corresponding National Industry: 4851* Construction of Line Erection and Equipment Engineering; 4910* Electrical Installation
+
+**030104 Construction of Low-Altitude Quality Technology Facilities**
+Description: Refers to the construction of facilities used for verifying the safety standards, metrology, testing, inspection, and quality certification of low-altitude aircraft, including test bases, flight test sites, and pilot-scale platforms.
+Corresponding National Industry: 4819* Construction of Other Roads, Tunnels, and Bridges; 4851* Construction of Line Erection and Equipment Engineering; 4910* Electrical Installation
+
+**030105 Construction of Low-Altitude Intelligent Networked Systems**
+Description: Refers to the construction of facilities and equipment for low-altitude intelligent networked systems, including the installation of intelligent networked systems.
+Corresponding National Industry: 4851* Construction of Line Erection and Equipment Engineering; 4910* Electrical Installation
+
+**0302 Supporting Construction for Low-Altitude Infrastructure**
+
+**030201 Low-Altitude Adaptability Construction of General Airports**
+Description: Refers to the construction of general airports, excluding civil transport airports, specifically undertaking services such as take-off and landing for low-altitude flight activities, including the new construction, reconstruction, and expansion of general airports.
+Corresponding National Industry: 4819* Construction of Other Roads, Tunnels, and Bridges
+
+**030202 Construction of Low-Altitude Sports Venues**
+Description: Refers to the construction of sites and ground facilities, excluding general airports, used for the take-off and landing of low-altitude sports aircraft and aviation sports equipment, including runways, hangars, flight command buildings, flight function areas, and supporting service facilities.
+Corresponding National Industry: 4819* Construction of Other Roads, Tunnels, and Bridges
+
+**0303 Low-Altitude Engineering Technology and Design Services**
+
+**030301 Low-Altitude Engineering Technology and Design Services**
+Description: Refers to services providing technical support for low-altitude infrastructure projects, including low-altitude infrastructure planning and design, project management, project supervision, and project survey.
+Corresponding National Industry: 7481* Engineering Management Services; 7482* Engineering Supervision Services; 7483* Engineering Survey Activities; 7484* Engineering Design Activities; 7492* Professional Design Services
+
+**0304 Low-Altitude Information Technology Services**
+
+**030401 Information Technology Services for Aviation Flight Camps**
+Description: Low-altitude informatization supporting technical services, industry application technology verification, etc.
+
+**030402 Low-Altitude Information Technology Consulting Services**
+Description: Refers to information technology consulting services serving low-altitude operations, including low-altitude information system planning and design consulting, low-altitude informatization project management consulting, and low-altitude data application decision-making consulting.
+Corresponding National Industry: 6560* Information Technology Consulting Services
+
+**030403 Low-Altitude Data-Related Services**
+Description: Refers to services provided via the internet using low-altitude data as the core data resource.
+Corresponding National Industry: 6450* Internet Data Services
+
+**★0305 Low-Altitude Flight Support Activities**
+
+**030501 Low-Altitude Take-off and Landing Facility Services**
+Description: Refers to services provided by low-altitude take-off and landing facilities to low-altitude operating enterprises or passengers, including low-altitude aircraft take-off and landing, parking, and obstacle warning services.
+Corresponding National Industry: 5631* Airports
+
+**030502 Low-Altitude Air Traffic Management and Flight Services**
+Description: Refers to activities related to low-altitude air traffic management and flight services, including air traffic control services, low-altitude flight plan and intelligence services, low-altitude communication, navigation and surveillance services, and low-altitude meteorological support.
+Corresponding National Industry: 5632* Air Traffic Management
+
+**04 Low-Altitude Supporting Industries (Non-core Industry Category)**
+
+**0402 Low-Altitude Equipment Inspection Services**
+
+**040201 Low-Altitude Equipment Inspection Services**
+Description: Refers to quality inspection services for various types of low-altitude aircraft, infrastructure, and equipment, including structural and material inspection of low-altitude aircraft, flight performance and safety testing, environmental adaptability testing, and service performance testing of low-altitude infrastructure.
+Corresponding National Industry: 7452* Inspection Services; 7455* Certification and Accreditation Services; 7459* Other Quality Inspection Technical Services
+
+**0403 Low-Altitude Industrial Product Design Services**
+
+**040301 Low-Altitude Industrial Product Design Services**
+Description: Refers to the design of low-altitude industrial products and production processes independent of manufacturing enterprises, including complete aircraft design of low-altitude aircraft, design of key components, design of infrastructure and equipment, and material and industrial innovation.
+Corresponding National Industry: 7491* Industrial Design Services
+
+**0404 Low-Altitude Loading, Unloading, and Handling Services**
+
+**040402 Low-Altitude Loading, Unloading, and Handling Services**
+Description: Low-altitude logistics supporting ground warehousing services, etc.
+
+**0405 Low-Altitude Education and Professional Skills Training**
+
+**040501 Low-Altitude Education and Professional Skills Training**
+Description: Refers to education and professional skills training conducted around the low-altitude economy, including junior college education services, undergraduate education services, graduate education services, as well as training, continuing education, and vocational skills training for professional and technical personnel related to low-altitude aircraft manufacturing and maintenance, facility and equipment operation support, and low-altitude flight management service support.
+Corresponding National Industry: 7269* Other Human Resources Services; 8336* Secondary Vocational School Education; 8341* General Higher Education; 8391* Vocational Skills Training
+
+**0406 Low-Altitude Financial Services**
+
+**040601 Low-Altitude Financial Services**
+Description: Refers to investment and financing services conducted for the low-altitude economy, including low-altitude industry fund investment services, equity financing services for low-altitude business entities, and bond financing services for low-altitude business entities.
+Corresponding National Industry: 6731* Venture Capital Funds; 6732* Angel Investment; 6739* Other Non-Publicly Offered Securities Investment Funds; 6621* Commercial Banking Services; 6622* Policy Banking Services; 6631* Financial Leasing Services; 6720* Publicly Offered Securities Investment Funds
+
+**0407 Low-Altitude Insurance Services**
+
+**040701 Low-Altitude Personal Insurance**
+Description: Refers to low-altitude insurance services with human life and body as the subject matter of insurance, including insurance for flight personnel, passenger insurance, and insurance for low-altitude operations personnel.
+Corresponding National Industry: 6814* Accident and Health Insurance
+
+**040703 Other Low-Altitude Insurance Services**
+Description: Refers to other low-altitude-related insurance activities, including reinsurance, insurance intermediary services, and insurance-related services.
+Corresponding National Industry: 6830* Reinsurance; 6851* Insurance Brokerage Services; 6852* Insurance Agency Services; 6870* Insurance Regulatory Services; 6890* Other Insurance Activities
+
+**0408 Low-Altitude Exhibition Services**
+
+**040801 Low-Altitude Exhibition Services**
+Description: Refers to exhibition services related to the low-altitude economy, including exhibition and display services for low-altitude aircraft and infrastructure, entertainment and consumption experience display services, and forum and conference services.
+Corresponding National Industry: 7281* Science and Technology Exhibition Services; 7289* Other Meetings and Exhibitions

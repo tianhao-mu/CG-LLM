@@ -1,0 +1,228 @@
+**Regulations for the Operation of Light and Small Unmanned Aircraft (Trial Implementation)**
+
+**2** **Table of Contents**
+
+1. Purpose....................................................................................... 3
+2. Scope of Application and Classification................................... 3
+3. Definitions................................................................................... 5
+4. Duties and Authority of the Pilot-in-Command of Civil Unmanned Aircraft........................................ 7
+5. Qualification Requirements for Civil Unmanned Aircraft Pilots................................................ 8
+6. Instructions for Use of Civil Unmanned Aircraft................................................ 8
+7. Prohibition of Careless or Reckless Operations................................................ 9
+8. Limitations on Alcohol and Drug Intake................................................ 9
+9. Pre-flight Preparation....................................................... 9
+10. Restricted Areas........................................................................... 10
+11. Visual Line of Sight (VLOS) Operations....................................................... 10
+12. Beyond Visual Line of Sight (BVLOS) Operations..................................................... 10
+13. Instrument, Equipment, and Identification Requirements for Civil Unmanned Aircraft Operations................................................ 11
+14. Management Methods........................................................................... 12
+15. Required Conditions for Unmanned Aircraft Cloud Service Providers........................................ 13
+16. Operational Requirements for Agricultural Plant Protection Unmanned Aircraft....................................................... 14
+17. Operational Requirements for Unmanned Airships....................................................... 16
+18. Repeal and Entry into Force..................................................... 17
+
+**1. Purpose**
+
+In recent years, the production and application of civil unmanned aircraft have flourished both domestically and internationally. In particular, the number of low-altitude, low-speed, micro, light, and small unmanned aircraft has increased rapidly, accounting for the vast majority of civil unmanned aircraft. To regulate the operation of such civil unmanned aircraft, this Advisory Circular is issued pursuant to CCAR-91.
+
+**2. Scope of Application and Classification**
+
+The scope of application of this Advisory Circular includes:
+
+2.1 Unmanned aircraft that can be operated within or beyond visual line of sight, with an empty weight less than or equal to 116 kilograms, a maximum takeoff weight not exceeding 150 kilograms, and a calibrated airspeed not exceeding 100 kilometers per hour;
+
+2.2 Plant protection unmanned aircraft with a maximum takeoff weight not exceeding 5700 kilograms and a height from the spray target surface not exceeding 15 meters;
+
+2.3 Unmanned airships with an inflation volume of less than 4600 cubic meters;
+
+2.4 Applicable classification for unmanned aircraft operation management:
+
+| Classification | Empty Weight (kg) | Maximum Takeoff Weight (kg) |
+| :--- | :--- | :--- |
+| I | 0 < W ≤ 1.5 | |
+| II | 1.5 < W ≤ 4 | 1.5 < W ≤ 7 |
+| III | 4 < W ≤ 15 | 7 < W ≤ 25 |
+| IV | 15 < W ≤ 116 | 25 < W ≤ 150 |
+| V | Plant Protection Unmanned Aircraft | |
+| VI | Unmanned Airships | |
+| VII | Category I and II Unmanned Aircraft capable of Beyond Visual Line of Sight operations beyond 100 meters | |
+
+Note 1: In actual operations, if there is overlap between Categories I, II, III, and IV, the classification with the higher requirements shall apply.
+Note 2: For unmanned aircraft operating in tandem, parallel, or formation, classification shall be based on the total weight.
+Note 3: If local governments (e.g., local public security departments) stipulate weight limits for Category I and II unmanned aircraft that are lower than those specified in this table, the specific requirements of the local government shall prevail.
+
+2.5 Users of Category I unmanned aircraft shall use the unmanned aircraft safely to avoid causing harm to others and are not required to comply with the subsequent provisions of this Advisory Circular.
+
+2.6 This Advisory Circular does not apply to radio-controlled model aircraft. However, when a model aircraft uses an autopilot, command and control data link, or autonomous flight equipment, it shall be managed in accordance with this Advisory Circular.
+
+2.7 This Advisory Circular does not apply to the operation of unmanned aircraft in isolated spaces such as indoors or within netted enclosures. However, when such locations have assembled crowds, the operator shall take measures to ensure personnel safety.
+
+**3. Definitions**
+
+3.1 Unmanned Aircraft (UA) is an aircraft managed by a control station (including remote piloting or autonomous flight), also known as a Remotely Piloted Aircraft (RPA).
+
+3.2 Unmanned Aircraft System (UAS), also known as a Remotely Piloted Aircraft System (RPAS), refers to a system composed of the unmanned aircraft, the associated control station(s), the required command and control data link(s), and any other components as specified by the approved type design.
+
+3.3 Unmanned Aircraft System Pilot is a person designated by the operator who bears essential responsibility for the operation of the unmanned aircraft and manipulates the aircraft during flight.
+
+3.4 Pilot-in-Command of an Unmanned Aircraft System is the pilot responsible for the operation and safety of the entire unmanned aircraft system during the system's operating time.
+
+3.5 Unmanned Aircraft Observer is a trained person designated by the operator who assists the unmanned aircraft pilot in conducting safe flight by visually observing the unmanned aircraft.
+
+3.6 Operator refers to an individual, organization, or enterprise that engages or intends to engage in aircraft operation.
+
+3.7 Control Station (also referred to as Remote Control Station, Ground Station) is a component of the unmanned aircraft system, including the equipment used to manipulate the unmanned aircraft.
+
+3.8 Command and Control Data Link (C2) refers to the data link between the unmanned aircraft and the control station for the purpose of flight management.
+
+3.9 Visual Line of Sight (VLOS) Operations is an operational method where the unmanned aircraft pilot or observer maintains direct visual contact with the unmanned aircraft. The aircraft is within the pilot's or observer's visual line of sight, within a radius of 500 meters and a relative altitude below 120 meters.
+
+3.10 Beyond Visual Line of Sight (BVLOS) Operations refers to the operation of an unmanned aircraft beyond the visual line of sight.
+
+3.11 Integrated Airspace refers to airspace where other aircraft operate simultaneously.
+
+3.12 Segregated Airspace refers to airspace specifically allocated for the operation of unmanned aircraft systems, mitigating collision risk by restricting the entry of other aircraft.
+
+3.13 Populated Area refers to areas such as towns, villages, busy roads, or large open-air gathering places.
+
+3.14 Sensitive Area refers to areas and their surroundings critical to national security, such as military sites, nuclear power plants, and administrative centers, or areas temporarily designated by local governments.
+
+3.15 Airport Obstacle Limitation Surface, also known as Airport Clear Zone, refers to the spatial extent delineated according to the requirements of the civil airport obstacle limitation surface chart to ensure the safety of aircraft takeoff, flight, and landing.
+
+3.16 Empty Weight refers to the weight of the unmanned aircraft excluding payload and fuel. This weight includes solid devices such as fuel containers and batteries.
+
+3.17 Unmanned Aircraft Cloud System (hereinafter referred to as UA Cloud) refers to a dynamic database system for the operation of light and small civil unmanned aircraft. It is used to provide navigation services, meteorological services, etc., to unmanned aircraft users and to conduct real-time monitoring of civil unmanned aircraft operational data (including operational information, position, altitude, and speed). Unmanned aircraft connected to the system shall upload flight data in real-time. The UA Cloud system shall have an alert function for unmanned aircraft intruding into electronic fences.
+
+3.18 Electronic Fence refers to a hardware and software system that delineates a specific area within the corresponding electronic geographic range, in coordination with the flight control system, to ensure area security by preventing aircraft from intruding into a specific area.
+
+3.19 Active Feedback System refers to a system where the operator actively transmits the aircraft's operational information to a monitoring system.
+
+3.20 Passive Feedback System refers to a system where the aircraft is monitored from the ground by means such as radar, ADS-B system, or BeiDou. This feedback information does not pass through the operator.
+
+**4. Duties and Authority of the Pilot-in-Command of Civil Unmanned Aircraft**
+
+4.1 The Pilot-in-Command of a civil unmanned aircraft is directly responsible for the operation of the civil unmanned aircraft and has the final decision-making authority.
+
+4.1.1 In the event of an emergency situation during flight:
+a. The Pilot-in-Command must take emergency measures appropriate to the circumstances.
+b. When encountering an emergency situation requiring immediate action during flight, the Pilot-in-Command may deviate from any provision of this Advisory Circular to the extent necessary to ensure the safety of persons on the ground.
+
+4.1.2 If, in an emergency situation endangering the safety of persons on the ground, it is necessary to take measures that violate local regulations or procedures, the Pilot-in-Command must notify the relevant local authorities without delay.
+
+4.2 The Pilot-in-Command must be responsible for notifying the nearest civil aviation and relevant authorities of any aircraft accident resulting in serious injury or death to persons, or substantial damage to ground property, using the most expeditious method available.
+
+**5. Qualification Requirements for Civil Unmanned Aircraft Pilots**
+
+Civil unmanned aircraft pilots shall, according to the classification level of the civil unmanned aircraft they pilot, comply with the requirements regarding licenses, certificates, ratings, training, examinations, checks, and aeronautical experience stipulated in the Advisory Circular "Interim Provisions on the Management of Civil Unmanned Aircraft System Pilots" (AC-61-FS-2013-20), and operate in accordance with this Advisory Circular.
+
+**6. Instructions for Use of Civil Unmanned Aircraft**
+
+6.1 The instructions for use of a civil unmanned aircraft shall be in a language and script that can be correctly understood by the Pilot-in-Command, pilot, and observer.
+
+6.2 The instructions for use of Category V civil unmanned aircraft shall include the corresponding requirements and specifications for agricultural and forestry plant protection.
+
+**7. Prohibition of Careless or Reckless Operations**
+
+No person shall operate a civil unmanned aircraft in a careless or reckless manner so as to endanger the life or property of others.
+
+**8. Limitations on Alcohol and Drug Intake**
+
+A civil unmanned aircraft pilot shall not operate the unmanned aircraft within 8 hours after consuming any alcoholic beverage, while under the influence of alcohol, or while under the influence of any drug that impairs their ability to work and affects flight safety.
+
+9. Pre-flight Preparation
+Before commencing a flight, the pilot-in-command shall:
+9.1 Understand the meteorological conditions limiting the mission execution area;
+9.2 Determine that the operating site meets the conditions specified in the unmanned aircraft operating manual;
+9.3 Inspect the condition of each unmanned aircraft component, fuel or battery reserves, communication link signals, etc., to ensure they meet operational requirements. For users of an unmanned aircraft cloud system, confirm whether the system is connected to the unmanned aircraft cloud;
+9.4 Develop an emergency response plan, which shall include, among other things, the location of emergency landing sites.
+
+10. Restricted Areas
+The pilot-in-command shall ensure that the operation of the unmanned aircraft complies with the requirements of relevant authorities and avoids entering restricted areas:
+10.1 For users of an unmanned aircraft cloud system, comply with the restrictions of that system;
+10.2 For users not connected to an unmanned aircraft cloud system, ascertain the delineation of restricted areas from relevant authorities. Do not breach airport obstacle limitation surfaces, flight prohibited areas, unauthorized restricted areas, or danger areas.
+
+11. Visual Line of Sight (VLOS) Operations
+11.1 Must be conducted within the visual line of sight of the pilot or visual observer;
+11.2 Must be conducted during daylight hours;
+11.3 Must yield the right-of-way to other aircraft.
+
+12. Beyond Visual Line of Sight (BVLOS) Operations
+12.1 Must yield the right-of-way to manned aircraft;
+12.2 When flight operations endanger other airspace users, persons or property on the ground, or cannot continue in accordance with the requirements of this Advisory Circular, flight activities shall be immediately ceased;
+12.3 The pilot must be able to control the unmanned aircraft at all times. For unmanned aircraft using autonomous modes, the unmanned aircraft pilot must be able to override at all times.
+12.3.1 In the event of a loss of control of the unmanned aircraft, the pilot-in-command shall execute the corresponding contingency plan, including:
+a. Procedures for emergency recovery of the unmanned aircraft;
+b. For users connected to an unmanned aircraft cloud system, report the relevant situation within the system;
+c. For users not connected to an unmanned aircraft cloud system, procedures for contacting the relevant air traffic service unit and reporting the list of responsible persons following the above procedures.
+
+13. Instrument, Equipment, and Identification Requirements for Civil Unmanned Aircraft Operations
+13.1 Possess an effective air-to-ground Command and Control (C2) link;
+13.2 The ground station or control equipment shall have instruments displaying real-time information such as the position, altitude, and speed of the unmanned aircraft;
+13.3 A flight data recording system for recording, replaying, and analyzing the flight process, with data information retained for at least three months (applicable to Categories III, IV, VI, and VII);
+13.4 For users connected to an unmanned aircraft cloud system, comply with the interface specifications of the unmanned aircraft cloud;
+13.5 For users not connected to an unmanned aircraft cloud system, the unmanned aircraft airframe must have clear identification indicating the model, serial number, owner, contact information, etc., of the unmanned aircraft, to facilitate rapid identification of the owner or operator in the event of a crash.
+
+14. Management Methods
+Civil unmanned aircraft are diverse in classification and operational types, and the airspace they use is far broader than that for manned aircraft. Therefore, it is necessary to implement classified management. Based on the current maturity of unmanned aircraft technology, the following operational management is implemented for light and small civil unmanned aircraft.
+
+14.1 Operational Management of Civil Unmanned Aircraft
+14.1.1 Electronic Fencing
+a. For Categories III, IV, VI, and VII unmanned aircraft, electronic fencing shall be installed and used.
+b. For Categories II and V unmanned aircraft operating in key areas and below airport obstacle limitation surfaces, electronic fencing shall be installed and used.
+14.1.2 Civil Unmanned Aircraft Connected to the Unmanned Aircraft Cloud
+a. For Categories II and V civil unmanned aircraft used in key areas and below airport obstacle limitation surfaces, they shall be connected to the unmanned aircraft cloud, or only the position information of their ground control equipment shall be connected to the unmanned aircraft cloud, with a reporting frequency of at least once per minute.
+b. For Categories III, IV, VI, and VII civil unmanned aircraft, they shall be connected to the unmanned aircraft cloud, with a reporting frequency of at least once per second in densely populated areas. In non-densely populated areas, the reporting frequency shall be at least once every 30 seconds.
+c. For Category IV civil unmanned aircraft, add a passive feedback system.
+14.1.3 Civil Unmanned Aircraft Not Connected to the Unmanned Aircraft Cloud
+Before operation, an application must be submitted to the control authority in advance, and effective surveillance means must be provided.
+
+14.2 Management of Civil Unmanned Aircraft Operators
+According to the provisions of the Civil Aviation Law, unmanned aircraft operators shall purchase third-party liability insurance for ground damage for their unmanned aircraft.
+
+15. Conditions Required for Unmanned Aircraft Cloud Providers
+15.1 Unmanned aircraft cloud providers must meet the following conditions:
+15.1.1 Have established a dedicated organizational structure;
+15.1.2 Have established a quality management system and a safety management system for the unmanned aircraft cloud system;
+15.1.3 Have established databases for civil unmanned aircraft pilots, operators, and unmanned aircraft operational dynamics, enabling clear management and statistics of certified personnel and monitoring of operational status;
+15.1.4 Have established contact with relevant control authorities and airport authorities, providing them with data input interfaces, and providing users with airspace application information services;
+15.1.5 Have established data sharing mechanisms with relevant authorities and key data sharing mechanisms with other unmanned aircraft cloud providers;
+15.1.6 Comply with laws and regulations issued by local People's Congresses and local governments, and adhere to notices and no-fly requirements issued by the military to ensure national security;
+15.1.7 Have obtained trial operation approval from the Administration.
+
+15.2 Providers shall regularly update and expand the system's capacity to ensure convenient use, reliable data, low latency, and real-time effective flight areas for the civil unmanned aircraft operators connected to it.
+15.3 Providers shall submit a report to the Administration every six months, including the number of aircraft connected to the unmanned aircraft cloud system, the number of operators, technological progress, difficulties and problems encountered, accidents and incidents, etc.
+
+16. Operational Requirements for Agricultural Plant Protection Unmanned Aircraft
+16.1 Agricultural plant protection operational flight refers to unmanned aircraft flights conducting the following:
+16.1.1 Spraying pesticides;
+16.1.2 Spraying any other substances for crop nutrients, soil treatment, crop reproduction, or pest control;
+16.1.3 Engaging in spraying tasks directly affecting agriculture, horticulture, or forest protection, but excluding the dissemination of live insects.
+16.2 Personnel Requirements
+16.2.1 One or more operation supervisors designated by the operator. This operation supervisor shall hold a civil unmanned aircraft pilot certificate with the appropriate rating and have received training in the following knowledge and skills or possess corresponding experience:
+a. Theoretical Knowledge.
+(1) Work steps to be completed before commencing operational flights, including survey of the operation area;
+(2) Knowledge and essentials for the safe handling of toxic substances and methods for properly disposing of used toxic substance containers;
+(3) Effects and impacts of pesticides and chemicals on plants, animals, and personnel, focusing on substances commonly used in planned operations and precautionary measures to be taken when using toxic substances;
+(4) Main symptoms of poisoning in humans, emergency measures to be taken, and the location of medical facilities;
+(5) Flight performance and operational limitations of the unmanned aircraft used;
+(6) Safe flight and operational procedures.
+b. Flight Skills, completing maneuvers such as takeoff and operational line flight at the maximum takeoff weight of the unmanned aircraft.
+16.2.2 The operation supervisor shall provide the theoretical training, skills training, and assessment specified in 16.2.1 to each person conducting agricultural and forestry spraying operational flights, and clarify their tasks and responsibilities in the operational flight.
+16.2.3 The operation supervisor is responsible for the agricultural and forestry spraying operational flight. Other operational personnel shall carry out operational tasks under the leadership of the operation supervisor.
+16.2.4 Personnel conducting independent spraying operations, or personnel conducting operations at heights exceeding 15 meters, shall hold a civil unmanned aircraft pilot certificate.
+16.3 Spraying Restrictions
+When conducting spraying operations, appropriate measures shall be taken to avoid harm to persons and property on the ground from the sprayed substances.
+16.4 Spraying Record Retention
+Operators conducting agricultural and forestry spraying operations shall maintain records at their principal operating base concerning the following:
+16.4.1 Name and address of the service recipient;
+16.4.2 Date of service;
+16.4.3 Quantity and name of the substance sprayed during each operational flight;
+16.4.4 Name, contact information, and certificate number (if applicable) of the pilot conducting each agricultural and forestry spraying operational flight mission, and the date of passing the knowledge and skills check.
+
+17. Operational Requirements for Unmanned Airships
+17.1 Flight in clouds is prohibited. When operating below clouds, the vertical distance from clouds shall not be less than 120 meters.
+17.2 When there is a crowd near the unmanned airship, it must operate at a distance of not less than 30 meters from the crowd. When a crowd approaches, the horizontal separation between the airship and surrounding non-operating personnel shall not be less than 10 meters, and the vertical separation shall not be less than 10 meters.
+17.3 Unless approved by the Administration, flammable gases such as hydrogen shall not be used.
+
+18. Repeal and Effectiveness
+This Advisory Circular shall take effect from the date of issuance. By December 31, 2016, Categories III, IV, V, VI, and VII unmanned aircraft shall all comply with the requirements of this Advisory Circular; Category II unmanned aircraft operating in Beijing, Shanghai, Guangzhou, and Shenzhen shall also comply with the requirements of this Advisory Circular. By December 31, 2017, all applicable unmanned aircraft shall comply with the requirements of this Advisory Circular. When other laws and regulations are issued and take effect, the parts of this Advisory Circular that conflict with their content shall automatically become invalid. The Flight Standards Department is responsible for revising this Advisory Circular in a timely manner based on changes in laws and regulations, technological advancements, social needs, etc.

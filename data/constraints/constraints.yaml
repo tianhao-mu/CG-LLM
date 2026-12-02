@@ -1,0 +1,190 @@
+# Machine-checkable constraint table compiled from the regulatory corpus.
+#
+# Every entry is grounded in a clause of the corpus. `articles` uses the
+# article ids produced by src/rag/articles.py (<DOC_ID>:<article number>), so
+# the same ids serve as gold relevance labels in the retrieval evaluation.
+#
+# `effect` values:
+#   REJECT  - non-remediable at review time
+#   MODIFY  - approvable once the stated condition/modification is applied
+# Several checks yield REJECT when a fact is explicitly negative and MODIFY
+# when the fact is simply not stated (application incomplete, Art. 27).
+#
+# Items marked `basis: local_policy` are reviewer-side operating policies
+# derived from the cited articles; the paper must report them as such.
+
+version: "2026-10-19"
+
+constraints:
+  - id: C01_REAL_NAME
+    name: Real-name registration of the aircraft
+    check: real_name
+    effect: {explicit_negative: REJECT, not_stated: MODIFY}
+    articles: ["IR-2023:10"]
+    basis: regulation
+    quote_zh: "民用无人驾驶航空器所有者应当依法进行实名登记"
+    quote_en: "Owners of civil unmanned aircraft shall conduct real-name registration in accordance with the law."
+    condition_text: "Provide proof of real-name registration of the aircraft."
+
+  - id: C02_OPERATION_CERTIFICATE
+    name: Operation Certificate for non-micro operations
+    check: operation_certificate
+    effect: {explicit_negative: REJECT, not_stated: MODIFY}
+    articles: ["IR-2023:11"]
+    basis: regulation
+    quote_zh: "使用除微型以外的民用无人驾驶航空器从事飞行活动的单位应当具备下列条件，并向国务院民用航空主管部门或者地区民用航空管理机构（以下统称民用航空管理部门）申请取得民用无人驾驶航空器运营合格证"
+    quote_en: "Entities using civil unmanned aircraft other than micro unmanned aircraft for flight activities shall ... apply ... for a Civil Unmanned Aircraft Operation Certificate"
+    exemption: "Routine agricultural operations with MTOW <= 150 kg (Art. 11, para. 3)."
+    condition_text: "Provide the Civil UA Operation Certificate."
+
+  - id: C03_LIABILITY_INSURANCE
+    name: Liability insurance
+    check: insurance
+    effect: {explicit_negative: REJECT, not_stated: MODIFY}
+    articles: ["IR-2023:12"]
+    basis: regulation
+    quote_zh: "使用民用无人驾驶航空器从事经营性飞行活动，以及使用小型、中型、大型民用无人驾驶航空器从事非经营性飞行活动，应当依法投保责任保险。"
+    quote_en: "Entities using civil unmanned aircraft for commercial flight activities, and entities using small, medium, and large civil unmanned aircraft for non-commercial flight activities, shall purchase liability insurance in accordance with the law."
+    condition_text: "Provide proof of third-party liability insurance."
+
+  - id: C04_PILOT_LICENSE
+    name: Remote pilot licence for small/medium/large UA
+    check: pilot_license
+    effect: {explicit_negative: REJECT, not_stated: MODIFY}
+    articles: ["IR-2023:16", "IR-2023:17"]
+    basis: regulation
+    quote_zh: "操控小型、中型、大型民用无人驾驶航空器飞行的人员应当具备下列条件，并向国务院民用航空主管部门申请取得相应民用无人驾驶航空器操控员（以下简称操控员）执照"
+    quote_en: "Personnel who operate small, medium, and large civil unmanned aircraft for flight shall ... apply ... for a corresponding Civil Unmanned Aircraft Operator License"
+    exemption: "Routine agricultural operations require the manufacturer-issued operating certificate instead (Art. 16, para. 2)."
+    condition_text: "Provide the remote pilot licence (or agricultural operating certificate)."
+
+  - id: C05_AIRWORTHINESS
+    name: Airworthiness certificate for medium/large UA
+    check: airworthiness
+    effect: {explicit_negative: REJECT, not_stated: MODIFY}
+    articles: ["IR-2023:8"]
+    basis: regulation
+    quote_zh: "从事中型、大型民用无人驾驶航空器系统的设计、生产、进口、飞行和维修活动，应当依法向国务院民用航空主管部门申请取得适航许可。"
+    quote_en: "Entities engaging in the design, production, import, flight, and maintenance of medium and large civil unmanned aircraft systems shall apply to the competent civil aviation authority of the State Council for an airworthiness certificate in accordance with the law."
+    condition_text: "Provide the airworthiness certificate."
+
+  - id: C06_ALTITUDE_CEILING
+    name: Altitude ceiling for routine operations
+    check: altitude
+    effect: {within_margin: MODIFY, beyond_margin: REJECT}
+    params: {ceiling_m: 120, modify_margin_m: 30, min_band_m: 20, micro_ceiling_m: 50}
+    articles: ["IR-2023:19", "IR-2023:22", "IR-2023:62"]
+    basis: local_policy
+    quote_zh: "真高120米以上空域……应当划设为管制空域"
+    quote_en: "Airspace above 120 meters above ground level ... shall be designated as controlled airspace"
+    condition_text: "Cap the operating altitude at 120 m true altitude."
+
+  - id: C07_FILING_DEADLINE
+    name: Application filing deadline
+    check: filing
+    effect: {violation: REJECT}
+    params: {routine_deadline_hour: 12, emergency_lead_min: 30}
+    articles: ["IR-2023:26", "IR-2023:29"]
+    basis: regulation
+    quote_zh: "组织无人驾驶航空器飞行活动的单位或者个人应当在拟飞行前1日12时前向空中交通管理机构提出飞行活动申请。"
+    quote_en: "the unit or individual organizing unmanned aircraft flight activities shall submit a flight activity application to the air traffic management authority before 12:00 on the day prior to the intended flight."
+
+  - id: C08_NIGHT_LIGHTING
+    name: Lighting for night operations
+    check: night_lighting
+    effect: {violation: MODIFY}
+    params: {night_start_hour: 19, night_end_hour: 6}
+    articles: ["IR-2023:32"]
+    basis: regulation
+    quote_zh: "在夜间或者低能见度气象条件下飞行的，应当开启灯光系统并确保其处于良好工作状态"
+    quote_en: "When flying at night or under low-visibility meteorological conditions, activate the lighting system and ensure it is in good working condition"
+    condition_text: "Equip and activate an anti-collision lighting system for the night portion."
+
+  - id: C09_BVLOS_AWARENESS
+    name: Traffic awareness for BVLOS operations
+    check: bvlos
+    effect: {violation: MODIFY}
+    articles: ["IR-2023:32"]
+    basis: regulation
+    quote_zh: "实施超视距飞行的，应当掌握飞行空域内其他航空器的飞行动态，采取避免相撞的措施"
+    quote_en: "When conducting beyond visual line-of-sight flights, be aware of the flight dynamics of other aircraft within the flight airspace and take measures to avoid collisions"
+    condition_text: "Demonstrate traffic-awareness / detect-and-avoid capability for the BVLOS segment."
+
+  - id: C10_PROHIBITED_ACTIVITY
+    name: Prohibited activities
+    check: prohibited_activity
+    effect: {violation: REJECT}
+    articles: ["IR-2023:34"]
+    basis: regulation
+    quote_zh: "禁止利用无人驾驶航空器实施下列行为：（一）违法拍摄军事设施、军工设施或者其他涉密场所"
+    quote_en: "The following acts using unmanned aircraft are prohibited: (1) Illegally photographing military facilities, military industrial facilities, or other classified locations"
+
+  - id: C11_RESTRICTED_ZONE
+    name: Prohibited, sensitive and airport controlled airspace
+    check: geofence_restricted
+    effect: {violation: REJECT}
+    articles: ["IR-2023:19"]
+    basis: regulation
+    quote_zh: "未经空中交通管理机构批准，不得在管制空域内实施无人驾驶航空器飞行活动。"
+    quote_en: "Without the approval of the air traffic management authority, unmanned aircraft flight activities shall not be conducted within controlled airspace."
+    exemption: "Inspection, survey and calibration missions inside a civil airport control zone (Art. 31(4))."
+
+  - id: C12_INFRASTRUCTURE_ZONE
+    name: Public infrastructure protection areas
+    check: geofence_infrastructure
+    effect: {violation: REJECT}
+    articles: ["IR-2023:19"]
+    basis: regulation
+    quote_zh: "发电厂、变电站、加油（气）站、供水厂、公共交通枢纽、航电枢纽、重大水利设施、港口、高速公路、铁路电气化线路等公共基础设施以及周边一定范围的区域和饮用水水源保护区"
+    quote_en: "Public infrastructure such as power plants, substations, gas (oil) stations, water supply plants, public transportation hubs, navigation and power hubs, major water conservancy facilities, ports, highways, railway electrification lines, and a certain surrounding area"
+    exemption: "Inspection of the protected infrastructure itself by its operator (local policy)."
+
+  - id: C13_TEMPORARY_CONTROLLED
+    name: Temporarily added controlled airspace
+    check: geofence_temporary
+    effect: {resolvable: MODIFY, unresolvable: REJECT}
+    articles: ["IR-2023:20"]
+    basis: regulation
+    quote_zh: "遇有特殊情况，可以临时增加管制空域，由空中交通管理机构按照国家有关规定确定有关空域的水平、垂直范围和使用时间。"
+    quote_en: "Under special circumstances, controlled airspace may be temporarily added. The air traffic management authority shall determine the horizontal and vertical extents and the time of use of the relevant airspace"
+    condition_text: "Reschedule the operation outside the active period of the temporary controlled airspace."
+
+  - id: C14_SEPARATION_SEVERE
+    name: Volume intersection with an approved operation
+    check: separation_severe
+    effect: {violation: REJECT}
+    articles: ["IR-2023:32"]
+    basis: local_policy
+    quote_zh: "按照国家空中交通管理领导机构的规定保持必要的安全间隔"
+    quote_en: "Maintain the necessary safety separation in accordance with the provisions of the state air traffic management leading body"
+
+  - id: C15_SEPARATION_MINOR
+    name: Separation infringement or proximity advisory
+    check: separation_minor
+    effect: {resolvable: MODIFY, unresolvable: REJECT}
+    articles: ["IR-2023:32"]
+    basis: local_policy
+    quote_zh: "按照国家空中交通管理领导机构的规定保持必要的安全间隔"
+    quote_en: "Maintain the necessary safety separation in accordance with the provisions of the state air traffic management leading body"
+    condition_text: "Adjust the time window or altitude band to restore separation."
+
+  - id: C16_SURVEY_QUALIFICATION
+    name: Surveying and mapping qualification
+    check: survey_qualification
+    effect: {explicit_negative: REJECT, not_stated: MODIFY}
+    articles: ["IR-2023:35"]
+    basis: regulation
+    quote_zh: "使用民用无人驾驶航空器从事测绘活动的单位依法取得测绘资质证书后，方可从事测绘活动。"
+    quote_en: "Units using civil unmanned aircraft for surveying and mapping activities may conduct such activities only after lawfully obtaining a surveying and mapping qualification certificate."
+    condition_text: "Provide the surveying and mapping qualification certificate."
+
+# Separation minima used by the separation engine (local policy, Art. 32(4)).
+separation_minima:
+  horizontal_m: 50
+  vertical_m: 30
+  temporal_min: 10
+  advisory_factor: 2.0
+  critical_overlap_ratio: 0.5
+
+# Articles that justify an approval when no constraint is triggered.
+approval_articles: ["IR-2023:19", "IR-2023:26"]

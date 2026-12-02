@@ -1,0 +1,7 @@
+method,n,committed,arranged,arranged_pct,modified,rejected,referred,conditional,independently_invalid,policy_invalid
+policy_sensitive_authorization,240,154,154,64.167,52,86,0,0,0,0
+current_glm_fields_joint,240,154,154,64.167,52,86,0,0,0,0
+reference_fields,240,154,154,64.167,52,86,0,0,0,0
+strong_regex,240,154,154,64.167,52,86,0,0,0,0
+glm,240,154,154,64.167,52,86,0,0,0,0
+grounded_glm,240,154,154,64.167,52,86,0,0,0,0

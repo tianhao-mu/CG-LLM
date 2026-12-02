@@ -1,0 +1,8 @@
+# Optional: large-model reference on every 4th test case (cost control).
+extends: main.yaml
+name: large_reference
+models: [deepseek-v4-pro]
+methods: [llm_rules_rag, react, cgllm]
+subsample_stride: 4
+repeats: 1
+workers: 4

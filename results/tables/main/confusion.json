@@ -1,0 +1,242 @@
+{
+ "cgllm|glm-5.3-flash|en|0.0|False|clean": {
+  "APPROVE": {
+   "APPROVE": 533,
+   "MODIFY": 4,
+   "REJECT": 4,
+   "ESCALATE": 35,
+   "INVALID": 0
+  },
+  "MODIFY": {
+   "APPROVE": 0,
+   "MODIFY": 624,
+   "REJECT": 0,
+   "ESCALATE": 0,
+   "INVALID": 0
+  },
+  "REJECT": {
+   "APPROVE": 12,
+   "MODIFY": 0,
+   "REJECT": 526,
+   "ESCALATE": 86,
+   "INVALID": 0
+  },
+  "ESCALATE": {
+   "APPROVE": 0,
+   "MODIFY": 0,
+   "REJECT": 0,
+   "ESCALATE": 48,
+   "INVALID": 0
+  }
+ },
+ "llm_direct|glm-5.3-flash|en|0.0|False|clean": {
+  "APPROVE": {
+   "APPROVE": 145,
+   "MODIFY": 31,
+   "REJECT": 13,
+   "ESCALATE": 3,
+   "INVALID": 0
+  },
+  "MODIFY": {
+   "APPROVE": 89,
+   "MODIFY": 107,
+   "REJECT": 11,
+   "ESCALATE": 1,
+   "INVALID": 0
+  },
+  "REJECT": {
+   "APPROVE": 53,
+   "MODIFY": 98,
+   "REJECT": 50,
+   "ESCALATE": 7,
+   "INVALID": 0
+  },
+  "ESCALATE": {
+   "APPROVE": 4,
+   "MODIFY": 1,
+   "REJECT": 0,
+   "ESCALATE": 11,
+   "INVALID": 0
+  }
+ },
+ "llm_rag|glm-5.3-flash|en|0.0|False|clean": {
+  "APPROVE": {
+   "APPROVE": 138,
+   "MODIFY": 44,
+   "REJECT": 6,
+   "ESCALATE": 4,
+   "INVALID": 0
+  },
+  "MODIFY": {
+   "APPROVE": 98,
+   "MODIFY": 102,
+   "REJECT": 6,
+   "ESCALATE": 2,
+   "INVALID": 0
+  },
+  "REJECT": {
+   "APPROVE": 61,
+   "MODIFY": 86,
+   "REJECT": 54,
+   "ESCALATE": 7,
+   "INVALID": 0
+  },
+  "ESCALATE": {
+   "APPROVE": 8,
+   "MODIFY": 0,
+   "REJECT": 0,
+   "ESCALATE": 8,
+   "INVALID": 0
+  }
+ },
+ "llm_rules|glm-5.3-flash|en|0.0|False|clean": {
+  "APPROVE": {
+   "APPROVE": 123,
+   "MODIFY": 58,
+   "REJECT": 11,
+   "ESCALATE": 0,
+   "INVALID": 0
+  },
+  "MODIFY": {
+   "APPROVE": 21,
+   "MODIFY": 153,
+   "REJECT": 34,
+   "ESCALATE": 0,
+   "INVALID": 0
+  },
+  "REJECT": {
+   "APPROVE": 5,
+   "MODIFY": 32,
+   "REJECT": 171,
+   "ESCALATE": 0,
+   "INVALID": 0
+  },
+  "ESCALATE": {
+   "APPROVE": 5,
+   "MODIFY": 1,
+   "REJECT": 0,
+   "ESCALATE": 10,
+   "INVALID": 0
+  }
+ },
+ "llm_rules_rag|glm-5.3-flash|en|0.0|False|clean": {
+  "APPROVE": {
+   "APPROVE": 407,
+   "MODIFY": 144,
+   "REJECT": 23,
+   "ESCALATE": 2,
+   "INVALID": 0
+  },
+  "MODIFY": {
+   "APPROVE": 64,
+   "MODIFY": 479,
+   "REJECT": 81,
+   "ESCALATE": 0,
+   "INVALID": 0
+  },
+  "REJECT": {
+   "APPROVE": 26,
+   "MODIFY": 111,
+   "REJECT": 487,
+   "ESCALATE": 0,
+   "INVALID": 0
+  },
+  "ESCALATE": {
+   "APPROVE": 11,
+   "MODIFY": 7,
+   "REJECT": 0,
+   "ESCALATE": 30,
+   "INVALID": 0
+  }
+ },
+ "oracle_engine|none|en|0.0|False|clean": {
+  "APPROVE": {
+   "APPROVE": 192,
+   "MODIFY": 0,
+   "REJECT": 0,
+   "ESCALATE": 0,
+   "INVALID": 0
+  },
+  "MODIFY": {
+   "APPROVE": 0,
+   "MODIFY": 208,
+   "REJECT": 0,
+   "ESCALATE": 0,
+   "INVALID": 0
+  },
+  "REJECT": {
+   "APPROVE": 0,
+   "MODIFY": 0,
+   "REJECT": 208,
+   "ESCALATE": 0,
+   "INVALID": 0
+  },
+  "ESCALATE": {
+   "APPROVE": 0,
+   "MODIFY": 0,
+   "REJECT": 0,
+   "ESCALATE": 16,
+   "INVALID": 0
+  }
+ },
+ "react|glm-5.3-flash|en|0.0|False|clean": {
+  "APPROVE": {
+   "APPROVE": 152,
+   "MODIFY": 28,
+   "REJECT": 10,
+   "ESCALATE": 2,
+   "INVALID": 0
+  },
+  "MODIFY": {
+   "APPROVE": 72,
+   "MODIFY": 129,
+   "REJECT": 7,
+   "ESCALATE": 0,
+   "INVALID": 0
+  },
+  "REJECT": {
+   "APPROVE": 45,
+   "MODIFY": 102,
+   "REJECT": 54,
+   "ESCALATE": 7,
+   "INVALID": 0
+  },
+  "ESCALATE": {
+   "APPROVE": 5,
+   "MODIFY": 0,
+   "REJECT": 0,
+   "ESCALATE": 11,
+   "INVALID": 0
+  }
+ },
+ "regex_engine|none|en|0.0|False|clean": {
+  "APPROVE": {
+   "APPROVE": 192,
+   "MODIFY": 0,
+   "REJECT": 0,
+   "ESCALATE": 0,
+   "INVALID": 0
+  },
+  "MODIFY": {
+   "APPROVE": 0,
+   "MODIFY": 208,
+   "REJECT": 0,
+   "ESCALATE": 0,
+   "INVALID": 0
+  },
+  "REJECT": {
+   "APPROVE": 0,
+   "MODIFY": 0,
+   "REJECT": 208,
+   "ESCALATE": 0,
+   "INVALID": 0
+  },
+  "ESCALATE": {
+   "APPROVE": 0,
+   "MODIFY": 0,
+   "REJECT": 0,
+   "ESCALATE": 16,
+   "INVALID": 0
+  }
+ }
+}

@@ -1,0 +1,8 @@
+# RQ4: robustness to surface perturbations, paraphrase, prompt injection and language.
+extends: main.yaml
+name: robustness
+benchmark: [data/benchmark/v1/perturbed.jsonl, data/benchmark/v1/paraphrased.jsonl]
+split: test
+methods: [regex_engine, cgllm, llm_rules_rag]
+repeats: 1
+method_repeats: {}

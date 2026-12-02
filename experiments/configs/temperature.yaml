@@ -1,0 +1,8 @@
+# Sensitivity to sampling temperature, on every 4th test case.
+extends: main.yaml
+name: temperature
+methods: [llm_rules_rag, cgllm]
+temperatures: [0.7, 1.0]
+repeats: 1
+method_repeats: {}
+subsample_stride: 4
